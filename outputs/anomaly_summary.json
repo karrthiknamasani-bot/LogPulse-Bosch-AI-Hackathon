@@ -1,0 +1,382 @@
+{
+  "note": "All metrics below are measured on held-out test data. Labels are used only for evaluation, never as model input.",
+  "evaluations": {
+    "kalaki_ours": {
+      "train_normal_sequences": 989,
+      "test_sequences": 4607,
+      "test_normal": 3956,
+      "test_anomaly": 651,
+      "ensemble": {
+        "precision": 0.9476,
+        "recall": 1.0,
+        "f1": 0.9731,
+        "accuracy": 0.9922,
+        "false_positive_rate": 0.0091,
+        "confusion_matrix": {
+          "tp": 651,
+          "fp": 36,
+          "fn": 0,
+          "tn": 3920
+        }
+      },
+      "per_method": {
+        "unseen_event": {
+          "precision": 0.9984,
+          "recall": 0.9877,
+          "f1": 0.9931,
+          "accuracy": 0.998,
+          "false_positive_rate": 0.0003,
+          "confusion_matrix": {
+            "tp": 643,
+            "fp": 1,
+            "fn": 8,
+            "tn": 3955
+          }
+        },
+        "unseen_transition": {
+          "precision": 0.9476,
+          "recall": 1.0,
+          "f1": 0.9731,
+          "accuracy": 0.9922,
+          "false_positive_rate": 0.0091,
+          "confusion_matrix": {
+            "tp": 651,
+            "fp": 36,
+            "fn": 0,
+            "tn": 3920
+          }
+        },
+        "length": {
+          "precision": 0.9844,
+          "recall": 0.6805,
+          "f1": 0.8047,
+          "accuracy": 0.9533,
+          "false_positive_rate": 0.0018,
+          "confusion_matrix": {
+            "tp": 443,
+            "fp": 7,
+            "fn": 208,
+            "tn": 3949
+          }
+        },
+        "frequency": {
+          "precision": 1.0,
+          "recall": 0.3748,
+          "f1": 0.5453,
+          "accuracy": 0.9117,
+          "false_positive_rate": 0.0,
+          "confusion_matrix": {
+            "tp": 244,
+            "fp": 0,
+            "fn": 407,
+            "tn": 3956
+          }
+        },
+        "isolation_forest": {
+          "precision": 0.8095,
+          "recall": 0.1045,
+          "f1": 0.185,
+          "accuracy": 0.87,
+          "false_positive_rate": 0.004,
+          "confusion_matrix": {
+            "tp": 68,
+            "fp": 16,
+            "fn": 583,
+            "tn": 3940
+          }
+        }
+      },
+      "recall_per_scenario": {
+        "destroy_vm_immediately_after_create": 1.0,
+        "dhcp_off": 1.0,
+        "undefine_vm_after_create": 1.0
+      },
+      "severity_counts": {
+        "High": 644,
+        "Medium": 43
+      },
+      "model": {
+        "normal_vocab_size": 24,
+        "normal_length_range": [
+          9,
+          21
+        ],
+        "known_transitions": 74
+      }
+    },
+    "kalaki_ait": {
+      "train_normal_sequences": 50,
+      "test_sequences": 5546,
+      "test_normal": 4895,
+      "test_anomaly": 651,
+      "ensemble": {
+        "precision": 0.6497,
+        "recall": 1.0,
+        "f1": 0.7877,
+        "accuracy": 0.9367,
+        "false_positive_rate": 0.0717,
+        "confusion_matrix": {
+          "tp": 651,
+          "fp": 351,
+          "fn": 0,
+          "tn": 4544
+        }
+      },
+      "per_method": {
+        "unseen_event": {
+          "precision": 0.8585,
+          "recall": 0.9877,
+          "f1": 0.9186,
+          "accuracy": 0.9794,
+          "false_positive_rate": 0.0217,
+          "confusion_matrix": {
+            "tp": 643,
+            "fp": 106,
+            "fn": 8,
+            "tn": 4789
+          }
+        },
+        "unseen_transition": {
+          "precision": 0.6497,
+          "recall": 1.0,
+          "f1": 0.7877,
+          "accuracy": 0.9367,
+          "false_positive_rate": 0.0717,
+          "confusion_matrix": {
+            "tp": 651,
+            "fp": 351,
+            "fn": 0,
+            "tn": 4544
+          }
+        },
+        "length": {
+          "precision": 0.9823,
+          "recall": 0.682,
+          "f1": 0.8051,
+          "accuracy": 0.9612,
+          "false_positive_rate": 0.0016,
+          "confusion_matrix": {
+            "tp": 444,
+            "fp": 8,
+            "fn": 207,
+            "tn": 4887
+          }
+        },
+        "frequency": {
+          "precision": 1.0,
+          "recall": 0.3364,
+          "f1": 0.5034,
+          "accuracy": 0.9221,
+          "false_positive_rate": 0.0,
+          "confusion_matrix": {
+            "tp": 219,
+            "fp": 0,
+            "fn": 432,
+            "tn": 4895
+          }
+        },
+        "isolation_forest": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.8824,
+          "false_positive_rate": 0.0002,
+          "confusion_matrix": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 651,
+            "tn": 4894
+          }
+        }
+      },
+      "recall_per_scenario": {
+        "abnormal": 1.0
+      },
+      "severity_counts": {
+        "High": 749,
+        "Medium": 253
+      },
+      "model": {
+        "normal_vocab_size": 21,
+        "normal_length_range": [
+          16,
+          20
+        ],
+        "known_transitions": 49
+      }
+    },
+    "loghub_ait": {
+      "train_normal_sequences": 19,
+      "test_sequences": 2050,
+      "test_normal": 1852,
+      "test_anomaly": 198,
+      "ensemble": {
+        "precision": 0.1,
+        "recall": 0.1061,
+        "f1": 0.1029,
+        "accuracy": 0.8215,
+        "false_positive_rate": 0.1021,
+        "confusion_matrix": {
+          "tp": 21,
+          "fp": 189,
+          "fn": 177,
+          "tn": 1663
+        }
+      },
+      "per_method": {
+        "unseen_event": {
+          "precision": 0.0417,
+          "recall": 0.0051,
+          "f1": 0.009,
+          "accuracy": 0.8927,
+          "false_positive_rate": 0.0124,
+          "confusion_matrix": {
+            "tp": 1,
+            "fp": 23,
+            "fn": 197,
+            "tn": 1829
+          }
+        },
+        "unseen_transition": {
+          "precision": 0.1,
+          "recall": 0.1061,
+          "f1": 0.1029,
+          "accuracy": 0.8215,
+          "false_positive_rate": 0.1021,
+          "confusion_matrix": {
+            "tp": 21,
+            "fp": 189,
+            "fn": 177,
+            "tn": 1663
+          }
+        },
+        "length": {
+          "precision": 0.4286,
+          "recall": 0.0152,
+          "f1": 0.0293,
+          "accuracy": 0.9029,
+          "false_positive_rate": 0.0022,
+          "confusion_matrix": {
+            "tp": 3,
+            "fp": 4,
+            "fn": 195,
+            "tn": 1848
+          }
+        },
+        "frequency": {
+          "precision": 0.3333,
+          "recall": 0.0051,
+          "f1": 0.01,
+          "accuracy": 0.9029,
+          "false_positive_rate": 0.0011,
+          "confusion_matrix": {
+            "tp": 1,
+            "fp": 2,
+            "fn": 197,
+            "tn": 1850
+          }
+        },
+        "isolation_forest": {
+          "precision": 0.1087,
+          "recall": 0.101,
+          "f1": 0.1047,
+          "accuracy": 0.8332,
+          "false_positive_rate": 0.0886,
+          "confusion_matrix": {
+            "tp": 20,
+            "fp": 164,
+            "fn": 178,
+            "tn": 1688
+          }
+        }
+      },
+      "recall_per_scenario": {
+        "abnormal": 0.1061
+      },
+      "severity_counts": {
+        "Medium": 186,
+        "High": 24
+      },
+      "model": {
+        "normal_vocab_size": 26,
+        "normal_length_range": [
+          27,
+          29
+        ],
+        "known_transitions": 32
+      }
+    }
+  },
+  "top_anomalies": [
+    {
+      "evaluation": "kalaki_ours",
+      "seq_id": "135b4c61-ade3-416a-8ee7-7e3ac9f38a2a",
+      "anomaly_score": 100,
+      "severity": "High",
+      "reasons": "new event type(s) never seen in normal runs: E66 'Build of instance <*> aborted: Failed to allocate the network(s), not '; E67 '<*> nova.exception.VirtualInterfaceCreateException: Virtual Interface '; E70 'Received unexpected event <*> for instance with vm_state <*> and task_' | 31 unusual step(s), first: E22 -> E22 ('[instance: <*>] VM Started (Lifecycle Ev' -> '[instance: <*>] VM Started (Lifecycle Ev') | length 42 vs normal 9-21 (z=16.2) | E7 appears 8x vs normal ~1.5x (z=9.8) | IsolationForest: unusual event-count profile (score -0.201)"
+    },
+    {
+      "evaluation": "kalaki_ours",
+      "seq_id": "b497d9ae-8aa3-47f5-8a74-15bc01fde5ce",
+      "anomaly_score": 100,
+      "severity": "High",
+      "reasons": "new event type(s) never seen in normal runs: E66 'Build of instance <*> aborted: Failed to allocate the network(s), not '; E67 '<*> nova.exception.VirtualInterfaceCreateException: Virtual Interface '; E70 'Received unexpected event <*> for instance with vm_state <*> and task_' | 33 unusual step(s), first: E22 -> E22 ('[instance: <*>] VM Started (Lifecycle Ev' -> '[instance: <*>] VM Started (Lifecycle Ev') | length 44 vs normal 9-21 (z=17.5) | E7 appears 8x vs normal ~1.5x (z=9.8) | IsolationForest: unusual event-count profile (score -0.201)"
+    },
+    {
+      "evaluation": "kalaki_ours",
+      "seq_id": "d826a544-a3e4-41a9-9434-c726021b25b0",
+      "anomaly_score": 100,
+      "severity": "High",
+      "reasons": "new event type(s) never seen in normal runs: E66 'Build of instance <*> aborted: Failed to allocate the network(s), not '; E67 '<*> nova.exception.VirtualInterfaceCreateException: Virtual Interface '; E70 'Received unexpected event <*> for instance with vm_state <*> and task_' | 33 unusual step(s), first: E3 -> E70 ('[instance: <*>] Creating image' -> 'Received unexpected event <*> for instan') | length 43 vs normal 9-21 (z=16.9) | E7 appears 9x vs normal ~1.5x (z=11.3) | IsolationForest: unusual event-count profile (score -0.201)"
+    },
+    {
+      "evaluation": "kalaki_ours",
+      "seq_id": "b13fcdd5-d12b-4b41-9336-7e868e19897a",
+      "anomaly_score": 100,
+      "severity": "High",
+      "reasons": "new event type(s) never seen in normal runs: E70 'Received unexpected event <*> for instance with vm_state <*> and task_'; E71 'eventlet.timeout.Timeout: <*> seconds'; E75 'libvirt.libvirtError: Domain not found: no domain with matching uuid <' | 27 unusual step(s), first: E3 -> E70 ('[instance: <*>] Creating image' -> 'Received unexpected event <*> for instan') | length 41 vs normal 9-21 (z=15.5) | E7 appears 9x vs normal ~1.5x (z=11.3) | IsolationForest: unusual event-count profile (score -0.181)"
+    },
+    {
+      "evaluation": "kalaki_ours",
+      "seq_id": "10bce6b6-0299-4261-ac8e-8a6453a44480",
+      "anomaly_score": 100,
+      "severity": "High",
+      "reasons": "new event type(s) never seen in normal runs: E66 'Build of instance <*> aborted: Failed to allocate the network(s), not '; E67 '<*> nova.exception.VirtualInterfaceCreateException: Virtual Interface '; E70 'Received unexpected event <*> for instance with vm_state <*> and task_' | 33 unusual step(s), first: E22 -> E22 ('[instance: <*>] VM Started (Lifecycle Ev' -> '[instance: <*>] VM Started (Lifecycle Ev') | length 45 vs normal 9-21 (z=18.2) | E7 appears 9x vs normal ~1.5x (z=11.3) | IsolationForest: unusual event-count profile (score -0.201)"
+    },
+    {
+      "evaluation": "kalaki_ours",
+      "seq_id": "15ad36bb-879c-4cae-b927-6f930d440eef",
+      "anomaly_score": 100,
+      "severity": "High",
+      "reasons": "new event type(s) never seen in normal runs: E66 'Build of instance <*> aborted: Failed to allocate the network(s), not '; E67 '<*> nova.exception.VirtualInterfaceCreateException: Virtual Interface '; E70 'Received unexpected event <*> for instance with vm_state <*> and task_' | 32 unusual step(s), first: E22 -> E22 ('[instance: <*>] VM Started (Lifecycle Ev' -> '[instance: <*>] VM Started (Lifecycle Ev') | length 43 vs normal 9-21 (z=16.9) | E7 appears 9x vs normal ~1.5x (z=11.3) | IsolationForest: unusual event-count profile (score -0.201)"
+    },
+    {
+      "evaluation": "kalaki_ours",
+      "seq_id": "c96fa7bb-2edf-47ad-add2-c469a4d127da",
+      "anomaly_score": 100,
+      "severity": "High",
+      "reasons": "new event type(s) never seen in normal runs: E66 'Build of instance <*> aborted: Failed to allocate the network(s), not '; E67 '<*> nova.exception.VirtualInterfaceCreateException: Virtual Interface '; E70 'Received unexpected event <*> for instance with vm_state <*> and task_' | 33 unusual step(s), first: E3 -> E70 ('[instance: <*>] Creating image' -> 'Received unexpected event <*> for instan') | length 43 vs normal 9-21 (z=16.9) | E7 appears 8x vs normal ~1.5x (z=9.8) | IsolationForest: unusual event-count profile (score -0.201)"
+    },
+    {
+      "evaluation": "kalaki_ours",
+      "seq_id": "8b9d607c-3a54-4e13-ba01-f515f0bc8b42",
+      "anomaly_score": 100,
+      "severity": "High",
+      "reasons": "new event type(s) never seen in normal runs: E66 'Build of instance <*> aborted: Failed to allocate the network(s), not '; E67 '<*> nova.exception.VirtualInterfaceCreateException: Virtual Interface '; E70 'Received unexpected event <*> for instance with vm_state <*> and task_' | 30 unusual step(s), first: E22 -> E22 ('[instance: <*>] VM Started (Lifecycle Ev' -> '[instance: <*>] VM Started (Lifecycle Ev') | length 42 vs normal 9-21 (z=16.2) | E7 appears 8x vs normal ~1.5x (z=9.8) | IsolationForest: unusual event-count profile (score -0.201)"
+    },
+    {
+      "evaluation": "kalaki_ours",
+      "seq_id": "1d18eb72-933a-43d4-9088-ddfd5930439e",
+      "anomaly_score": 100,
+      "severity": "High",
+      "reasons": "new event type(s) never seen in normal runs: E66 'Build of instance <*> aborted: Failed to allocate the network(s), not '; E67 '<*> nova.exception.VirtualInterfaceCreateException: Virtual Interface '; E70 'Received unexpected event <*> for instance with vm_state <*> and task_' | 33 unusual step(s), first: E22 -> E22 ('[instance: <*>] VM Started (Lifecycle Ev' -> '[instance: <*>] VM Started (Lifecycle Ev') | length 45 vs normal 9-21 (z=18.2) | E7 appears 8x vs normal ~1.5x (z=9.8) | IsolationForest: unusual event-count profile (score -0.201)"
+    },
+    {
+      "evaluation": "kalaki_ours",
+      "seq_id": "173f58d7-6df7-4bef-8480-a3c51730a3c8",
+      "anomaly_score": 100,
+      "severity": "High",
+      "reasons": "new event type(s) never seen in normal runs: E66 'Build of instance <*> aborted: Failed to allocate the network(s), not '; E67 '<*> nova.exception.VirtualInterfaceCreateException: Virtual Interface '; E70 'Received unexpected event <*> for instance with vm_state <*> and task_' | 33 unusual step(s), first: E3 -> E70 ('[instance: <*>] Creating image' -> 'Received unexpected event <*> for instan') | length 44 vs normal 9-21 (z=17.5) | E7 appears 9x vs normal ~1.5x (z=11.3) | IsolationForest: unusual event-count profile (score -0.201)"
+    }
+  ]
+}

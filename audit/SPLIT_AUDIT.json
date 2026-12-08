@@ -1,0 +1,47 @@
+{
+  "kalaki_vm_sequences": {
+    "evaluation_unit": "VM sequence (instance_id)",
+    "split_strategy": "Group-aware random split of Normal VM sequences (60/20/20) + all Anomaly sequences in test",
+    "seed": 42,
+    "total_samples": 5596,
+    "train_normal": 2967,
+    "train_anomaly": 0,
+    "val_normal": 989,
+    "val_anomaly": 0,
+    "test_normal": 989,
+    "test_anomaly": 651,
+    "vm_id_overlap_train_test": 0,
+    "vm_id_overlap_train_val": 0,
+    "exact_sequence_duplicates_val_in_train": 938,
+    "exact_sequence_duplicates_test_normal_in_train": 934,
+    "exact_sequence_duplicates_test_anomaly_in_train": 0
+  },
+  "loghub_5min_windows": {
+    "evaluation_unit": "5-minute chronological window per source file",
+    "split_strategy": "Chronological split of Normal windows (60/20/20) + abnormal run windows in test",
+    "seed": 42,
+    "total_samples": 357,
+    "train_normal": 196,
+    "train_anomaly": 0,
+    "val_normal": 65,
+    "val_anomaly": 0,
+    "test_normal": 67,
+    "test_anomaly": 29
+  },
+  "loghub_vm_sequences": {
+    "evaluation_unit": "VM sequence (instance_id)",
+    "split_strategy": "Chronological split of Normal sequences (60/20/20) + abnormal sequences in test",
+    "seed": 42,
+    "total_samples": 2069,
+    "train_normal": 1122,
+    "val_normal": 374,
+    "test_normal": 375,
+    "test_anomaly": 198,
+    "ait_abnormal_identical_to_normal": {
+      "abnormal_sequences": 198,
+      "identical_to_a_normal_sequence": 195,
+      "share_identical": 0.9848,
+      "max_possible_recall_for_sequence_methods": 0.0152
+    }
+  }
+}

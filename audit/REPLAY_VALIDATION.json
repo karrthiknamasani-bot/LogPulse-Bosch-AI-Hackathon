@@ -1,0 +1,17 @@
+{
+  "kalaki_dhcp_off": {
+    "total_records": 4195,
+    "processed_records": 4195,
+    "alerts_emitted": 231,
+    "dedup_suppressed": 20,
+    "min_first_flagged_event_pos": 2,
+    "median_first_flagged_event_pos": 17.0,
+    "all_alerts_have_raw_evidence": true,
+    "all_alerts_deterministic_without_gemini_key": true
+  },
+  "loghub_injected_failure_step1": {
+    "processed_records": 500,
+    "position_label": "2017-05-14 19:42:53.127000",
+    "has_real_timestamp": true
+  }
+}

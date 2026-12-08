@@ -1,0 +1,307 @@
+{
+  "totals": {
+    "raw_files": 7,
+    "raw_lines": 372685,
+    "blank_lines": 1415,
+    "non_record_lines": 32990,
+    "continuation_lines": 30860,
+    "malformed_lines": 2130,
+    "parsed_records": 338280,
+    "kalaki_records": 130468,
+    "loghub_records": 207812,
+    "exact_duplicate_records": 11768,
+    "template_matched_records": 322626,
+    "unmatched_e0_records": 15654,
+    "template_coverage": 0.9537,
+    "vm_sequences": 7665,
+    "normal_sequences": 6816,
+    "abnormal_sequences": 849,
+    "unique_seq_ids": 7665
+  },
+  "files": [
+    {
+      "dataset": "kalaki",
+      "file": "openstack-nova-normal-vm-create.log",
+      "scenario_label": "Normal",
+      "scenario": "normal_vm_create",
+      "size_bytes": 19875878,
+      "sha256": "862a301518ad7fda4335f1d89ae58098e870a9e5768b1b5764d84f1eed8a00f7",
+      "raw_lines": 101093,
+      "blank_lines": 1,
+      "non_record_lines": 0,
+      "continuation_lines": 0,
+      "malformed_lines": 0,
+      "parsed_records": 101092,
+      "exact_duplicate_records": 3198
+    },
+    {
+      "dataset": "kalaki",
+      "file": "openstack-nova-dhcpoff.log",
+      "scenario_label": "Anomaly",
+      "scenario": "dhcp_off",
+      "size_bytes": 934566,
+      "sha256": "129facf37ef7384fb7c9a345bfccbcc0b576a05224a00bf2cddd5922622f1095",
+      "raw_lines": 4195,
+      "blank_lines": 0,
+      "non_record_lines": 0,
+      "continuation_lines": 0,
+      "malformed_lines": 0,
+      "parsed_records": 4195,
+      "exact_duplicate_records": 600
+    },
+    {
+      "dataset": "kalaki",
+      "file": "openstack-nova-undefine-vm-after-create.log",
+      "scenario_label": "Anomaly",
+      "scenario": "undefine_vm_after_create",
+      "size_bytes": 4529429,
+      "sha256": "e7dcd8240cfe4596934a7c2ae6e3cbe0e36d6bada46c629d99ddd9ecad900ff0",
+      "raw_lines": 45655,
+      "blank_lines": 848,
+      "non_record_lines": 28778,
+      "continuation_lines": 26678,
+      "malformed_lines": 2100,
+      "parsed_records": 16029,
+      "exact_duplicate_records": 7262
+    },
+    {
+      "dataset": "kalaki",
+      "file": "openstack-vm-destroy-immediately-after-create.log",
+      "scenario_label": "Anomaly",
+      "scenario": "destroy_vm_immediately_after_create",
+      "size_bytes": 2125976,
+      "sha256": "4b0654322eb6661cc28030096895467c9f273dce3bb80b61b626ee989014110b",
+      "raw_lines": 13922,
+      "blank_lines": 566,
+      "non_record_lines": 4204,
+      "continuation_lines": 4182,
+      "malformed_lines": 22,
+      "parsed_records": 9152,
+      "exact_duplicate_records": 708
+    },
+    {
+      "dataset": "loghub",
+      "file": "openstack_normal1.log",
+      "scenario_label": "Normal",
+      "scenario": "normal",
+      "size_bytes": 15499595,
+      "sha256": "4e4d47347bdae198056bb3b0a8a755e1cb0100d6c6a30bbd4058684234769199",
+      "raw_lines": 52312,
+      "blank_lines": 0,
+      "non_record_lines": 1,
+      "continuation_lines": 0,
+      "malformed_lines": 1,
+      "parsed_records": 52311,
+      "exact_duplicate_records": 0
+    },
+    {
+      "dataset": "loghub",
+      "file": "openstack_normal2.log",
+      "scenario_label": "Normal",
+      "scenario": "normal",
+      "size_bytes": 40506365,
+      "sha256": "3c51741dcea1fb0731d1f86588b12587707e7abea01e725ee16c9441b8b68db7",
+      "raw_lines": 137074,
+      "blank_lines": 0,
+      "non_record_lines": 7,
+      "continuation_lines": 0,
+      "malformed_lines": 7,
+      "parsed_records": 137067,
+      "exact_duplicate_records": 0
+    },
+    {
+      "dataset": "loghub",
+      "file": "openstack_abnormal.log",
+      "scenario_label": "Anomaly",
+      "scenario": "injected_failure",
+      "size_bytes": 5436122,
+      "sha256": "7ab718fbb2f2b804893955cecf37ad9533cfa0efaf5b03009474d5bb019b6af4",
+      "raw_lines": 18434,
+      "blank_lines": 0,
+      "non_record_lines": 0,
+      "continuation_lines": 0,
+      "malformed_lines": 0,
+      "parsed_records": 18434,
+      "exact_duplicate_records": 0
+    }
+  ],
+  "random_sample_audit": {
+    "seed": 42,
+    "samples_checked": 21,
+    "all_matched_raw_source": true,
+    "samples": [
+      {
+        "source_file": "openstack-nova-normal-vm-create.log",
+        "line_no": 83812,
+        "level": "INFO",
+        "component": "nova.virt.libvirt.driver",
+        "event_id": 3,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack-nova-normal-vm-create.log",
+        "line_no": 14594,
+        "level": "INFO",
+        "component": "nova.virt.libvirt.driver",
+        "event_id": 9,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack-nova-normal-vm-create.log",
+        "line_no": 3280,
+        "level": "INFO",
+        "component": "nova.compute.manager",
+        "event_id": 13,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack-nova-dhcpoff.log",
+        "line_no": 2254,
+        "level": "INFO",
+        "component": "nova.compute.manager",
+        "event_id": 14,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack-nova-dhcpoff.log",
+        "line_no": 2007,
+        "level": "INFO",
+        "component": "os_vif",
+        "event_id": 0,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack-nova-dhcpoff.log",
+        "line_no": 1829,
+        "level": "ERROR",
+        "component": "nova.compute.manager",
+        "event_id": 67,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack-nova-undefine-vm-after-create.log",
+        "line_no": 7495,
+        "level": "ERROR",
+        "component": "nova.compute.manager",
+        "event_id": 0,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack-nova-undefine-vm-after-create.log",
+        "line_no": 37741,
+        "level": "ERROR",
+        "component": "nova.compute.manager",
+        "event_id": 57,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack-nova-undefine-vm-after-create.log",
+        "line_no": 6014,
+        "level": "ERROR",
+        "component": "nova.virt.libvirt.driver",
+        "event_id": 74,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack-vm-destroy-immediately-after-create.log",
+        "line_no": 13706,
+        "level": "INFO",
+        "component": "nova.compute.manager",
+        "event_id": 23,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack-vm-destroy-immediately-after-create.log",
+        "line_no": 5901,
+        "level": "INFO",
+        "component": "nova.virt.libvirt.driver",
+        "event_id": 4,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack-vm-destroy-immediately-after-create.log",
+        "line_no": 11683,
+        "level": "INFO",
+        "component": "nova.compute.manager",
+        "event_id": 22,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack_normal1.log",
+        "line_no": 2083,
+        "level": "INFO",
+        "component": "nova.compute.resource_tracker",
+        "event_id": 41,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack_normal1.log",
+        "line_no": 1953,
+        "level": "INFO",
+        "component": "nova.osapi_compute.wsgi.server",
+        "event_id": 25,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack_normal1.log",
+        "line_no": 6141,
+        "level": "INFO",
+        "component": "nova.virt.libvirt.imagecache",
+        "event_id": 27,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack_normal2.log",
+        "line_no": 57320,
+        "level": "INFO",
+        "component": "nova.compute.manager",
+        "event_id": 14,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack_normal2.log",
+        "line_no": 60996,
+        "level": "INFO",
+        "component": "nova.metadata.wsgi.server",
+        "event_id": 25,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack_normal2.log",
+        "line_no": 132483,
+        "level": "INFO",
+        "component": "nova.virt.libvirt.imagecache",
+        "event_id": 27,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack_abnormal.log",
+        "line_no": 870,
+        "level": "INFO",
+        "component": "nova.osapi_compute.wsgi.server",
+        "event_id": 25,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack_abnormal.log",
+        "line_no": 18391,
+        "level": "INFO",
+        "component": "nova.compute.claims",
+        "event_id": 1,
+        "content_matches_raw_line": true
+      },
+      {
+        "source_file": "openstack_abnormal.log",
+        "line_no": 6516,
+        "level": "INFO",
+        "component": "nova.osapi_compute.wsgi.server",
+        "event_id": 25,
+        "content_matches_raw_line": true
+      }
+    ]
+  },
+  "missing_timestamp_check": {
+    "kalaki_non_null_timestamps": 0,
+    "loghub_non_null_timestamps": 207812
+  }
+}

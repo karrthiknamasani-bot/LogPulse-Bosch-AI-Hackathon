@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-07 17:21:51",
+  "data": {
+    "raw_files": 7,
+    "raw_lines": 372685,
+    "blank_lines": 1415,
+    "non_record_lines": 32990,
+    "continuation_lines": 30860,
+    "malformed_lines": 2130,
+    "parsed_records": 338280,
+    "kalaki_records": 130468,
+    "loghub_records": 207812,
+    "exact_duplicate_records": 11768,
+    "template_matched_records": 322626,
+    "unmatched_e0_records": 15654,
+    "template_coverage": 0.9537,
+    "vm_sequences": 7665,
+    "normal_sequences": 6816,
+    "abnormal_sequences": 849,
+    "unique_seq_ids": 7665
+  },
+  "kalaki_model": {
+    "precision": 0.9909,
+    "recall": 1.0,
+    "f1": 0.9954,
+    "accuracy": 0.9963,
+    "false_positive_rate": 0.0061,
+    "confusion_matrix": {
+      "tp": 651,
+      "fp": 6,
+      "fn": 0,
+      "tn": 983
+    },
+    "pr_auc": 1.0,
+    "inference_latency_ms": 13665.47
+  },
+  "loghub_5min_model": {
+    "precision": 0.0946,
+    "recall": 0.2414,
+    "f1": 0.1359,
+    "accuracy": 0.0729,
+    "false_positive_rate": 1.0,
+    "confusion_matrix": {
+      "tp": 7,
+      "fp": 67,
+      "fn": 22,
+      "tn": 0
+    },
+    "pr_auc": 0.1769,
+    "inference_latency_ms": 975.63
+  },
+  "replay_dhcp_off": {
+    "total_records": 4195,
+    "processed_records": 4195,
+    "alerts_emitted": 231,
+    "dedup_suppressed": 20,
+    "min_first_flagged_event_pos": 2,
+    "median_first_flagged_event_pos": 17.0,
+    "all_alerts_have_raw_evidence": true,
+    "all_alerts_deterministic_without_gemini_key": true
+  }
+}

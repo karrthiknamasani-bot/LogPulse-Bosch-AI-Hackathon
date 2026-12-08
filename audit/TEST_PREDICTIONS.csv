@@ -1,0 +1,1641 @@
+window_id,true_label,scenario,anomaly_score,continuous_score,alert_decision,severity,triggered_detectors,iforest_flag,rolling_mad_flag,unseen_event_flag,unseen_transition_flag,freq_length_flag
+2c960d8b-0382-44b6-859b-cc227631484f,Normal,normal_vm_create,0,0.1822,False,Normal,,0,0,0,0,0
+3bd6eba4-5537-4a4e-ab80-8fd29311d632,Normal,normal_vm_create,0,0.2303,False,Normal,,0,0,0,0,0
+149d72b7-5935-4795-aa08-c975033b7afd,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+e15ab68a-900a-4ccf-be96-d26894ffa1bf,Normal,normal_vm_create,0,0.1689,False,Normal,,0,0,0,0,0
+22815693-79ac-4f40-92f6-b2e1009592a4,Normal,normal_vm_create,0,0.0732,False,Normal,,0,0,0,0,0
+e8e1a045-9b80-400e-b0e2-f786dc3a108b,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+8f24865a-8aea-442e-a95b-f68598d4bfa2,Normal,normal_vm_create,0,0.1067,False,Normal,,0,0,0,0,0
+7cf75e27-5032-4991-a5c1-d47401b7d3d2,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c2e7adc3-a92a-4395-9320-4c7bd3a100c9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+439f04b7-bbd4-4515-9ea7-bc6c04df25af,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9d326237-29b9-4be9-a22f-0e624bbeea4a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+6bd67687-2ca4-4906-ba14-1d7ef4dd43ff,Normal,normal_vm_create,0,0.0957,False,Normal,,0,0,0,0,0
+73670608-d725-4691-af00-4a1ef5d39524,Normal,normal_vm_create,0,0.121,False,Normal,,0,0,0,0,0
+efc48052-292b-465b-b176-179e337232b1,Normal,normal_vm_create,0,0.0677,False,Normal,,0,0,0,0,0
+59dd02e6-47ba-4b7e-b956-5dce1a12b7e7,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e8b87fc9-6835-41f6-a943-31e2890646f4,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+56935409-5278-4a06-949b-cd4841998224,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+4efe1c80-cddb-459b-bd3e-c12b3946ac34,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+426ffd00-d114-474a-9f9d-ef0c1efaa8fc,Normal,normal_vm_create,0,0.0723,False,Normal,,0,0,0,0,0
+f359ee33-b01d-41b5-98fa-f54ef00f21a4,Normal,normal_vm_create,0,0.3184,False,Normal,,0,0,0,0,0
+cc5cfbc0-87d8-4232-9ec7-1501e8e15544,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9c9f83a8-4dbb-4306-8b15-beed713026a2,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8beedf8d-925b-4ac1-99b4-c782f0d5914b,Normal,normal_vm_create,0,0.0922,False,Normal,,0,0,0,0,0
+659a72c9-7b64-4b8c-8792-6e4e3a52aa02,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+749729f3-0ddf-4927-8800-2706c567624f,Normal,normal_vm_create,15,15.2208,False,Warning,isolation_forest,1,0,0,0,0
+1e9b8180-c9d0-4e89-acc4-b6e5b0c96b74,Normal,normal_vm_create,0,0.1972,False,Normal,,0,0,0,0,0
+37cf4a89-c163-4d08-bc67-23a94bafad2c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8aad99d2-3ecf-4680-9588-98c95213939a,Normal,normal_vm_create,0,0.0823,False,Normal,,0,0,0,0,0
+766c79f4-53e0-4ed9-b13b-d3edaeb1f4ed,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+cf7c1afc-adf0-48d7-aba6-1c463645526c,Normal,normal_vm_create,0,0.1542,False,Normal,,0,0,0,0,0
+be2abb5d-5971-42a0-9673-1a592a07d784,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+e5f0e3d1-f8a9-4270-9637-0617cdce491b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+00b2007b-9916-4f3b-bdeb-06b459b79b4e,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+e0915e57-930f-4f23-b797-0d43df7f27ac,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b9e83fa4-c692-4e94-a750-04e7449fcec1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d1bb5257-2742-4c68-a55e-f9cabc2c08ad,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ec5d34af-05ff-4f69-87dc-7edd7e61813e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e185a937-18a7-4561-89a3-622db334ac9b,Normal,normal_vm_create,0,0.0711,False,Normal,,0,0,0,0,0
+cb0dcb15-0a26-4e9e-8f47-5f0858763c39,Normal,normal_vm_create,0,0.2966,False,Normal,,0,0,0,0,0
+d7389dd1-7153-4e99-8ed5-9e20fdeac7e5,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c53b939b-dbaf-4be2-a728-c676737ae827,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+d5349b01-4ced-4250-a35f-9cf13b498215,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0ad11069-c5ab-49ae-94a1-5ca0295b9da8,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f759740d-4a45-44dd-b887-cbc7be69c184,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d26d9814-34a1-4f35-881b-9d647ec24027,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+cda72e4c-ad27-46c8-97df-80f2abb39f38,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+d4ab4ab4-cc3f-49b6-a823-a8b3b51924e9,Normal,normal_vm_create,0,0.2,False,Normal,,0,0,0,0,0
+2dc330e9-2253-47d5-9703-badbc602c061,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+af266b98-fab3-4c13-85d8-816c1164103a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d47325b5-275d-4798-a642-3bc9f63e39f4,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+b742ba4d-2f03-410b-bb74-379e92a32149,Normal,normal_vm_create,0,0.1285,False,Normal,,0,0,0,0,0
+bf19a952-3e1e-40aa-b1fd-54dee5a269fa,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+493d8166-d868-44c9-ad7c-6dfaf7a758d9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+bc53c832-d4ef-4117-8292-64a67f7aacb0,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f2592f02-40e1-4951-b657-52ea943decf4,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+49261d52-769d-412d-b929-e1f162432347,Normal,normal_vm_create,0,0.0994,False,Normal,,0,0,0,0,0
+d24a20be-08c4-4f60-a7ea-9468d2d392ef,Normal,normal_vm_create,0,0.1341,False,Normal,,0,0,0,0,0
+da07c9c7-561e-431a-9070-5f5d19c33f39,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d75d5838-ae04-42d1-a078-195085436642,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+fd0071de-3b0a-455c-869d-f66e3c1b8c37,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+6c53c819-d1ec-4537-92be-fc0a9950918b,Normal,normal_vm_create,0,0.1409,False,Normal,,0,0,0,0,0
+636f4632-1c66-4a6c-ad62-78d9480dfaf8,Normal,normal_vm_create,0,0.1015,False,Normal,,0,0,0,0,0
+c30d52b8-cdac-433a-aa6e-39622ae8100d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+7c43afd4-4179-4545-85e9-057dea9fabeb,Normal,normal_vm_create,0,0.0781,False,Normal,,0,0,0,0,0
+647aff38-6ae9-416d-aa56-7a328217ad97,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c2812196-24af-416f-bb2f-1d48e8bb54a8,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+257911c4-de77-4d50-a4ab-0b3a1bc4734a,Normal,normal_vm_create,0,0.2981,False,Normal,,0,0,0,0,0
+6faa6da9-1318-4de4-bc8c-d6708761df54,Normal,normal_vm_create,0,0.1063,False,Normal,,0,0,0,0,0
+bf117c20-820c-4913-a010-ba0d58ba2269,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+62d3cf10-090e-4e74-bb52-8576a75c557f,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ca56dcce-4e24-4dee-8d43-3e92d14893e5,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8854bba7-5436-4584-aee8-6e668ab383d9,Normal,normal_vm_create,0,0.1498,False,Normal,,0,0,0,0,0
+98b9c48c-3fb2-4867-a89e-1d26354b73ea,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+c9da5600-04ac-4b48-a321-0b7e2050549e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d5f91bcb-72fe-4238-ad2c-cff3bdc9a960,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+a57eb928-43b8-4842-bd48-3871b84d9d75,Normal,normal_vm_create,0,0.2579,False,Normal,,0,0,0,0,0
+87599f7f-93d4-4854-b5ee-d536177243a3,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+9951347f-4aa1-4377-b27a-380dcd09f044,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3970d761-ad13-4331-8abb-e7cbeb0d15d6,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+adb31606-eedb-4f06-b51e-d12b1bc2e9f6,Normal,normal_vm_create,0,0.0682,False,Normal,,0,0,0,0,0
+36156555-eac8-4b2c-980a-49975ed233ec,Normal,normal_vm_create,0,0.2403,False,Normal,,0,0,0,0,0
+c5d0638b-ae49-4c46-94bb-aa4329efd363,Normal,normal_vm_create,0,0.2044,False,Normal,,0,0,0,0,0
+dfa89840-b435-4f89-bdc4-5514ec3b251d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9fa7cd84-9241-4221-9669-266615f05e80,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0d6a080f-fa77-4ae7-ad82-cc543b2fcfce,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+01e9e7bf-25ba-4f82-8a4f-49f8637414e1,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+077640ee-9105-4200-a74b-344490acc1fd,Normal,normal_vm_create,0,0.2895,False,Normal,,0,0,0,0,0
+84ea8ee8-e83e-4ac3-917c-98b8946b0270,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+6d34a413-ef19-4051-bcdc-5123b442f098,Normal,normal_vm_create,0,0.0829,False,Normal,,0,0,0,0,0
+94c0c892-b8b8-4821-9498-c4282ba456ad,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+a2b47f77-1787-45a5-a662-daceba74c731,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+cf549dd8-777e-41b3-855b-d66a26f4ff47,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+15419d98-8747-44f6-b211-2aa21e32a896,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f4c95cc7-f7db-4394-a4f4-76b4e436dcdf,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+1d4bd897-36a2-4cc7-97f6-81a3c25a7b31,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ffbeec58-fee7-4ba2-94ed-87f9e4e0318a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a32ee247-761b-49a4-ae41-c7e0a73aa27d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+06c42a61-b33d-47c9-a472-49541139ecc4,Normal,normal_vm_create,0,0.1152,False,Normal,,0,0,0,0,0
+8636a784-92f2-4a35-8702-6ec95962b805,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+cd2602f1-a5f8-42c2-9050-0cc1bcdf5197,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+522bf8b1-4526-47e9-b551-48d8fe49b34b,Normal,normal_vm_create,0,0.157,False,Normal,,0,0,0,0,0
+dd6ef5fd-cc83-4cdf-b706-678aa4df441b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f79ca490-ad60-4fb1-aa04-8914ec9816f7,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+702877a9-5a50-4f95-adf7-5d27105e11f9,Normal,normal_vm_create,0,0.1676,False,Normal,,0,0,0,0,0
+2b3fc754-806b-4515-a71a-679867525748,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+fe8cdc26-0b25-45b8-b0fe-c78d2197b66f,Normal,normal_vm_create,0,0.2261,False,Normal,,0,0,0,0,0
+f15e0f58-b2c5-4002-ab42-67da49832406,Normal,normal_vm_create,0,0.1773,False,Normal,,0,0,0,0,0
+8fdac263-1845-446d-b780-b13d09bd3792,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3a7b2e66-e7d0-4558-b240-d915346a6ce0,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d0b722a1-063b-4f1a-b32d-b30ebab955c3,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8c515c58-f223-450a-ad79-ac5d6e56e218,Normal,normal_vm_create,0,0.1947,False,Normal,,0,0,0,0,0
+00c36656-9e88-44ae-99c4-63dc59c6fe6c,Normal,normal_vm_create,0,0.0996,False,Normal,,0,0,0,0,0
+2cc51a96-a88f-41eb-845f-d3c558350489,Normal,normal_vm_create,0,0.2175,False,Normal,,0,0,0,0,0
+49016cc9-27a1-4481-be2f-12a10022ec20,Normal,normal_vm_create,0,0.1091,False,Normal,,0,0,0,0,0
+c97187ce-fa59-430b-93c2-b2e8f835c60f,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8ee8b968-ec87-4f19-8543-7f9cdbe0e924,Normal,normal_vm_create,0,0.1075,False,Normal,,0,0,0,0,0
+b513652e-fb96-48db-8cb7-8f6e53a3a8a1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+81959b58-247b-4f73-9d34-d0b27322b0ed,Normal,normal_vm_create,0,0.3254,False,Normal,,0,0,0,0,0
+6fd5d461-8abf-48ea-8e1f-ba4d1fae5043,Normal,normal_vm_create,0,0.0961,False,Normal,,0,0,0,0,0
+855859a8-4269-4825-8f66-d6abaf511e94,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+c9f95d29-1811-4541-a358-542817c8a2f5,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+bf93ddbe-ba64-4528-bb5f-1f3eeb6a32f4,Normal,normal_vm_create,0,0.0757,False,Normal,,0,0,0,0,0
+868edbd1-0f2a-4b56-a167-4b830770dc7f,Normal,normal_vm_create,0,0.1033,False,Normal,,0,0,0,0,0
+01ce3ba2-55cc-4989-ab4b-3c68f9706905,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+b8850ee8-ef48-4cf3-b74d-bdae314852d8,Normal,normal_vm_create,0,0.2548,False,Normal,,0,0,0,0,0
+f9f92bd2-fb1e-4fef-a458-8d5c1f07f84c,Normal,normal_vm_create,0,0.2093,False,Normal,,0,0,0,0,0
+54ac7329-a965-4f1d-b0d9-e6a84eac7f43,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+58ac0ace-d3f7-4f98-98ec-b5bd8fc3fc63,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a6e307bf-4f0e-4301-ae4f-469e0cbe9b39,Normal,normal_vm_create,0,0.0676,False,Normal,,0,0,0,0,0
+529e29a6-695b-4e91-a2e1-34df399fd9ba,Normal,normal_vm_create,0,0.1607,False,Normal,,0,0,0,0,0
+89c80b4f-2eea-46da-b7f2-f6ed110a3a4e,Normal,normal_vm_create,0,0.0704,False,Normal,,0,0,0,0,0
+a69cdfc7-1a9e-4a8f-a37b-601b721fbc50,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+064c7f57-2485-4853-affe-07c72928e2ba,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+569a109a-d36e-49d9-973c-676cbaeb9d64,Normal,normal_vm_create,0,0.0762,False,Normal,,0,0,0,0,0
+68f301be-0ad7-450f-b0ee-a3fe7391d109,Normal,normal_vm_create,0,0.1938,False,Normal,,0,0,0,0,0
+68d3f0bf-f005-4b23-9ad9-9497033a2329,Normal,normal_vm_create,0,0.3085,False,Normal,,0,0,0,0,0
+5d79013c-ed34-4c7c-8eef-da59ef72f123,Normal,normal_vm_create,0,0.1081,False,Normal,,0,0,0,0,0
+477248f5-908d-481d-89f2-af4dcc5636fa,Normal,normal_vm_create,0,0.0714,False,Normal,,0,0,0,0,0
+6f0b70fb-0b5f-4a52-a3c4-01f4a2c908c8,Normal,normal_vm_create,0,0.0876,False,Normal,,0,0,0,0,0
+38c89c34-94d6-415d-a684-5245032294a8,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b5c3d3d1-55ab-4dde-96e0-f8b2b924a9e3,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+e95ba71d-6cbf-4d64-b37f-040fd8b8643b,Normal,normal_vm_create,0,0.1117,False,Normal,,0,0,0,0,0
+55c55130-e340-405b-84b4-303ff9c9a652,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+3b28594c-825c-477a-8783-0ff5d37a9637,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+4b6f716c-e7c3-4bf2-b6bd-914a738bae35,Normal,normal_vm_create,0,0.3368,False,Normal,,0,0,0,0,0
+bcb61382-3cc4-4f9d-bac8-9d7ec9ef2beb,Normal,normal_vm_create,0,0.294,False,Normal,,0,0,0,0,0
+c9b09dd0-3035-45dd-8828-4331411bb125,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+b4cfd2c5-92c9-4c04-8107-0b417c50de95,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9c293c60-b006-4bc6-8bab-d6451a336679,Normal,normal_vm_create,0,0.2158,False,Normal,,0,0,0,0,0
+27099035-afb6-40d9-8aea-220941b5f773,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+d50b4621-477f-43b3-8aff-663bbbe22f4b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+6388239b-51ac-4fd5-8648-4f7f817c9626,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+08f5996b-4e73-455d-9065-bb6df54c5f2a,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+faaebcb5-6948-4876-a3a6-5918dd62b3e2,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+213ca788-0e19-4d5c-9a80-c856fa9db856,Normal,normal_vm_create,0,0.2529,False,Normal,,0,0,0,0,0
+4ea18728-348f-426a-a320-61675b1d2125,Normal,normal_vm_create,0,0.2217,False,Normal,,0,0,0,0,0
+ce2811de-4124-4f05-83fc-002594cff799,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c7f64ab9-eaa6-4c74-9496-5ec1d3506f32,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+19c69c65-33da-47d7-8570-8ca5596144c0,Normal,normal_vm_create,40,40.1998,True,Warning,"isolation_forest,unseen_transition",1,0,0,1,0
+1691e02e-bc2a-4f10-ac31-7999e7c58812,Normal,normal_vm_create,0,0.2199,False,Normal,,0,0,0,0,0
+2a2b8b72-4c4e-4da7-8039-95356046373e,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+642eb950-e217-4af5-aed5-9f2ae75e6766,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+cc91d832-7c43-47b5-adce-40d8cb558694,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ad110b58-dba4-43ed-ac48-9e712d400602,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+588d3f05-d182-4361-8f6c-5e72bdfa996c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+317a3dc4-a986-4716-a63b-f812a24f6dba,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+cf5bbb39-e88f-492c-8122-035657dfdb46,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+5ee602b1-d764-443f-940e-d568eff0cc4e,Normal,normal_vm_create,0,0.0762,False,Normal,,0,0,0,0,0
+982b702e-be0c-4b18-b57c-44f0396a9287,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+40d881e0-d273-41f6-9a1b-6c1a349bd669,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+7ed65180-a296-4460-814d-e2b328d8d4c3,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9baf7c5c-5188-41b8-8cee-224293274815,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d5d7b067-7272-48c6-a485-4947fa32e9ef,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+52876979-58c2-4872-8bea-c136aa6f7d11,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+67971158-145f-4aa8-b86a-4b6d4ecaedbc,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+7917c8e7-bd58-49a9-9200-7d5bf89538b3,Normal,normal_vm_create,0,0.1327,False,Normal,,0,0,0,0,0
+bb9893d9-157a-4bc5-953d-08fa02454183,Normal,normal_vm_create,0,0.2428,False,Normal,,0,0,0,0,0
+151c3538-2b00-4d02-8226-fff6cfde6eb6,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a54ce695-8be3-464f-9186-87e94d7ac15e,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+6a38bf1d-b788-4fab-ada3-77c1daed7464,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c17481a8-f731-469c-b2f5-c358a2257b8b,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+d97c1051-e562-483f-a9a2-a646e8e94836,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+34b0a3ba-5eb1-46c6-93df-7dea2494dc47,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+0ff86c3e-9e88-4396-ba72-60aacd2c76eb,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+dce57a59-f5cf-4f68-a4d5-2f6ea0946f58,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+2a7d9b4c-5d8b-4bd7-97d5-5def0ba20343,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+7ba42c6c-843e-4e8c-a20f-7acd13f3ed3a,Normal,normal_vm_create,0,0.2887,False,Normal,,0,0,0,0,0
+10abb86f-457d-42ed-8ed7-b93ecd93d39d,Normal,normal_vm_create,15,15.4419,False,Warning,rolling_mad,0,1,0,0,0
+447526c7-fc24-43c4-b693-e1a9797f83c6,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+266b8275-db86-493f-b60d-6d4e3331dcf7,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d57d67b4-9698-402f-ac93-e957faacbcc3,Normal,normal_vm_create,0,0.1086,False,Normal,,0,0,0,0,0
+9f0b64c8-b930-4926-a1ae-600ae9aa3c25,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3b03c7dc-5472-4cdf-bb44-1667b942c1b1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+2155f42d-20e2-4538-ab66-b3532f201529,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+66c25c65-84ce-4e5c-918c-ea96fc71f8c3,Normal,normal_vm_create,0,0.2768,False,Normal,,0,0,0,0,0
+bb183f9d-e296-4974-abbb-df645c117fc4,Normal,normal_vm_create,0,0.1776,False,Normal,,0,0,0,0,0
+5f8a9bf1-1048-4c7e-bf1c-2d03ac65abd4,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a40ffe21-bf9f-430f-ba0a-15813e083b34,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+3b174d50-7e9a-4f9e-8f6b-a27136f80485,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+43158c2d-de54-4b10-ae00-7748290b810a,Normal,normal_vm_create,25,25.2843,True,Warning,unseen_transition,0,0,0,1,0
+59b7449d-0452-4662-aba2-d6ff74dbe009,Normal,normal_vm_create,0,0.2,False,Normal,,0,0,0,0,0
+6ebea1ba-6f82-4c3c-8390-d4365e7f86ac,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0ac41210-0c59-4c63-b10d-b73a1adf84e5,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+67613c02-8ee0-4264-8ee5-e1df84fe015b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+62004c87-9ef4-4dce-a015-c2874314b14c,Normal,normal_vm_create,0,0.2353,False,Normal,,0,0,0,0,0
+5b96c2a0-a883-4635-a9c1-339d7f64f528,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+2ef64a04-3af7-4188-8115-5dd639d33485,Normal,normal_vm_create,0,0.1279,False,Normal,,0,0,0,0,0
+a6037961-6398-42a1-b46c-d7751596f730,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3994afd2-e84c-450e-8d13-b25cef115fcf,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f9220923-dc79-4457-bcda-0780bd04168b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+98963dbb-a812-4a86-adc5-2f429e510d97,Normal,normal_vm_create,0,0.1027,False,Normal,,0,0,0,0,0
+b283fffd-cdbc-4890-9d9e-8b95b1e45914,Normal,normal_vm_create,0,0.07,False,Normal,,0,0,0,0,0
+40c024f0-fc6d-4cbc-9dfd-cf900f9fc414,Normal,normal_vm_create,0,0.1164,False,Normal,,0,0,0,0,0
+dd9a8125-6ebd-4599-8d28-80dd050c8018,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b2895860-0779-4af5-82ed-5e7158c79258,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+1722355d-3f8a-4f05-89e1-a048cecbfa13,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+5cf508c6-ae13-4a97-87b6-368ffa2c049d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3ea4f4c1-dd05-4172-a5dd-47bada43be6e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+5df58c28-e181-4deb-84a3-5519958e0db9,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+605e4b24-7dbb-4511-8821-0c66f91c7e69,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+6a7e6e95-ef09-4afb-9967-b744b048b2b5,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d368fd41-6fe7-4d22-9ebf-ae70ce591d09,Normal,normal_vm_create,0,0.1723,False,Normal,,0,0,0,0,0
+b7eb270c-9238-4e73-aa2e-178a318ef93a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0260804e-f151-4d97-90ba-a7afbdf9a609,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+6a87e196-c821-4f80-a5fa-da3aa59fc2a3,Normal,normal_vm_create,0,0.1617,False,Normal,,0,0,0,0,0
+4ff7b7a6-ab77-4ea9-b8e3-e4e8e3b45d8c,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+d1b359cc-797c-4c64-a6bd-78c631793cbe,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+529c1353-e644-4bc8-8fb4-5cd360a49938,Normal,normal_vm_create,0,0.1608,False,Normal,,0,0,0,0,0
+3b60f89a-d1e9-46d5-a3ee-e81cbaf46a11,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+386e007d-3266-45bd-9c02-9776e92472f0,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+d14a112d-de27-48b2-bd7f-546bbfb8fe2d,Normal,normal_vm_create,0,0.2912,False,Normal,,0,0,0,0,0
+b8002031-8e7d-4114-8ceb-33b1b54b95cf,Normal,normal_vm_create,0,0.1471,False,Normal,,0,0,0,0,0
+ee7c9aab-68c6-4ded-9f56-5bde77cee42d,Normal,normal_vm_create,0,0.1664,False,Normal,,0,0,0,0,0
+e1014afa-8459-4377-88ff-17203cf3735c,Normal,normal_vm_create,0,0.1139,False,Normal,,0,0,0,0,0
+0380888d-94b6-4643-83cd-54079fc4cac4,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+32a92890-ea77-475b-bbd9-4f9bdf57c371,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+d3de23a2-d529-44ce-b23e-f633ba8a709d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+59d60282-6e5b-4c6f-9056-b65208b4623a,Normal,normal_vm_create,0,0.1029,False,Normal,,0,0,0,0,0
+950137b2-8050-4d95-8474-90d181764e5d,Normal,normal_vm_create,0,0.2317,False,Normal,,0,0,0,0,0
+f7bfb820-fddb-459f-954b-4f38256f1ff7,Normal,normal_vm_create,0,0.1164,False,Normal,,0,0,0,0,0
+67af4db5-fcae-4e95-b2fb-a65148169fbb,Normal,normal_vm_create,0,0.1414,False,Normal,,0,0,0,0,0
+c1b5497a-dc31-44f7-b0e5-d101591eb106,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+02d94ae4-ad5b-49d5-9ab5-e3f2245075a9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+7c08e4dc-5b40-4673-a018-86438f5cc95d,Normal,normal_vm_create,0,0.0676,False,Normal,,0,0,0,0,0
+0cc8bcc9-94a5-47ac-82bd-d42bbb0e89c0,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+b8fbd5fb-0fb1-47d3-aded-e3a9789bde09,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f7967cbc-6023-43a1-b136-6387af7b3121,Normal,normal_vm_create,0,0.2753,False,Normal,,0,0,0,0,0
+2af890e5-66ba-45fc-afae-0920d336c08b,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+be3eadba-d2e7-4402-8ff8-67de1f32317f,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+6d5843ab-8f24-44ca-9c9b-e833b9c889f1,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+edd3c0c5-1ecd-4005-924a-fb9564e9a1a2,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+00122868-0e04-4e07-a1f6-e7bce7581ceb,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+cc5d63d4-a477-4218-871e-d04733e3a422,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+e7d205f9-40c9-453b-8a6c-6a8c3e40b113,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+5eae9974-f415-4af2-8577-25a8c670a2ac,Normal,normal_vm_create,0,0.0928,False,Normal,,0,0,0,0,0
+023e2a3f-baa3-4b0b-a61b-5cb6c3ae61a2,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+444c49a4-74e8-4914-b805-6f7a79c5bfc0,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+19d4b936-2697-4653-9490-30b1b8f38756,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+c1139133-8fe2-4016-8804-cd94b3715ddc,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d623aba8-253c-4501-9028-e5096bd7a972,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+45a4c1fc-f1fa-4141-992d-b984089bbb15,Normal,normal_vm_create,0,0.3577,False,Normal,,0,0,0,0,0
+894ea4fc-ff8b-43ea-adb9-677ede9f0e8b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b1bf1499-183d-49f0-a1ec-953f7afda4f2,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+56aabb14-ea98-4fe6-9151-09ea96f73c0e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+44cd342f-dbad-4b9d-b278-951bb4472706,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+fa4f4b2b-7c39-411c-8511-ab30c5898217,Normal,normal_vm_create,0,0.0727,False,Normal,,0,0,0,0,0
+506a23f5-6cec-4d64-abf8-16e017154255,Normal,normal_vm_create,0,0.2609,False,Normal,,0,0,0,0,0
+60158793-6615-4b35-996c-064a8138698a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+81cedbcf-5173-4f93-8fbf-23ee91702ca7,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+7c4cbde0-1328-4209-8e0f-c93da2a31c3a,Normal,normal_vm_create,0,0.2036,False,Normal,,0,0,0,0,0
+9e4dd4cd-0bb9-4b83-aa56-68048e28fed4,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+12264f45-178d-40c7-ba20-0be3dbcd33bb,Normal,normal_vm_create,0,0.1578,False,Normal,,0,0,0,0,0
+51ae1f7b-aec0-48ea-a688-c987dc737fea,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+61116f6b-0d35-4b1a-8b4e-803d5edc973d,Normal,normal_vm_create,0,0.1516,False,Normal,,0,0,0,0,0
+39866352-1fee-4235-b971-b09337b84ffc,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+93c07ec9-c7ae-4897-8e71-1cfc397836fd,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+66a5616d-dfec-4c20-a9ee-60c05d87778c,Normal,normal_vm_create,0,0.2505,False,Normal,,0,0,0,0,0
+93bbb97c-20f2-47cd-a349-6aabbe2bb719,Normal,normal_vm_create,0,0.0872,False,Normal,,0,0,0,0,0
+4de196e3-9881-4316-a770-0407ab3b6a99,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+a9a087c3-7098-4f18-baac-8bae4a614cb2,Normal,normal_vm_create,0,0.3116,False,Normal,,0,0,0,0,0
+177647e4-33ee-4b1b-8832-8845abd36455,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+aa957285-9850-45f5-8ac0-3b6813e8897e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d8f1eb99-a4fc-45df-affe-713a97b92136,Normal,normal_vm_create,0,0.2,False,Normal,,0,0,0,0,0
+9821b96e-199b-47dd-ba09-3f72d08f88d5,Normal,normal_vm_create,0,0.3755,False,Normal,,0,0,0,0,0
+c41dc12b-002f-4a73-aedd-c5e1af010457,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3ae436e6-db9c-4461-90b9-dbd21500e996,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+bba6f176-5bb0-43e0-a52a-18675309fb5c,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+5a5e9348-c5d7-4117-9300-e107e4354edf,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+4c86961d-2e31-411f-a35f-610536bd1b24,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ad4a3dfb-9b8a-4c90-8673-dfbec81d292e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b18419e5-287e-4f29-a551-af5f845dd319,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+21810f02-1388-4115-8359-50321270c247,Normal,normal_vm_create,15,15.4262,False,Warning,rolling_mad,0,1,0,0,0
+9f4b3f2d-c840-438f-a2b6-3a829d0858e4,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+5eda3874-867d-4c46-9c08-5576973d1fed,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e1312dd5-733e-4c2c-be32-d2533b999d60,Normal,normal_vm_create,0,0.2192,False,Normal,,0,0,0,0,0
+85954997-1e0a-4e50-bca3-a0ab447a33ce,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+525b9bd2-f94d-4a15-81b7-398c416f456e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+116e73ca-524a-4f90-b449-4c90b51958a2,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3f4c5b9a-f2e2-41fa-b1a4-f403701e7482,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+91416334-5ec7-4b07-8753-8d6ea471cf45,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+267c989c-87bf-4014-aa55-02096af4c3f7,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+5677ccc4-7cfe-41af-8609-1c76ca971d60,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+6ff7ef77-4b55-4d68-9447-a366a20035ae,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ab7ac63c-957a-46e1-9db6-fa9afe9d7e7d,Normal,normal_vm_create,0,0.1796,False,Normal,,0,0,0,0,0
+6aadbb1a-d873-45ce-bc5a-a5dd7872cf26,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+dc236f52-a9e4-4715-8bb5-e7c409862604,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+843d6ba5-f78c-4eb6-81e3-3dc1acd669af,Normal,normal_vm_create,0,0.229,False,Normal,,0,0,0,0,0
+871e3a57-0429-47e3-a025-55b7a3d12880,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8bdbb4d0-7e09-4747-ba78-5369920d6ae9,Normal,normal_vm_create,0,0.1049,False,Normal,,0,0,0,0,0
+a61d63f3-1dd8-4568-b35b-85a135667b6b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+327dc05a-1486-480f-bcfa-2d870b7eb1e6,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8f923bf6-5965-4452-8579-ad63031c7ed9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+4139decc-4c49-43b3-9fda-51e8bd22d332,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+63257ee1-ffa0-4cec-8d70-7dc4305b7d68,Normal,normal_vm_create,0,0.1425,False,Normal,,0,0,0,0,0
+a5e91085-6eaa-494f-a82a-94034e1c79ac,Normal,normal_vm_create,0,0.0815,False,Normal,,0,0,0,0,0
+8b665a5a-49ac-4522-a6ca-b1c3aa982224,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+31023409-72f7-4cf8-928b-7f7828d9d5d1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+93af689e-9453-42e1-8fb9-f75a410ec395,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+4d69c5a6-5ab9-4264-bc4b-1834d51602bb,Normal,normal_vm_create,0,0.2291,False,Normal,,0,0,0,0,0
+f16b66fe-4eea-4046-883f-93893e49e622,Normal,normal_vm_create,0,0.1378,False,Normal,,0,0,0,0,0
+547f3d0e-3124-452e-833f-6705453c5807,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+11fb22aa-206d-48bf-8d15-056d0e0fbd57,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+7a901aed-8804-48f5-8c9d-4c30a13d70de,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c65301b6-b75e-4de5-ac65-6f4d548bee07,Normal,normal_vm_create,0,0.2156,False,Normal,,0,0,0,0,0
+4ff86f14-ac72-4880-97ce-02aa09ad3ac3,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+921eb95d-6271-4c10-a802-922dbe1bf43c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+52deeb60-87ed-43d3-b6b9-69020c875418,Normal,normal_vm_create,0,0.0962,False,Normal,,0,0,0,0,0
+4cacedee-ae58-45c1-abd1-60642aa03f99,Normal,normal_vm_create,0,0.0919,False,Normal,,0,0,0,0,0
+d1633c3a-aa87-4f71-928f-71ef8fc27bc9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3b0eeb90-40aa-4ce5-8c4d-357b5b367553,Normal,normal_vm_create,0,0.2459,False,Normal,,0,0,0,0,0
+d16a1255-494c-432e-996a-30d2789f3e0f,Normal,normal_vm_create,0,0.1109,False,Normal,,0,0,0,0,0
+f6d0a21d-07ee-4434-80b9-9786d726eac3,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+72505c10-681d-4982-8093-ea7d6a4a7794,Normal,normal_vm_create,0,0.0766,False,Normal,,0,0,0,0,0
+02b217ba-ea4c-45c0-9b39-c5ae669022de,Normal,normal_vm_create,0,0.132,False,Normal,,0,0,0,0,0
+5faad71c-b0d4-4ef3-a575-170d7510decf,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+fd750099-65bf-4119-bf8a-de123e31ad03,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+39e18f38-ba86-4e6b-94ef-5ddee6b6a96b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a0bbb69e-d9fe-4fa8-b589-6202b7caad3d,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+21ab996a-9f64-45c3-bbf2-b810e20c3482,Normal,normal_vm_create,0,0.1516,False,Normal,,0,0,0,0,0
+f46d9488-760f-41d7-bdc7-253afc297851,Normal,normal_vm_create,0,0.0894,False,Normal,,0,0,0,0,0
+3f88ceff-eb1b-4b7e-8b63-b7107fa72a42,Normal,normal_vm_create,0,0.1046,False,Normal,,0,0,0,0,0
+10acda33-ad0c-4ae1-819f-48871d318aa5,Normal,normal_vm_create,0,0.1063,False,Normal,,0,0,0,0,0
+00ce4cd1-dc1e-4c1f-9879-cfe48069412d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+fdc4a85a-b8d0-4a85-bc1c-520a3d372c62,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+bbbe260c-39fa-4c57-b7f1-4b7b68c6360e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+93852f1e-3147-4715-8955-a0593f8d3b07,Normal,normal_vm_create,0,0.2012,False,Normal,,0,0,0,0,0
+8b38285a-d0b6-4096-a143-29b83f921619,Normal,normal_vm_create,0,0.1672,False,Normal,,0,0,0,0,0
+81e4f58b-021e-4f43-90ab-a076ceb8eb1b,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+7fa3c3da-d61c-4e2b-93ae-4d530bf2a5fd,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+2ef0bb76-35b9-428a-9bfb-2b5e93a54a6d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+250e5769-a34a-4c2d-b106-54ccab5a4769,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f72c130d-bd09-48a7-a11f-34dad8472f57,Normal,normal_vm_create,0,0.1925,False,Normal,,0,0,0,0,0
+71ab5d83-dbb3-4332-b6bb-781b221e4dc1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b43c40b7-e6cd-4c27-8e09-f4d6ce29a57c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+baa16b76-ccca-45e4-ae92-4239d73a611a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+513570c9-75ec-40d8-8674-93b9de5414aa,Normal,normal_vm_create,0,0.1178,False,Normal,,0,0,0,0,0
+0d4f40fc-c682-4e66-b9ba-921cef04ae56,Normal,normal_vm_create,0,0.1813,False,Normal,,0,0,0,0,0
+9621174b-af75-4eaf-ad55-c6725118a693,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+9ffc75c2-3cdc-4706-805a-d056f1f2915b,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+3a83f020-2bd2-4eb8-89a1-2465da135e29,Normal,normal_vm_create,0,0.1757,False,Normal,,0,0,0,0,0
+30d34faa-1648-4810-a1a4-9423f64b123f,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+547d3b98-d5f5-4caa-91c1-2b9a9ffe4d8c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f9b03386-ca55-4d24-990e-e5698b9349ab,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+af74e779-85a5-478d-b5bd-03085248afac,Normal,normal_vm_create,0,0.2117,False,Normal,,0,0,0,0,0
+f24a89c5-f66d-4104-b3aa-53a870ae6c5a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a349f0e2-e8c1-466e-969d-399628612e30,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+be75be33-f045-4d5a-aca9-ba1ce40bf122,Normal,normal_vm_create,0,0.0848,False,Normal,,0,0,0,0,0
+6d84db49-cf47-44db-bf6b-40b06b949546,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c005cef4-62a5-497b-ba8c-5076175aa3ed,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+202655d5-fbe1-4df4-afa9-22ec8a98a002,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0cb7b2af-c138-4a7d-9384-14cf85dce2d8,Normal,normal_vm_create,0,0.2033,False,Normal,,0,0,0,0,0
+3f7cb848-493e-4d70-a470-16151ce751aa,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c29917a0-d822-4d1c-977a-323a2b9c9225,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+941faa66-e8fe-4134-9592-750d32e3cdb0,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+2ccfbed5-d04e-439e-9a56-f4fd92a74aa2,Normal,normal_vm_create,0,0.2,False,Normal,,0,0,0,0,0
+aef9ddd8-54ec-4454-9b48-9bc4357e31c0,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+208c06fb-228a-47d6-b76c-125ea71e2bdd,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+ed4752e9-36b4-40ce-b00c-c9d85c0de2fc,Normal,normal_vm_create,0,0.1715,False,Normal,,0,0,0,0,0
+1d0e5662-7803-4342-9a4f-92c13d2927dc,Normal,normal_vm_create,0,0.0726,False,Normal,,0,0,0,0,0
+90623594-f8eb-4bec-9af7-493d5238a951,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+f38eb80b-6b65-4011-a792-63ff8b5b5424,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+83a56fa0-b7d4-41b3-9fb1-36eecb0e4284,Normal,normal_vm_create,0,0.1622,False,Normal,,0,0,0,0,0
+81065f59-fbe8-4956-9aab-7f306f45531c,Normal,normal_vm_create,0,0.2895,False,Normal,,0,0,0,0,0
+e68ece36-9992-4221-b6c0-9f406e819fe8,Normal,normal_vm_create,0,0.1609,False,Normal,,0,0,0,0,0
+2dd9a67b-b0b5-49bb-918f-97d0efba07fc,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+cb4f1c4d-364f-47a8-9de0-112c87be6f22,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+51f4c270-34ab-46e1-94bf-96a43a676456,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+1362c382-ab67-443c-b33f-88a814db02ab,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+95b3e97b-a681-4e53-a4e7-0f78592817d8,Normal,normal_vm_create,15,15.3597,False,Warning,isolation_forest,1,0,0,0,0
+6c0c3bc2-d07f-4da3-807b-04fa6e717d88,Normal,normal_vm_create,0,0.0793,False,Normal,,0,0,0,0,0
+41505903-a222-492e-bfc8-0352daaf6c0d,Normal,normal_vm_create,0,0.2361,False,Normal,,0,0,0,0,0
+0d1c423e-5615-43b5-940f-cf208e401450,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+6dd2f687-9600-4852-9acf-9a353bd95091,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d17d7ad0-bf79-4316-82ae-66bbf3312991,Normal,normal_vm_create,0,0.3194,False,Normal,,0,0,0,0,0
+92ef0833-fcee-4a84-b2b0-975cbced8265,Normal,normal_vm_create,0,0.1043,False,Normal,,0,0,0,0,0
+ffa50540-ceef-4242-938e-1d724b42107b,Normal,normal_vm_create,0,0.1039,False,Normal,,0,0,0,0,0
+42e20023-5e34-4073-bb49-d9f26936e167,Normal,normal_vm_create,0,0.1094,False,Normal,,0,0,0,0,0
+f2c7af0b-695b-48b9-bd6e-f05beea147d2,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+55aec640-130f-4d5d-87a4-de62d29e01bb,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+bfe2355d-5915-4f6c-966f-799c4308f5f6,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+02aa9cfe-0abf-4d63-a59b-fb40bf04edca,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+2631df19-2d6c-426c-a671-69321b5acfb2,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+b12a0614-41b8-470f-895c-5d6e54a1cb50,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+bb5fa411-e3ac-4dcc-9a22-7eda56cafcec,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e9b19006-8388-4c7a-ba3a-73ad18893cc8,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+f77bdf86-81f5-40ff-a817-b2dd1c62fed5,Normal,normal_vm_create,0,0.1611,False,Normal,,0,0,0,0,0
+f50949e5-ae80-447e-8244-3920706fc112,Normal,normal_vm_create,0,0.2,False,Normal,,0,0,0,0,0
+ab64f46a-139e-41cf-845e-233a868ce618,Normal,normal_vm_create,0,0.0904,False,Normal,,0,0,0,0,0
+8a536381-0a39-4d80-ab83-c707f0db4510,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+190fabfd-ab8a-4f43-8615-879342eda3af,Normal,normal_vm_create,0,0.3466,False,Normal,,0,0,0,0,0
+74baa705-b97a-4986-a99c-389b2aafefcd,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+9bb2a612-e15e-466f-9466-c862d9fac7c8,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b2c530b5-d4fc-4f50-8081-36ec2c219f67,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3977ab1a-4e6b-4c14-8064-6a257c4f032d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+57ab90bd-13b5-4588-b7f5-d9b79e4008d3,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+5f615d5a-f57a-44df-8033-440237a74afb,Normal,normal_vm_create,0,0.3009,False,Normal,,0,0,0,0,0
+940499de-6ee1-4e16-9e0b-86c5a840f82e,Normal,normal_vm_create,0,0.1305,False,Normal,,0,0,0,0,0
+1eeea4af-3a40-4f65-ad76-e0a4eefd6373,Normal,normal_vm_create,0,0.1095,False,Normal,,0,0,0,0,0
+80bc6932-91e5-429f-b8b0-5638e66e8eff,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+fc6e929e-0c04-4999-a78d-e269e0dcb0cf,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b6d093e3-58f9-4e0a-b288-8e916ab9613a,Normal,normal_vm_create,0,0.2163,False,Normal,,0,0,0,0,0
+af46ad53-2dd5-4904-9644-abadd01969e3,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+ab2ab761-ac0b-4219-a429-ba5074b0172d,Normal,normal_vm_create,0,0.0863,False,Normal,,0,0,0,0,0
+24a02d60-e740-4476-a6f3-6623674df5d7,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+ae6abc92-9183-42ce-9ad1-ea386c8a5a1d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+94031f47-33d4-4975-b702-3c13a27fed2d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+bc1745ca-67a1-4504-ba3d-1420d90be48c,Normal,normal_vm_create,0,0.1091,False,Normal,,0,0,0,0,0
+0ad4d7a5-70b3-4106-86d1-33b36b5f5728,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+84feab01-3e80-4c44-b8c1-4e19a9be99e2,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+46782fdf-1428-42d1-8ebc-c62376b45767,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+4d457a50-b9cc-47c2-93ed-358e22aec07c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b45cbb33-5fcf-4bdc-9670-5f0951bd4612,Normal,normal_vm_create,0,0.188,False,Normal,,0,0,0,0,0
+58e0ff6a-096c-478c-9444-6ffb7605767d,Normal,normal_vm_create,0,0.1622,False,Normal,,0,0,0,0,0
+b58419db-a0b0-445d-896d-72d3aafc2274,Normal,normal_vm_create,0,0.0855,False,Normal,,0,0,0,0,0
+87ff85c3-7be5-494a-a7a6-a76510016615,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e30d8a69-b80f-4247-a623-a1836f639456,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+dc99f19e-2ff3-4198-9757-5a22a659604d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0db43d75-0612-4182-ba84-82dd3c3ba298,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b1aa41ac-e8a1-47ae-b437-9c846e03273a,Normal,normal_vm_create,0,0.1539,False,Normal,,0,0,0,0,0
+a97f19a4-eeb3-4480-8f7e-61d5c4d79b63,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+a3c5b1ae-5657-4207-9ab6-0db58194a7dc,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+dfbe0702-6d2b-4b4b-9d18-503379bef44d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+49da3594-7c70-4469-a4d3-f063fe2648f0,Normal,normal_vm_create,0,0.2646,False,Normal,,0,0,0,0,0
+593a9da8-cf84-4fad-bc9c-e9cfc6433652,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+1f13bfd2-9eee-4bed-b916-4e62d0104968,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+93337cc4-c429-49c6-9ef6-8b3e69844316,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+40c0c6ca-6775-4e0d-9b12-d25fc6217087,Normal,normal_vm_create,0,0.0784,False,Normal,,0,0,0,0,0
+f109e663-ea94-4e31-8a64-0677145f6bd5,Normal,normal_vm_create,0,0.1499,False,Normal,,0,0,0,0,0
+98653e1a-cab1-4b73-9cca-c041f76ccc16,Normal,normal_vm_create,0,0.1487,False,Normal,,0,0,0,0,0
+e3169563-c79d-4805-a51e-fbfd92292c68,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+7c2b76c4-41fa-444c-a7e0-72ece2ebb5f8,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f2a89062-6d98-4e19-89bb-4724a402b602,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+730ddcd6-0280-4083-a0fe-dd1c72d6585d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+7a0793de-9d65-4481-adc1-fcd0cf642a10,Normal,normal_vm_create,0,0.249,False,Normal,,0,0,0,0,0
+e11daa03-fcdf-473c-9c87-2829b9c57ab4,Normal,normal_vm_create,0,0.0901,False,Normal,,0,0,0,0,0
+476423c0-d25b-40be-ae6b-c51a97bc5fb1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+58c89575-dfb7-4946-96a1-4e1bb6cfe91c,Normal,normal_vm_create,0,0.1837,False,Normal,,0,0,0,0,0
+4bf1cb22-df6e-4b9a-abd0-15c02dd20fbb,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0e9970aa-ccb5-4cc5-b4b5-1409abcfa5d9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+7180426a-a8ad-4db8-a9ec-560853641585,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3139a2b9-e21f-42eb-a940-7cafd0ef53b9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d8eb0147-473c-4287-8ddf-2fbbfcd01845,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+2e57ca19-19a2-4f3d-bd8d-b2ef7bc1932e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0ed7d8f6-fda7-4de0-833c-bcef9d95ac67,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f3a5d773-1cc3-4484-a168-6baf2579aaa5,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+13d06ac1-00aa-45e1-b126-75259ef64fb1,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+7059537c-3530-4586-b909-37357adbbfbc,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+b243e487-64e1-435e-b29a-3dc8bf7ebf89,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+30363d7e-ef56-4db0-b7b5-4b6a1b28a250,Normal,normal_vm_create,15,15.1384,False,Warning,isolation_forest,1,0,0,0,0
+fde1bed1-65a1-4b46-a30c-89638eef81c3,Normal,normal_vm_create,0,0.2595,False,Normal,,0,0,0,0,0
+30be28fa-759c-421c-bd6f-66fe41f6d9b6,Normal,normal_vm_create,0,0.1762,False,Normal,,0,0,0,0,0
+1980eda9-5db8-49ed-8df1-50b758eded75,Normal,normal_vm_create,0,0.0795,False,Normal,,0,0,0,0,0
+732c827a-ab70-4f92-9d7d-c28bf9e40b22,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+3c881924-569e-450c-a2a6-a1e45669b7a9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+43eabc54-ba15-403f-9421-4efa156bdb06,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+1c69242d-1afb-4694-9562-fe9449a81817,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+c793fda9-bcd7-4bf6-ab5d-7f79f0004070,Normal,normal_vm_create,0,0.1079,False,Normal,,0,0,0,0,0
+cbab8a70-cda7-426f-b1bf-0332e7252d14,Normal,normal_vm_create,0,0.1986,False,Normal,,0,0,0,0,0
+3bee2731-b41e-4b4c-bdbf-3a6a8ed1b703,Normal,normal_vm_create,0,0.0745,False,Normal,,0,0,0,0,0
+b54fbc90-d9f6-41fc-b259-59b3036bd030,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c206a487-cf8e-4fe2-9c14-e6833a2c772a,Normal,normal_vm_create,0,0.1891,False,Normal,,0,0,0,0,0
+0be150e2-36cb-4d0c-a5be-da771163d200,Normal,normal_vm_create,0,0.281,False,Normal,,0,0,0,0,0
+239e1d7f-f0c0-40ef-ba07-a1df9f0cd7bc,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+31ddb09e-6ba2-4e29-96b3-6a51ff6ce6a1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ee371054-881d-4a41-97ff-939cd561e4d5,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c01c942d-e96a-4da3-a31c-7825e092ca25,Normal,normal_vm_create,0,0.1019,False,Normal,,0,0,0,0,0
+45f3031f-f28c-49fa-955f-27a5185583bd,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b865429d-dc5a-4024-968c-55549c019790,Normal,normal_vm_create,0,0.2789,False,Normal,,0,0,0,0,0
+70940cd0-a187-4aa4-a9a5-f1e8333ebb30,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+31ca4f85-8f73-4231-a04a-62493efadfc8,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b1a6c79e-d4c4-4911-abd6-77179326e472,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+898540eb-eaa1-460b-b46c-a6e3a5162cab,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+9064670b-0fa3-4936-84d3-b02e712372e5,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8f80cd98-f4a5-453e-b2b4-cc4812270868,Normal,normal_vm_create,0,0.2038,False,Normal,,0,0,0,0,0
+7f5438ef-388a-4ed1-a47f-d2698c1392ce,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9c41e2bc-d366-4b63-b317-1beaa284de24,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c019f88e-ca6e-467b-905e-83434fe55fec,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a0009ee4-f794-4efd-86bb-0ed4e73c6801,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d1ade934-7667-44f3-a97f-b97df5fb65ef,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+b018fc6d-bd6b-49e2-a909-3cdb6636eb70,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+2dfa2137-464f-4213-a823-ef7057183167,Normal,normal_vm_create,0,0.1885,False,Normal,,0,0,0,0,0
+cf872121-8444-4f10-9ea4-9fead36ea720,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d270f4e2-4d26-4876-965b-88c5cd896bf8,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+2b01bf7e-280c-42e6-a5f2-006be052cdac,Normal,normal_vm_create,25,25.1,True,Warning,unseen_transition,0,0,0,1,0
+59caf444-af67-4f3d-a916-0a05be89e417,Normal,normal_vm_create,0,0.0741,False,Normal,,0,0,0,0,0
+428021ef-45ce-47f7-9899-763eeccee75f,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9bd41aab-3d8a-4252-b54d-c9a10f793146,Normal,normal_vm_create,0,0.2865,False,Normal,,0,0,0,0,0
+11b325c8-45b6-42e9-9827-14cce0b7667b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9cdde658-38a5-468a-850b-448b270a4989,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9837a3bb-cd29-4fe1-bdfe-acc11d2f6833,Normal,normal_vm_create,0,0.2781,False,Normal,,0,0,0,0,0
+f95a70c6-9a36-4d90-894d-2b75bf53c093,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8d2ac463-96e4-474b-ab94-bdea20d30369,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c7493d66-420a-4a9c-a1d4-ee8b3a3ec506,Normal,normal_vm_create,0,0.1028,False,Normal,,0,0,0,0,0
+a7b8d367-b53f-4760-b332-ff021d01b538,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+92f3bd5c-3dc6-4609-8f99-7995fe434327,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+6c2f070c-6ea7-476e-93be-4dc7080d586a,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+ab11cbdd-a5ac-444a-8c8b-5892c054a264,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+4eff9341-d88c-4d86-940b-3b065472bfe9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+69974edb-e47a-4c20-9037-4801ea6bf9ff,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+16414223-eff0-4f65-b6a9-1cd546c71d4d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e2a57188-b11c-4d3b-9e7b-3146838be916,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+11bef9be-331f-456e-9b62-23c96d07136b,Normal,normal_vm_create,0,0.2,False,Normal,,0,0,0,0,0
+d9a61a4f-f19d-4894-b5b0-21b8ef2e3ffc,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9622f251-2b6c-4066-8fa3-89e72efad665,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+314d2beb-d217-4533-be08-d49662eb21c1,Normal,normal_vm_create,0,0.1795,False,Normal,,0,0,0,0,0
+3b7be465-a2f3-439a-bc87-db0d8877af61,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+497ba009-b74a-411e-bbdd-11d5fc753b1f,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+02644506-78fc-4fb3-9850-140e67a92637,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+af6b95ca-f9d9-40b0-b39c-7e73ce216b26,Normal,normal_vm_create,50,50.9,True,Warning,"rolling_mad,unseen_transition,freq_length",0,1,0,1,1
+dd44efee-058f-4569-ba25-6577588331d6,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+5db0e3b5-ec08-4783-b636-fa6014aacdc9,Normal,normal_vm_create,0,0.1277,False,Normal,,0,0,0,0,0
+02309097-9485-413f-816a-7566ca227f9d,Normal,normal_vm_create,0,0.0831,False,Normal,,0,0,0,0,0
+5d6e0fc7-7313-43a6-af50-1dce3e0de5b6,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+90dddd13-0b53-41f0-a81e-596d1e2de1dd,Normal,normal_vm_create,0,0.081,False,Normal,,0,0,0,0,0
+d0ffed79-136e-4d38-b9d1-276db6bee178,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+12da155f-2298-41fc-a7af-32a43d29f86b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+408315da-9d51-4c3c-8131-485e68120405,Normal,normal_vm_create,0,0.2135,False,Normal,,0,0,0,0,0
+a097e0a4-10ba-4439-8a82-89e9ec15b7c9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+438f6d8c-06a4-4ce4-999f-c929a38efe78,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+12596d2f-24a4-40cf-95ee-64dc56f9fdc5,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+dbf4415f-f3bb-4dd6-9ebd-4e0fc27313ea,Normal,normal_vm_create,0,0.2531,False,Normal,,0,0,0,0,0
+2f90e5a5-d289-48d0-932d-58b3c9ea5f8e,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+9ace5f82-f360-487c-bc17-d723c494d673,Normal,normal_vm_create,0,0.1076,False,Normal,,0,0,0,0,0
+6c5cbed9-9e9e-4c6c-b704-3de2690fdcc5,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+70f15985-d112-41db-9fb3-5cd532d517f8,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ad538921-c5b0-45fd-8697-033b2da4da34,Normal,normal_vm_create,0,0.1688,False,Normal,,0,0,0,0,0
+7c914479-4e89-4a4a-8b67-95bfcc99f2b7,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+6bde08f0-64df-4fca-a286-7d27867023eb,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f9f8b684-508f-4775-b188-f17163eadab6,Normal,normal_vm_create,0,0.1559,False,Normal,,0,0,0,0,0
+4cab9ec4-5fc3-47da-b7a4-511219dc3f57,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f0c495c7-c927-4ac3-a3aa-52988aff5044,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+ef22eb7c-3c4b-4dc3-b0f0-38ded6523305,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ab939f03-27c1-4893-9376-067bee671088,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+6e55b37c-9b29-478d-b96b-50d6f548bc2e,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+02560723-3924-4c12-9d04-4dd4ac87d1d2,Normal,normal_vm_create,0,0.1857,False,Normal,,0,0,0,0,0
+994e56a1-404d-4f11-9935-62e4562f5536,Normal,normal_vm_create,0,0.3048,False,Normal,,0,0,0,0,0
+c1e27398-6dc6-487f-b60c-f60e274f56dc,Normal,normal_vm_create,0,0.1824,False,Normal,,0,0,0,0,0
+cc21de4f-2e0c-4f50-b4a2-697cd862ec36,Normal,normal_vm_create,0,0.3005,False,Normal,,0,0,0,0,0
+fe9f1b2f-5897-4e16-8446-a38f13d74184,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+83f28cce-d0c7-4133-9ad9-7a0b9964f7ad,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+4d83a53b-732e-4ffc-be72-876c8dfbea5b,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+3c741b9c-e269-4347-b909-4f9380057857,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a4d3ee54-0890-441e-a340-f613595ef6c7,Normal,normal_vm_create,15,15.3335,False,Warning,isolation_forest,1,0,0,0,0
+931a1c9b-9673-4af0-9940-244fa29bb3a0,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f3a6be8e-3fc5-47e8-9c2a-0265f02eacf7,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+e399bb91-374b-4472-970e-cb13c32b9d8b,Normal,normal_vm_create,0,0.3353,False,Normal,,0,0,0,0,0
+992557c8-8beb-4c19-9dc3-9da5f0c93a6c,Normal,normal_vm_create,0,0.1214,False,Normal,,0,0,0,0,0
+79dfa657-507f-4e33-95a1-94948786f80e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e69c86a7-7825-480c-a3c8-a41990830fc7,Normal,normal_vm_create,0,0.2547,False,Normal,,0,0,0,0,0
+4750b9da-7687-4b27-80d8-83c8f66b7f7d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+cc88cf1c-53a1-4cb2-bc69-7182317bb64d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e0d022f2-1c9a-4c69-8583-9cabe94eeb25,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+f81be937-3271-4cbf-9450-8c1fcd0e2dfb,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ce4f272a-fe94-4921-acba-83411d5ecaad,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+fc7d98b7-0c8b-439b-b8e7-c552d192cc1e,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+55d26472-d9d5-4f49-8403-c68c31310569,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+7151da9d-5a3e-4579-b6e8-0cd9d562e251,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+c8e77f01-f29a-46d4-93b8-a925ba76d3ef,Normal,normal_vm_create,0,0.0749,False,Normal,,0,0,0,0,0
+b946b928-ad89-4558-bf38-b48eed784d45,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b8276e6e-4639-46eb-a1d1-d9f495eeb150,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+add058af-01b6-48ec-8f12-e41fe5623c24,Normal,normal_vm_create,0,0.2921,False,Normal,,0,0,0,0,0
+2a7879b4-bfc9-4963-a0a7-20eb87ba1348,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+fae9f8f3-6ae1-44ad-abf2-7c3b9f7b1d15,Normal,normal_vm_create,0,0.143,False,Normal,,0,0,0,0,0
+bfa42f0a-9c86-4abe-8f48-b5ff617662fb,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+fda4185c-efa8-47d8-a50c-17f6bc68b8dd,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d1bd87df-d653-4d8a-be92-918f3b5b9308,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+57e68125-c94d-44e3-b800-7f5bbc5f15af,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ca24ac02-0b21-40b3-a333-ff8c031217da,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+1a9076b2-91d2-40fa-bf95-5c6dc3c61972,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+2eef2efe-0cf9-499c-87de-edf080fc2003,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+2394cb93-120b-4f67-a90c-494466587169,Normal,normal_vm_create,0,0.2227,False,Normal,,0,0,0,0,0
+1c39b022-83f3-4cac-85b6-5e3f8dd3d90a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+78ccc27c-bffc-41b9-8144-126708cea00f,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+245a0fb4-83b1-4ca9-a545-1b2b04f6c4ac,Normal,normal_vm_create,0,0.129,False,Normal,,0,0,0,0,0
+21cb326a-9fa2-459b-b057-fb127e2b2f29,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+69e94814-1bd1-4a11-be1e-1f95169c7395,Normal,normal_vm_create,0,0.1238,False,Normal,,0,0,0,0,0
+133c3b2b-c77a-45a6-8005-da8b039a61b6,Normal,normal_vm_create,0,0.1078,False,Normal,,0,0,0,0,0
+fc3cf5b4-3f63-4a72-8bfb-c301667b23e6,Normal,normal_vm_create,0,0.2217,False,Normal,,0,0,0,0,0
+9877bb0b-a4b6-4339-a126-5587f599d327,Normal,normal_vm_create,0,0.17,False,Normal,,0,0,0,0,0
+8866dff0-f38e-49d2-a355-8b51ed1755fa,Normal,normal_vm_create,0,0.1612,False,Normal,,0,0,0,0,0
+1d1d8b34-accb-44f2-b085-842dbfea6206,Normal,normal_vm_create,0,0.1168,False,Normal,,0,0,0,0,0
+5e35e8a1-0157-4019-ab13-951ce4757fe4,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+2e8533af-1491-490a-8a43-0c98b07a03c6,Normal,normal_vm_create,0,0.2072,False,Normal,,0,0,0,0,0
+ffcc3605-a764-45b8-b7df-01d4e56d5738,Normal,normal_vm_create,0,0.1969,False,Normal,,0,0,0,0,0
+7edc4da3-09f5-4c03-b00c-fb3a4b059e62,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+6b456faa-18c1-4a4c-810c-1942a3d241e6,Normal,normal_vm_create,0,0.1481,False,Normal,,0,0,0,0,0
+a78a442f-45d8-4fe0-946f-850a9fea6477,Normal,normal_vm_create,0,0.1959,False,Normal,,0,0,0,0,0
+da8613ce-e616-4a74-9a77-7f181ad033af,Normal,normal_vm_create,0,0.1454,False,Normal,,0,0,0,0,0
+cd86e941-6e33-46a8-a7da-bdb39a68e806,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+28916392-066f-4017-a0ba-ab894b840475,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e60bba59-c885-46e1-971e-3c636c38b81e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a6a2ef91-f123-4bd2-81b9-583672f50150,Normal,normal_vm_create,0,0.1097,False,Normal,,0,0,0,0,0
+6fba2a54-e4d6-47b1-8a90-1e1ab033afee,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+edb6c42a-f601-4b26-b3fb-a7789855cd38,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+80b1120a-0dc5-405c-ab67-bf82a8c00809,Normal,normal_vm_create,0,0.0815,False,Normal,,0,0,0,0,0
+00b4eef6-a768-4bb9-a236-51871fcda983,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+fe6b033e-e527-419a-a84f-700be5e9f148,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e73f9aca-9406-4aa6-83c3-b645af08b808,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+2675b746-0f5d-4d45-b251-0440f52ee21f,Normal,normal_vm_create,0,0.2084,False,Normal,,0,0,0,0,0
+1cd8cb45-6c9b-420e-99a6-795e02936562,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ba63ff61-1d4c-49fd-96f7-c7add855bd4b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+205d2a20-2d36-46fd-b2e6-4f64ebe66860,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9ee8dcec-3a62-4c1d-8e41-82830d6641df,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+3c566166-0b50-41ec-8a16-926bbc9a6139,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+27f3c15c-9078-4457-864c-a54b8d59e9be,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+89f0d3a2-a8a7-479e-a0b9-7ea64e8fd147,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e261fd23-16d1-4fba-86cc-65b22990dab7,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+4bc6d85d-5b35-4a21-ab58-3242a63616a1,Normal,normal_vm_create,0,0.0692,False,Normal,,0,0,0,0,0
+7f1bf581-38ca-4395-82cb-7039facee46a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f5cf7c0a-dd47-4149-985e-08d24af35974,Normal,normal_vm_create,0,0.3038,False,Normal,,0,0,0,0,0
+141aa67a-6101-40f8-9832-0b7e696c2cdb,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+97a303cb-1627-4fe8-a08d-7f15a2194b21,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+9440832c-bbf4-4754-bba2-380328ae9063,Normal,normal_vm_create,0,0.0827,False,Normal,,0,0,0,0,0
+c33f2649-afab-4f58-ade4-e4270c310ed1,Normal,normal_vm_create,0,0.1372,False,Normal,,0,0,0,0,0
+3b79a8fe-3540-46d9-8a15-40af728d5bec,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d3d62052-67a3-4053-b455-d2362f394e54,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+ca752262-ad47-4b29-9864-56600c06798d,Normal,normal_vm_create,0,0.0789,False,Normal,,0,0,0,0,0
+4b459114-1c1c-4a09-9cdc-846e6831094d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+427b117e-9898-4f11-883a-a1e605bd38af,Normal,normal_vm_create,0,0.1152,False,Normal,,0,0,0,0,0
+43957d58-fe15-4a0b-b2ea-7b1e44d67448,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3c4678a4-f694-404d-80af-98120d5dec4b,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+9d00bd68-4d61-4f6e-8fd8-c912ae34efe7,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a81cca97-1f03-40a7-a6fd-3d3a56a6e5d8,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+522f8f43-fc6b-46cb-886e-21e87ac72ff8,Normal,normal_vm_create,0,0.0775,False,Normal,,0,0,0,0,0
+f3a9cf97-203b-4ba1-9c7f-3b7031c91af4,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+efe8fdd0-6a3b-456a-ad65-2448f83676f0,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+587fb900-672e-4dcd-820c-b3370e0961ff,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+94c44397-4ffd-403c-800b-e11cf1ba1c1e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b38123f1-b586-45dd-9708-5a14de01294b,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+75f52689-1afa-434f-86a5-abaab4970aa1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ba8e4832-1da1-4d2d-977d-c90e38b927d6,Normal,normal_vm_create,0,0.0682,False,Normal,,0,0,0,0,0
+9e9c0a41-24da-4864-815d-f77d885bb24a,Normal,normal_vm_create,0,0.0777,False,Normal,,0,0,0,0,0
+4dc80b1f-2e84-402e-b016-702d80670453,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ee7c872c-6cee-4953-8dd2-245f33c2b34f,Normal,normal_vm_create,0,0.1714,False,Normal,,0,0,0,0,0
+bef0ddfa-d5a9-4a68-a4f1-8cc6d7eb5e7e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b341a09a-b89e-423f-bc1f-33d14cfaf0b1,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+bdbe485b-fa7b-43a3-b701-545859e44a5f,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+a3924df2-98f0-411e-b63b-0f68196e2d11,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+32733e79-32c1-45a2-8637-3ea322f6b441,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9249917c-15e6-4f1e-89f4-ab8c45612e95,Normal,normal_vm_create,0,0.1429,False,Normal,,0,0,0,0,0
+542f9462-6c71-40b8-9513-7774af5db626,Normal,normal_vm_create,0,0.2334,False,Normal,,0,0,0,0,0
+6e60254a-75d2-4aac-9b52-8048f0a0a5a1,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+82dd05e8-44ad-4842-b126-b27f63cd06f0,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0cbaad0e-5515-439d-9dae-8f11fbea2554,Normal,normal_vm_create,0,0.0681,False,Normal,,0,0,0,0,0
+bfc77785-e7a7-40f7-a715-6c165627a218,Normal,normal_vm_create,0,0.1606,False,Normal,,0,0,0,0,0
+d8eac71a-ab55-4774-ae17-a79f8167a960,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d5795b9d-d1ef-4982-b790-4772eeaf5f30,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+7fe4a500-0974-4e4a-ad1d-4b6210619d0d,Normal,normal_vm_create,15,15.4822,False,Warning,rolling_mad,0,1,0,0,0
+0145edf4-846c-4f64-bf15-095ae8fdbf01,Normal,normal_vm_create,0,0.1021,False,Normal,,0,0,0,0,0
+2cda7429-4369-49df-9c8e-e1eedc367fd9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+6fb61742-9626-4bbb-a997-0129710bab53,Normal,normal_vm_create,0,0.0818,False,Normal,,0,0,0,0,0
+f6dcdba5-31ca-4782-bc6a-16c6ba6ab6bb,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+338a17e8-36eb-4e80-9b47-9f6496338aee,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ce346926-e47b-442c-adfe-3e8a315941f9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ab7d2395-3ec6-4ed6-88ab-83e534d45f6f,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+29960685-834a-48e4-b02d-a3a3a0a141b1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+399941dc-b0a1-4cf0-9861-56af743cb70f,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+c1749844-926c-4d61-82da-4d306cf8b1d0,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+6c08cf2b-547e-4bb6-a56c-3cf88a47d69b,Normal,normal_vm_create,0,0.2233,False,Normal,,0,0,0,0,0
+36a846d7-196e-4659-880d-cc54bf0e852d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+84198753-69b0-4fd9-84d2-bce946bf366e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b3f0dfeb-bce0-49f6-abe8-5a2894e08a0c,Normal,normal_vm_create,15,15.7547,False,Warning,isolation_forest,1,0,0,0,0
+5f3aac76-ba91-4ad8-bd0b-3c480296bd87,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b39f969e-57ce-4a1e-86d1-f725ba636f18,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e990e89b-12a2-4c0e-a5f5-c5ee8cbb4622,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+650076b3-9966-4634-ab6d-0ca8a1a5bf6b,Normal,normal_vm_create,0,0.1047,False,Normal,,0,0,0,0,0
+2007af5b-bf84-4ca2-a6b6-8e3840e4e48d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+09b75252-33b6-4d3a-bccf-6c1092f84f5c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b9381971-c160-4893-9a37-823564ef5b5f,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+c044b78e-5a87-4f79-ab62-44032a0390e4,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+ed483abc-21db-44e7-836b-dfd226f1ebc8,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+941fa9c7-af86-4961-bb11-559725820a2d,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+4cc8fa7a-e0cb-4f4e-a311-75257b6b8355,Normal,normal_vm_create,0,0.1874,False,Normal,,0,0,0,0,0
+52a35cbc-eb50-4d56-9299-412c9fe4b7d5,Normal,normal_vm_create,0,0.1989,False,Normal,,0,0,0,0,0
+57dde45c-4694-4455-860b-8c5d0e4451ab,Normal,normal_vm_create,0,0.2515,False,Normal,,0,0,0,0,0
+da7f3a10-0183-4c52-a5ed-7f23006a9a29,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+afd01354-307d-4373-8edd-61342d1c077c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ec449ada-c36c-4476-ad61-c6037b159537,Normal,normal_vm_create,0,0.151,False,Normal,,0,0,0,0,0
+f3f0a300-93e7-430c-9490-787ebecb826c,Normal,normal_vm_create,15,15.343,False,Warning,isolation_forest,1,0,0,0,0
+f4f93282-bcf8-4824-b8d5-a94095bbf968,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+ea753b8e-4ef5-4a84-8111-62e3fd1d2578,Normal,normal_vm_create,0,0.2263,False,Normal,,0,0,0,0,0
+abdb91cc-0af1-49b7-b02c-22d84065117e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+bc59f3e4-562a-48a7-b3c7-b966c2d85646,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+3f7d565f-ba3d-4143-8d41-9980e3a05f3b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+89509b96-c7df-4207-b191-f7c43444da48,Normal,normal_vm_create,0,0.2244,False,Normal,,0,0,0,0,0
+eaaf8cb2-8e42-4ca2-8a84-17af9d8f6be5,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a4bbd0cb-3e12-4bd1-bb32-e1f215a2f789,Normal,normal_vm_create,0,0.3015,False,Normal,,0,0,0,0,0
+78492b46-4279-4d67-ad91-b593b0bf7f9e,Normal,normal_vm_create,0,0.101,False,Normal,,0,0,0,0,0
+20742339-3b04-4dfc-ad63-0c30bd5b0c86,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+c596dc54-2096-4993-951b-18d22ffb7cc9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+bed52590-2c7e-43b8-a332-8fcde49e0924,Normal,normal_vm_create,0,0.1218,False,Normal,,0,0,0,0,0
+62382c9c-c68e-4232-9cf3-f175b65cbd0a,Normal,normal_vm_create,0,0.0813,False,Normal,,0,0,0,0,0
+22388a85-676a-475f-ab9c-f46861649a41,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+9d8b691d-4860-45fc-a7ac-7c2c128be235,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d339380c-4b72-445e-b2c8-5e10ca996280,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+1685adf1-2b21-45a0-b540-43da2ae0a01f,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+6c23e55d-812b-4b90-a5ec-bd546824f4a2,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e334a6bb-57f4-4800-af31-cc506c16d0d5,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e060d62c-3215-4f35-9345-5e80460f09b8,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0d87fbd3-da6e-45ab-9d4f-234ceb04417d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c4cc2a52-8b46-4491-86ec-7c717bb7500b,Normal,normal_vm_create,0,0.1387,False,Normal,,0,0,0,0,0
+7809241a-9c85-4c26-a1f3-b48b5f22df8c,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+87ba45d4-a8ca-424b-a402-5c7a36ced0ee,Normal,normal_vm_create,0,0.1945,False,Normal,,0,0,0,0,0
+dcd6a088-646c-4261-9b8a-0ee34641582a,Normal,normal_vm_create,0,0.1168,False,Normal,,0,0,0,0,0
+fb1792e6-9821-4232-b062-cb310ce40816,Normal,normal_vm_create,0,0.2769,False,Normal,,0,0,0,0,0
+f24aa7ca-cdd3-44af-81c9-850ee6555a52,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c23add18-0cab-4bf6-8d15-cac013d1e0c1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+7cf53c35-0f17-4a55-9f7f-3c678f95604e,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+4520f601-e696-4aa2-b8c3-eb6ce096c800,Normal,normal_vm_create,0,0.2074,False,Normal,,0,0,0,0,0
+824038b7-e5bc-42d0-ba6c-6df6fe34b659,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+19348ec9-4904-4ca7-b5b4-45c8c535389c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+179b133c-0530-4ebf-8998-18d49f35ef45,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8c2fb984-10c8-46da-bfe5-161f5ff07938,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+6c39865d-5547-4b63-b131-1d0c0b9229a9,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+c12f6fb6-79f1-462a-b843-fbdd1926cb79,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+911553fc-d66f-4b39-beca-4eb19084393e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+72012bff-2843-447a-8103-8b826ffc4243,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+e643dc25-3006-41f4-947e-4047c09a4ce7,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+d4829759-b5dc-4d0c-b1b2-2e1f2dedeabe,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0a444d64-92f1-4f36-bf0b-8c12cb61371c,Normal,normal_vm_create,0,0.1022,False,Normal,,0,0,0,0,0
+7cb9a6f2-87d8-41ba-bd4d-0cca598c7e57,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+dac8f3b9-5d01-4074-920e-e64a46d1f964,Normal,normal_vm_create,0,0.1033,False,Normal,,0,0,0,0,0
+a7cb862c-7f07-438f-bf7a-5dca8fc12d61,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+de7f08da-879d-4d1f-b285-ea52268b9eed,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+bf635812-737e-45de-ba90-3f17c95d6ef9,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+936d595e-0da4-463d-bfde-1483f70cc2e9,Normal,normal_vm_create,0,0.1571,False,Normal,,0,0,0,0,0
+af982e8c-6e66-49c6-b897-4081ddfba15e,Normal,normal_vm_create,0,0.1081,False,Normal,,0,0,0,0,0
+bbf06dff-ae97-4906-85b8-2a36f3977b73,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+95d1e909-7bb2-4ecb-a203-b09ef1f0c0e2,Normal,normal_vm_create,0,0.2,False,Normal,,0,0,0,0,0
+12bc116e-d6ae-4d11-aa47-cd17699ba95c,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+6223c935-9c42-437e-bec7-7a90c53fe3d0,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+dbc77e8e-0cc0-487b-9d25-923cba6b8526,Normal,normal_vm_create,0,0.1249,False,Normal,,0,0,0,0,0
+15ae774e-9b89-4fe4-aaa3-3a0883ecda35,Normal,normal_vm_create,0,0.0741,False,Normal,,0,0,0,0,0
+5bd984e1-d6c7-435b-9fb9-fc6856982e8a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+869cbb85-c948-4b75-810a-7b2922954ed3,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+2546c786-d669-45eb-9fe7-bfacef74e522,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+241243a8-331a-4c85-9a2e-bbc8f317d52d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f9b2ecd2-4256-4881-9281-abe95d089249,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+086f9a2b-c040-475a-92b6-34f1c76eeab9,Normal,normal_vm_create,0,0.1136,False,Normal,,0,0,0,0,0
+7d52e1da-8b10-4180-811e-f6b0d785faf4,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+df05fcaa-7f99-4a44-9734-e409bf0ac99d,Normal,normal_vm_create,15,15.2331,False,Warning,isolation_forest,1,0,0,0,0
+48fa4859-f391-4113-bf55-9a5bfa40b079,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+a89229f8-ca11-470b-bf1a-07fde7bc9e38,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+b4a5bfe4-c86c-42ac-ae98-f8b0818168f3,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+2ebd94a6-568b-4342-bf29-08d5d13668d7,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+7db40473-f177-4ae1-a999-d638aa3d83f0,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+073482cd-7259-40fe-8d90-12d3e11e10fe,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+c76cbff1-025e-4312-bc33-85989b7af47b,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+d19bfd06-640a-41e8-935b-332a4571c39e,Normal,normal_vm_create,0,0.1401,False,Normal,,0,0,0,0,0
+6415b12a-15b5-4fe5-b4ac-32d7d612fd78,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8674254c-5090-4680-99b7-b81725d15b1e,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+32abfdcb-4734-43a1-8e4a-64c057c20095,Normal,normal_vm_create,0,0.1188,False,Normal,,0,0,0,0,0
+8d519584-22a5-45da-be57-d4f37ba4547e,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+43625f80-ea59-4340-9a0f-4ba8a5c7b05c,Normal,normal_vm_create,0,0.2147,False,Normal,,0,0,0,0,0
+ef102d58-165a-44f8-b3bd-5270d7295616,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+7920d84f-9cf6-4dbb-a627-18946cc43c08,Normal,normal_vm_create,0,0.3751,False,Normal,,0,0,0,0,0
+1bc40815-98fa-4693-bdb0-30e8911c47e5,Normal,normal_vm_create,0,0.1127,False,Normal,,0,0,0,0,0
+113ee580-d3ee-4249-a7f1-67e4cdf2ca70,Normal,normal_vm_create,15,15.5262,False,Warning,isolation_forest,1,0,0,0,0
+ca124b51-04fc-46e9-8cae-497a752f37f1,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+8efa567f-8d48-4cca-9c29-5a1aa4424885,Normal,normal_vm_create,0,0.148,False,Normal,,0,0,0,0,0
+5c32ca10-b5ee-4ea2-87d9-aa6ba349fea8,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+c51bb24d-7331-4b6a-b3e0-006e3110454b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+6df175f2-f2f1-4005-9048-958484996ce9,Normal,normal_vm_create,0,0.1001,False,Normal,,0,0,0,0,0
+0ccfd0ca-937a-4a4b-ad97-5efa866bd993,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+fe44a95e-c990-488f-a90d-16b0402ef35c,Normal,normal_vm_create,0,0.1938,False,Normal,,0,0,0,0,0
+f5be34df-192a-41bb-a213-b6c941a1a9c6,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+7a168f21-5e9c-41ad-8de0-0108e98f588d,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+11d1c2ec-fca9-4b12-8d06-f8f57b9d00bf,Normal,normal_vm_create,0,0.1608,False,Normal,,0,0,0,0,0
+825514bb-2524-4701-8db3-7406627664b2,Normal,normal_vm_create,0,0.2,False,Normal,,0,0,0,0,0
+1b317fc4-0ec4-42dc-8e63-2ad4883a2e03,Normal,normal_vm_create,15,15.4359,False,Warning,rolling_mad,0,1,0,0,0
+96a51daa-6c36-431a-b3c0-74809c2bf1ab,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+f2722586-2498-4d62-aa1c-be6a5bb4c23d,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+072b4855-ee46-41c4-8353-4c3fbe15e9e7,Normal,normal_vm_create,0,0.1132,False,Normal,,0,0,0,0,0
+0489aaf8-d554-487c-945d-89e5118e8dba,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+cb3cfe1e-8f98-4111-80f0-01492f43890e,Normal,normal_vm_create,0,0.3857,False,Normal,,0,0,0,0,0
+d0b714ee-a835-4ad8-a054-0e31655d831f,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+b1179384-2854-48ad-a1f0-bb017aa22fbc,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+af7f186f-42be-41a9-b4fd-639f82d863c9,Normal,normal_vm_create,0,0.0792,False,Normal,,0,0,0,0,0
+759c6652-5e60-4da9-ac37-0f337774162c,Normal,normal_vm_create,0,0.1397,False,Normal,,0,0,0,0,0
+419311fe-28b6-46ba-8b97-0541b5395f90,Normal,normal_vm_create,0,0.3671,False,Normal,,0,0,0,0,0
+12e09722-af8f-4e57-ae7a-c06e18c80eb4,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+0db45038-8ac0-41c7-a21e-e22be6f4b322,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+1eda4660-b42c-47c4-9067-2224b975b172,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+f8c56aba-3e79-4f20-90aa-302d1d99f55c,Normal,normal_vm_create,0,0.1093,False,Normal,,0,0,0,0,0
+3aaf8566-365d-41b9-ac19-4989a67f1751,Normal,normal_vm_create,0,0.234,False,Normal,,0,0,0,0,0
+a56c26ff-1d24-48bf-a0a5-2a39556d9c20,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+1a35ec91-eb9a-468f-9c94-d8b1fb88694e,Normal,normal_vm_create,0,0.2489,False,Normal,,0,0,0,0,0
+b40fbdde-b25d-4576-a811-059f04316f0a,Normal,normal_vm_create,0,0.0956,False,Normal,,0,0,0,0,0
+6538f5da-e28c-410e-8b04-9f9b2ee05dd5,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+940525ef-d10e-438b-a032-b33cb8570efa,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+393ce842-5a87-4637-8306-e977c9c5e1d2,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+73e9d331-6b6d-4f8a-93fa-9f60c14f47e2,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+56ce3042-dee7-47ea-849a-a01e829a34e2,Normal,normal_vm_create,0,0.0685,False,Normal,,0,0,0,0,0
+3bcca1a3-6e24-47c8-83b7-709f05ddcc10,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0feb5e49-c9f6-40b7-8884-076d8e1a02b0,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+50fc1899-0ea9-4536-b35b-21b046ce2b83,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+4605204f-b71b-4112-8230-5bdc6c8d97e1,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+09e33ca9-6af6-4c8c-863f-24ac19c3dfa8,Normal,normal_vm_create,0,0.147,False,Normal,,0,0,0,0,0
+6d2605ef-2883-4904-b07b-5fe3d3d46dfc,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+f473baca-2dec-4dc1-8721-359da13ec21d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+367acb12-0c36-4a90-9598-eaa7b8ae464e,Normal,normal_vm_create,0,0.3905,False,Normal,,0,0,0,0,0
+52e17d47-bdef-4b03-a475-74062b23028c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e22a5d27-8c50-4e07-af6d-2ea7660e0f7a,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+73bd3e10-4f0e-4625-a25f-3651e998a88d,Normal,normal_vm_create,0,0.3137,False,Normal,,0,0,0,0,0
+9ed2d9dc-72e8-4a00-a1ee-f6412b68e91c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+526e1745-a90f-48be-b213-530605030a6c,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+006bff95-7d2e-4b70-a138-bea9f6d082cb,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e836db8c-2356-4bfd-8f78-22c6a380f815,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0444cdfe-eb37-483a-aa75-04b1b71bb823,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+60a5212a-70a2-46f5-9bde-fdf30c9ca2e6,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+ad1af327-d32a-4d5b-b0e1-1169142c206a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+68b8bb0c-ff42-4ea6-a10b-3a702ddf006a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+bf2c675d-dd6f-40be-a9ab-f0d3985342b9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+295753ae-069d-4a86-a378-a28bbd1217c7,Normal,normal_vm_create,0,0.1162,False,Normal,,0,0,0,0,0
+3b742985-a209-4734-a8b9-f95a933ade9e,Normal,normal_vm_create,0,0.0836,False,Normal,,0,0,0,0,0
+3b166f58-38dc-45d2-9465-f3d2026fad92,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ee4e8104-f135-450f-9533-7615817c24c6,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+4293940c-fe43-4217-9aee-443706508063,Normal,normal_vm_create,0,0.0808,False,Normal,,0,0,0,0,0
+2cfb27bb-b4b8-4fe4-8208-c7e3b798015d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+48de373a-7d30-47d2-b344-c5e3ecaf6997,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9f267943-ad69-46a1-81d6-6e2a7ca57e51,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+092a22ea-e00f-4f14-8190-e142b9719f70,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+dadd8e2e-ecc0-4875-9c6d-998a1ad44b0b,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9dbd0588-1069-4086-9a74-6b32222cea90,Normal,normal_vm_create,0,0.1427,False,Normal,,0,0,0,0,0
+79318f00-1344-4de6-b1ca-3b4e96d75855,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d2d29293-962e-4830-826c-fa4cdf48f4f2,Normal,normal_vm_create,0,0.0752,False,Normal,,0,0,0,0,0
+171217a9-ff11-442b-a19e-530c09078092,Normal,normal_vm_create,0,0.0756,False,Normal,,0,0,0,0,0
+5acd3d51-9a6b-4932-9989-1e42a8078865,Normal,normal_vm_create,0,0.0788,False,Normal,,0,0,0,0,0
+e7394b99-844f-4056-9e1f-da06532766d5,Normal,normal_vm_create,0,0.1434,False,Normal,,0,0,0,0,0
+7ed53430-ad8c-488c-9f89-6ce2ada09771,Normal,normal_vm_create,0,0.2699,False,Normal,,0,0,0,0,0
+b593dc56-aed5-4f9b-a104-b837f18cf30a,Normal,normal_vm_create,0,0.2572,False,Normal,,0,0,0,0,0
+080dd499-5af2-4baf-9ff4-f1f4c89d179d,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+240efdad-39df-4d18-a898-6fee2d08dd95,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c09b0df7-cf1b-4736-9aa5-c4094a8a8f22,Normal,normal_vm_create,0,0.2029,False,Normal,,0,0,0,0,0
+536c168a-d924-41ea-a242-98bb425db5c5,Normal,normal_vm_create,0,0.2142,False,Normal,,0,0,0,0,0
+64212d64-b7b2-48dd-9e15-088e35dc38e9,Normal,normal_vm_create,0,0.0746,False,Normal,,0,0,0,0,0
+7a71123d-047a-4219-9792-6033a113c703,Normal,normal_vm_create,15,15.554,False,Warning,isolation_forest,1,0,0,0,0
+f1661b2a-2e79-452c-a80d-aad163dca18a,Normal,normal_vm_create,0,0.0833,False,Normal,,0,0,0,0,0
+951e3540-4e2b-42b6-b27f-72e95e55a270,Normal,normal_vm_create,0,0.074,False,Normal,,0,0,0,0,0
+4b6c797a-f96d-4ffe-99a1-969ee935f9c3,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+7790c7a7-00f2-4b19-8d71-1b551fa18a29,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+d37e9cdf-2a87-408a-9b8b-a84bb7c5a93e,Normal,normal_vm_create,0,0.0699,False,Normal,,0,0,0,0,0
+02e85c3f-84fc-43f0-84f1-7de48feaa066,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e248ec31-e8dc-463a-b895-231c2cc49025,Normal,normal_vm_create,0,0.2233,False,Normal,,0,0,0,0,0
+8e8a0aed-4e77-4bdc-b09f-b43428b49add,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+1927312e-fcd3-462c-a443-46a81cd5fa8a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f9b545a0-6a79-4377-bd09-83a362f201e1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a80e89c7-1ce2-41e1-99f4-8f41e91facdb,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+bd75bf05-4072-401c-bfe3-a09f3b98488e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0481a61d-ae71-42c5-80a1-ff072e6b5497,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+7ca3d2a0-7f3e-4acf-95a7-a277e569e6c7,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+316efd26-49e9-4da1-9489-d3ebd3bfc5cf,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+2d9e8da4-b498-463e-8673-3cae4ee776ac,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+55f3bf0f-e031-4aea-ab1f-62b5c4d22493,Normal,normal_vm_create,0,0.1462,False,Normal,,0,0,0,0,0
+5b29265c-c0cf-4c6f-aaa4-ae6ff522c899,Normal,normal_vm_create,0,0.3058,False,Normal,,0,0,0,0,0
+3fc8dad6-c1e8-4ee6-bc6d-09791674a13d,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+106bb7a1-125d-47ef-8c66-27f68a0f54b8,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+5b9b1720-3bea-4a1f-9156-e8abf30aa5ff,Normal,normal_vm_create,0,0.299,False,Normal,,0,0,0,0,0
+a2d7b1e0-7fdf-4f5f-9ea6-0dbd10cf11a9,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0ec03be4-933b-4591-b2d9-7f494a020fea,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a314236a-9a04-48c6-8928-fe3ab5be42da,Normal,normal_vm_create,0,0.3997,False,Normal,,0,0,0,0,0
+db6eb50c-ec01-4de9-8a2b-3d118ae2d553,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+36b1cbe3-629a-4b82-9df1-d899610a8abe,Normal,normal_vm_create,0,0.0759,False,Normal,,0,0,0,0,0
+1a1839e5-2fb8-47ea-92dd-a291dce8553d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+5a4e004a-004f-4326-98c0-58149d2a5082,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3a4ddadd-5833-4f9d-8fc3-6a8bd56b331a,Normal,normal_vm_create,0,0.2631,False,Normal,,0,0,0,0,0
+63cada6f-8d0c-46e9-8f86-ea8088080ca3,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+061e64b2-d0f0-4f8e-8292-fb2b3b17e58f,Normal,normal_vm_create,0,0.1501,False,Normal,,0,0,0,0,0
+5c161536-c57e-45db-bc43-b1a4394b1f57,Normal,normal_vm_create,0,0.1197,False,Normal,,0,0,0,0,0
+ac9cc595-b21d-4863-9cac-31a6a4f13b2c,Normal,normal_vm_create,0,0.1229,False,Normal,,0,0,0,0,0
+ea94e0a5-352e-44d8-bd8f-732852a807c1,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+e1cd8c5e-6e3d-4425-b279-80db3c4adf4a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+18c6f89b-4ad0-48e0-9771-c31ec769d8d7,Normal,normal_vm_create,0,0.102,False,Normal,,0,0,0,0,0
+963eea7a-3abd-4b89-a4fb-8c9923791b3e,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+7cc10979-3f35-4a6a-9423-fbde3b05712a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+511bb3f7-8dc6-48d8-8465-6ae2bcdd7f26,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+c63b1d27-88a1-4bb6-b1cd-b89d00586448,Normal,normal_vm_create,0,0.112,False,Normal,,0,0,0,0,0
+ec0f6788-4e4e-45c2-b2ca-20ecba426d54,Normal,normal_vm_create,0,0.3104,False,Normal,,0,0,0,0,0
+91807db5-c505-4307-afc1-3e32bee9eedc,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a706d4e5-c18e-46db-9986-a8a87b13025f,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+1021942a-a57f-4009-8eb4-2b3423617be9,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+58f3f0cc-253f-4ad7-b399-9ad5daa37096,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+18027701-58cc-4bff-8b0f-afefbf093d3d,Normal,normal_vm_create,0,0.1961,False,Normal,,0,0,0,0,0
+e94688ff-ba22-4edd-b100-fc43f73b31d7,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+759119a5-3cf9-43db-b8d7-c02c110621f4,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+b9c64705-6b61-40d5-8c3b-ebf63c6b2946,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+5e11fa85-07b8-49d0-a19e-b4f6ea6bf03c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b252497f-96fd-40a0-b2e7-ba3509d64eed,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+d2098146-d86e-47a5-96b5-ca0863a76dce,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+692665cd-dd0d-49f4-99e1-738725b8a929,Normal,normal_vm_create,60,60.1036,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b7b88489-1f35-42fb-945f-dd4ab2384cf8,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e2478de5-8b1d-4f5e-aae7-3df056b76fe4,Normal,normal_vm_create,0,0.2,False,Normal,,0,0,0,0,0
+cdc3b4b6-6c2d-45b0-b978-613b2f23f41a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+e31b61fa-7e90-49ab-b876-486575ed991a,Normal,normal_vm_create,0,0.1349,False,Normal,,0,0,0,0,0
+37aa97ed-38bc-4721-8d6d-8a84170dfa1e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+70195cd9-9fc7-4442-8d61-dd8dc9ad8675,Normal,normal_vm_create,0,0.0854,False,Normal,,0,0,0,0,0
+4d2e6d37-d2c6-409a-9385-37d2c3609298,Normal,normal_vm_create,0,0.2595,False,Normal,,0,0,0,0,0
+224d8ad2-1031-4958-a90b-aa088837be5d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+b3d848c2-4c79-4e30-8554-7c391ac2bf13,Normal,normal_vm_create,0,0.1963,False,Normal,,0,0,0,0,0
+2bfe7163-ee2d-4e60-b5ed-04145535b27d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9206cb31-9e02-4326-a64c-105ba8f48f96,Normal,normal_vm_create,0,0.1033,False,Normal,,0,0,0,0,0
+854807f8-4a0a-4271-8b00-54d396160a8d,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+fe45bb2c-b122-45eb-9b09-6c3143071686,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3d047065-6b1a-42d2-a595-fa1212a1fcb7,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+5e13d0f9-3d7f-4713-9b94-621bf2767d60,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+7970c066-1370-4844-9a50-3365d26ed6fb,Normal,normal_vm_create,0,0.0922,False,Normal,,0,0,0,0,0
+c161c88e-6cf7-4320-83b2-d595e2fbc243,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+6ef9bf9f-d87f-4509-8e62-679c6abbf981,Normal,normal_vm_create,0,0.1861,False,Normal,,0,0,0,0,0
+9fea56c5-e5da-4d07-9031-5523223aca20,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0ad5d141-2c9e-4afd-ab86-2c8e5fa3a287,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+1dd1f7f1-d170-46a8-ab0f-50d6f082de89,Normal,normal_vm_create,0,0.297,False,Normal,,0,0,0,0,0
+7f9b5ee9-3483-4289-bbce-9628d2095bb6,Normal,normal_vm_create,0,0.1034,False,Normal,,0,0,0,0,0
+e4cf9e2a-b63a-4347-b991-e5f70df09bfa,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+331d121c-63d6-45b9-bf09-d42be8f560aa,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+72f5f003-a18d-46d8-9591-2d387e351b64,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+437ce137-24bd-49f2-86ee-cf49db092ac2,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+cf3b397b-6eff-462b-be1f-041759e69397,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0c851a87-e7fb-4a35-8ce4-9f7e2fdb3ddc,Normal,normal_vm_create,0,0.139,False,Normal,,0,0,0,0,0
+3243a49d-03e4-44d5-ba19-4449b3495fb0,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+0885a7d3-6fd5-4ed1-ad3a-9d066b9cf3e5,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+255a9398-da59-4895-ba40-5e054be69ed8,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+7bd7fa67-1181-4932-8229-a148d5d4cc96,Normal,normal_vm_create,0,0.1056,False,Normal,,0,0,0,0,0
+4cfec820-1863-4024-ab3a-75e239b56573,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+a185ee87-1bdc-441a-8590-53edb3fef2a7,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8f88f816-a6e3-4d3d-8dcb-eedb8ec7ff49,Normal,normal_vm_create,0,0.1062,False,Normal,,0,0,0,0,0
+7ddaf2c2-f035-4794-a491-da16a8be4645,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+f3b63ea1-7747-412e-8ecb-2712e3167955,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+dbeb8c89-8efd-4442-af14-3e70d3fed7ed,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+9cdb2ec1-6519-4cf1-80af-affdbd0f7510,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0b047e8b-25a4-4827-b8e2-598ce1e55e71,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ec2ee0e6-05ae-4acd-a83f-67b02d4c6939,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+07d463fd-683d-476e-adef-56430d76e371,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8c70c6d2-4008-4ab4-afc8-f8dd74e57511,Normal,normal_vm_create,0,0.1258,False,Normal,,0,0,0,0,0
+4023a409-ce0d-4410-95b0-bc796dca1e5a,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+92f65424-ef94-480d-9dff-121a9e18e1dc,Normal,normal_vm_create,0,0.0683,False,Normal,,0,0,0,0,0
+24054e09-252d-4b20-b7f8-c6cb9176937f,Normal,normal_vm_create,0,0.1098,False,Normal,,0,0,0,0,0
+6cc2b54f-c555-449e-8590-f16524e1358f,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+dbefab17-b788-4b12-bbf9-5728c3e908f1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a8d71c2e-5c2d-41fe-97e1-f1fc5e2ee48e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ba40f9c5-a0d8-4922-9e3a-8d4904ce797c,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+5bdbb4af-8fc2-409f-a3ae-370943fcce29,Normal,normal_vm_create,0,0.2354,False,Normal,,0,0,0,0,0
+12ed8027-1ec4-4e01-b680-5d77611478be,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+6552532a-d269-429c-bb3d-8200a8db7681,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+cc312902-bc83-4eac-8999-dfb7d581c638,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+a8773243-3a83-47c7-8c3b-7bfa1808ef90,Normal,normal_vm_create,0,0.3184,False,Normal,,0,0,0,0,0
+5fa74a66-54da-4184-9397-3af1587daf90,Normal,normal_vm_create,0,0.1277,False,Normal,,0,0,0,0,0
+c111bbe1-2d7c-4260-9535-7f8294448ed1,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0ef38aa4-9284-4604-a77c-191729a65a67,Normal,normal_vm_create,0,0.1605,False,Normal,,0,0,0,0,0
+245be5f1-fe3b-4428-bd75-26cd64bc39c0,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+5bab4033-a724-4c53-91c7-3212601c105e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+24ea2ea8-937e-4eec-971b-e5694f5bce30,Normal,normal_vm_create,0,0.2718,False,Normal,,0,0,0,0,0
+9db7f88d-7ea0-41f5-a7a2-c716a89ef368,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+3c643679-7493-4f27-87cd-8614863320fd,Normal,normal_vm_create,0,0.0775,False,Normal,,0,0,0,0,0
+1788af6d-d7c6-4037-9e50-0195be6c9bbf,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+8fc5a6b3-7f50-40ea-9922-378b289d8376,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+4e431f1f-fc6f-45f5-8725-7648ae3bd9e2,Normal,normal_vm_create,0,0.0674,False,Normal,,0,0,0,0,0
+fca33dd0-c99a-4a12-bc72-0f9322ade9c3,Normal,normal_vm_create,0,0.2,False,Normal,,0,0,0,0,0
+63623f3f-ad04-42ff-93f6-4d7592ed1fb2,Normal,normal_vm_create,0,0.0697,False,Normal,,0,0,0,0,0
+e3755735-b91a-4b84-bb71-914eeb4eefbf,Normal,normal_vm_create,0,0.1175,False,Normal,,0,0,0,0,0
+e95b32ec-d6cc-4585-b94c-69191925ae74,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+ca252321-5ac0-4b6a-8a2c-0a1b5bc3940e,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+53de7192-dc3e-4787-8dac-fe4bf2da5bee,Normal,normal_vm_create,0,0.2,False,Normal,,0,0,0,0,0
+35dd53ba-b52e-4c86-ba55-0b518462b760,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+1acb2b1e-e7dc-4751-aa63-4f96a4d6359c,Normal,normal_vm_create,0,0.0965,False,Normal,,0,0,0,0,0
+4a956add-875a-4c29-82b7-1c887ed65fa0,Normal,normal_vm_create,25,25.1,True,Warning,unseen_transition,0,0,0,1,0
+0cdc8378-e407-4eb5-b457-0b4f60529d18,Normal,normal_vm_create,0,0.1,False,Normal,,0,0,0,0,0
+0a49532c-9ec4-4654-a05d-10c1c7391a4c,Normal,normal_vm_create,0,0.2173,False,Normal,,0,0,0,0,0
+849377d8-05bb-4088-b738-ad97fd70f787,Normal,normal_vm_create,0,0.0694,False,Normal,,0,0,0,0,0
+68f4256e-bca9-4787-bd67-8f79a72199e6,Normal,normal_vm_create,0,0.1005,False,Normal,,0,0,0,0,0
+fa91d7de-0896-41e1-a733-0260d1e20e89,Anomaly,dhcp_off,60,60.4,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+30fccdc4-a449-47f4-b769-0aa8e7a52079,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+e3704f12-9c67-4dbc-9c8a-ff413742f3d4,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+08a6ad88-7537-4a6d-9da2-ddf8d6cc6ff3,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+244db2cc-c435-494f-bd4d-6140c8405f80,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+27fdf96f-82d3-4ec7-a84e-401d147b8c94,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+24528839-511e-4067-8ab6-0cde340c9efc,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+3f5bc6b3-47c0-4e5d-ab91-fb46e3c7bcea,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+773b6615-e475-4ad6-88fc-73ade87f1a79,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+51865cd0-9126-40f6-83b9-2487e4aa2830,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+c0e03177-9415-42c7-b76e-024ee27ad4e5,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+713ec47c-f5fe-4496-a8c2-a31740dffcf3,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+9e6d0443-28cf-479f-9930-65897ab71836,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+01c942ae-7fb8-4c31-9815-eb4d67e618e2,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+af208a2c-9c1e-41fc-a762-090a138d59f7,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b8cd60a8-45ec-492b-85bd-dac8c60419ac,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+d263534d-370d-4ace-b7e3-b6d5300a5329,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+8f586ae9-fabc-47dd-b850-a3a3cf6403b2,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+c8a22e7a-7e5b-43e4-a5be-43b57966d793,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+50dcf836-e341-43bb-926a-111cbbc633e1,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+75b84990-6ef2-4e22-b937-acbccd625617,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+14a4adc5-d111-46ba-8aab-434fb0f940bf,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+c971926f-7514-47da-a82a-eee9bfcea485,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+70705d45-0323-4569-ae7b-9e490247bd12,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+2de29bd6-5ae6-4ff9-a0b9-80621fcc83db,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+e783f66a-59e7-453a-9a5e-2cbda345b4a7,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+ca213c8f-f22b-43bb-939f-063fb45fb421,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+50c2e1cc-3225-4fd7-b128-bf90aaa0513c,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+bceb4876-b31e-4c0b-ba47-d6163fa3db8a,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+8e552338-4cbe-40bc-a68e-cb717a5cd36f,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+47f2bb45-b27b-4d01-9530-c358606159c4,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+bf391d16-b7cb-4038-8413-42f8af438058,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+8657281b-be62-4aa1-b4a0-54a1a14ba588,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+9202a333-bddc-4528-822d-c495329fb8e1,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+21929a3c-d87a-4fb7-82a9-1eb943b4625b,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b412143a-2d24-46a0-90ca-8f1f3b1edee4,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+05a4bacf-de01-4b8a-ac10-73c504d9ccf4,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+5b26dfde-ee71-4569-a999-ba52b9b6b376,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b4409861-d194-4549-b98f-113cac3bca20,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b76c07d8-dc5d-43e8-8ca9-c0b8b4d9081b,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+6fc9d379-d327-4b03-9d89-091660012169,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+ab6e0768-0aa7-4018-bcaf-72e569bacccc,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+26597751-9746-450c-8122-bc03e80fe8cf,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+709900d6-2875-458c-9647-23c3f28b7e10,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+e625f3c6-f475-44c9-849c-8c45f754d9af,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+6fd384af-0e2f-44db-8f18-244880a13669,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+f1433bbf-897d-45e8-b278-da980ea44911,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+fb2982a0-be70-4648-9610-f68851037c04,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+d02e58ce-9d12-4f36-83f4-471a6a549207,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+86faa4b6-f24d-4a9c-bd4c-eac19fd63742,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+d6887d2a-19a7-4136-a5f8-db6b8163bd29,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+79e15cfe-0423-47b9-ad91-52b3f86690ac,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+adae1c0d-0c8c-48e6-9bd0-fd17ed095fb4,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+e1c6a326-346a-4b01-9347-766043bcd0d8,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+6164102a-ed09-4d4d-87d3-c0dc77be6938,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+f05fad14-ce00-40ae-b8b8-3f7ab8bce2d2,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+af6c83db-4720-4b81-af30-bbf64670d687,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+8d468f97-d103-4116-8cb8-80cb1d480ebd,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+bccbca48-e297-4dd3-ae2d-fe5861e33537,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+469df9b5-e2e6-4930-ab23-70544cd13147,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+c222bad8-7599-47e4-83d6-214194645c26,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+bc271d54-7726-41cb-99e0-8b88d50fed57,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b2b990ea-9378-49e3-91a5-2f6a7f7f8a89,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+dad0b303-c35f-4546-ba43-bb32a01483a3,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+fe6f61e4-723d-4594-add1-3698b0740e3e,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+fc1fe029-c1fb-40fc-8511-481a74d83ccf,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+d57d50cd-f057-4ef3-b03b-abc9ff08f331,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+ffb5ad02-8dd9-4387-93a2-792efd317eef,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+d421ec74-f928-40d2-8b3d-54248f747aca,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+c7b2eb6f-52b3-476a-83bb-366e2ffd4457,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+90390b25-8b8a-41cf-9b92-af01d91bee50,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+4ab9ce44-7731-46a2-b614-e87720053e2a,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+08f5b2e1-3ff7-4c96-949c-567ffbee6f88,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+e855155b-9708-47b2-aa88-76e64bf28593,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+e3210d12-e604-4362-8d4e-6be4f564190a,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+bed78e89-b344-494a-b702-aedb029edbf3,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+cd8bb2c7-a471-48d3-9a62-c5d146e01d21,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+70cc2e6d-460a-43c2-be80-08e53ca63b5f,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+5917ca89-135c-4ed4-8d42-a4ca5f4b6f26,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+8d6442e8-f234-4f4c-8435-7ffca9819f16,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+240559ff-53c9-4924-ad88-cc6ec18e3495,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+0010ba30-f791-456e-94c0-4a490003e7aa,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+a7fcffcd-e1bb-44f1-943c-20bc2df17a5c,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+8ad8aec0-a4bf-42ee-a9a3-d85c46d52dc9,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+6a1557e8-b40e-49d9-b24b-c4209831c366,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+f1a9440d-a355-4b83-9e3e-b27d260c2e87,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+a658137e-58a1-4764-a005-2807005bd8e5,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+64442510-2210-4f8b-a672-c92e1107b4f0,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+0dd8b65d-e288-4a50-b58a-994d0c286f2f,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+591dc257-b76e-42ab-ae36-03827458cb5e,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+812a8d87-c784-4ddd-8d51-d19b63f535e5,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b3473a31-1c84-4da4-bfd8-239d0087b62a,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+f794178c-4b9a-4f74-8d6e-cd8c8b63bc5a,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+f0d54d6f-ff64-4e9e-beda-59e52b3c17ff,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+253cce17-2625-43c8-8381-1e99d8aa0082,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+22a107dc-0bdc-4a96-98a1-6db007a8dcfc,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+c971d946-d948-4d3d-be97-e8791000e7a9,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+59fcb7b3-1bdc-46a8-ad04-ceb62b871035,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+5a6b5e67-d0e0-4143-b2f6-efcd469a958b,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+41ebae25-8338-4fd4-a36b-40bdfdabf732,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+28246907-2db9-4909-80af-a7e9bded2825,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b79d1e86-dd5c-4262-9206-9c976692a88f,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+0c422ba7-0715-4226-87a6-035134d1aff5,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+ca3ce232-8426-48c0-8ed6-da5da0bdd4cc,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+ea8d21c1-5d24-42b4-be09-6a7e06ed8bf2,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+428bd5c1-5089-4596-90dd-cafaa6c9cb69,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+63e8c6a1-86c8-458f-bf75-17e9a64261a5,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+eaf8a42e-f0e9-47d9-bb2a-9c98bee7500e,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b4bf3ff9-7333-4139-946f-21019d700cbb,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+01f9e6cd-0717-4ba3-95ce-1227d3925631,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+87c238fb-cb58-4fb5-834d-db6bb00b48de,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+95480f7f-677a-415e-834c-d9cdcbcbde52,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+2f12b196-ae96-4729-9900-f3093f54a3de,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+91695a0b-5dab-4c63-b2f2-7dd067f0e5c9,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+268e1cfe-fdfb-46c0-804b-6b00f56ccbf4,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+516dc33c-304b-4cc0-b3df-33c8cbc935d8,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b99f0435-2e0b-441b-b56a-c6ab1aa0c66e,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+04d1479f-ae3c-47f1-a1c7-05daf8c0dc39,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+64ecf95c-5d15-495b-9d99-93f5f0e9008c,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+1ced1518-f2a6-4b44-89de-7777b1328dd5,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+147c6404-ef1d-47f8-8469-64ed0532f017,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+511bd2cd-5497-4b27-b1a8-98e8680d3320,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+56b8e26a-1ce7-460d-a6e5-d60f2ffbf7fc,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+1dfc224d-f576-425d-be45-f1c60e7999c9,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+6fc3481f-9c88-43b8-b802-aa3f3ca4e2af,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+8b958007-b5a0-4e11-9964-0fb8cff80ce9,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+9fc3a013-d1fc-46cc-a967-476f142ea058,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+6834cd72-684c-4026-84c5-1d32f4a774de,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+d73cfcdd-6652-422f-b594-87c2cc2393ac,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+16a631de-184a-49d0-9d1c-f7f812af833e,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+dff70296-53e4-4e6e-9adb-fe98880adff6,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+8f359713-5b0f-4315-b433-53e962472274,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+6e9f8460-abb8-4d36-8407-97c1036ec2ee,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+ba0a67ee-7b54-4d91-b205-02279edfaa9d,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+a88e00c7-5cdc-4165-acbc-944a83dc4a07,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+28d0d747-fc54-4e04-9518-1d846ae40a6f,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+be165d91-c40d-49de-918c-b1bc44d3815d,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+2660f2af-d7e1-4084-b2a1-24bdeb209918,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+da21a406-f459-45b9-a965-ea6f6616d3ce,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+c7710416-e07e-40e3-978a-c7537db419ed,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+c4c3c327-6281-46ba-81a4-cee5afe1f36a,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b2223855-eb51-4835-b271-05e6ad8b0c59,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+547fc05d-0140-418b-9ace-24549e22f4b3,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b0410a74-360e-4f51-bd50-c4bd39d2804a,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+ae33ef57-1313-451d-8946-d748a6cdee8d,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+d96a877d-9447-4948-84c2-10275482d039,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+27e99934-8a9b-4fde-a7b1-3f6f6c6b6e65,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+d2b01c01-d2fb-4b38-a78e-d88fc1dd1e68,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+c4be254d-cdaf-4de6-9797-0887c97967e3,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+d8c338a3-c4d4-47b0-b8f6-af42117d7700,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+fb906311-406c-46f3-83b7-7205ba056bb4,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+e9677b1b-ad9a-4481-b402-f105e9536320,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+57645685-aea1-4d5d-a396-ed7bb0830b6a,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+ae230a07-9272-4253-9912-73542bc08268,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+00f55f95-aaad-4d59-9f72-5d6641b914bc,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+bfda8ac5-721e-49df-a9fe-d9b966b312af,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+3cc33895-5c5c-495b-828c-c82183ebd474,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+d125ae88-44e4-42b9-9193-906bc65609e3,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+f789ff9b-3084-42f3-af0b-b5bfbe1008f4,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+66407c51-00a0-4028-ac39-77f1fa21a694,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+7839d2a4-d56d-46ff-a6b8-37e822f8e534,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+74400bbf-5291-4456-8a5f-1cc743106648,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+e3a02231-65d9-4d35-a8f3-a475808d6638,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+719376d2-7725-485b-ac8d-fdbe8e87ea64,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+3205f0e7-a2fc-4314-ab7e-29274a7ebad5,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+5fd0643f-0d41-48ae-af39-a09544d9fd59,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b17b1ea6-b4ea-4f41-b6da-335e862c0a1f,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+cb214a4a-5477-48fe-96cc-cfa9edfc0795,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+7cb2c455-0c16-4198-a2a6-45395589115d,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+7bff3b1a-43e9-42f0-91a5-14c6f60ecf2d,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+164590cb-ed37-4e73-a49b-a3f7cd789177,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+69dcbb8e-1602-4e4c-a550-8f283783a46e,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+b512ad71-179a-4d5c-b905-29afe229d9f9,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+72f23345-5f95-440d-9f2b-a1a172d8ad6d,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+1cc98ddb-9cd4-4ff9-91fd-c67b0f8fce54,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+c308b038-45ce-4d00-9f57-865c4c174668,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+895b16b6-b47f-495c-8202-c999e1fc9d37,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+e13ed568-1424-4fd8-a530-4a1ae5bb99e0,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+38dbbca7-d17f-4ad2-ab84-598fda09f6b1,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+6cb48a97-ff0a-4409-988e-5e50c2aa1a1a,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+0e7430c9-22d7-46e2-8986-27b9071fdfa0,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+31e87cea-f1a1-4c96-9083-f733181f0117,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+ec1d2c2b-5134-4ff0-8f22-ccd447d24dd9,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+464f0971-d548-4328-a4b8-4c6a02ac0e66,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+22cc4ae6-d5e4-407d-8607-aa05623e5850,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+80ceefb4-9170-4355-85b3-a0ca9932abf8,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+e6a53821-6116-4f22-a588-2afffca9aeb4,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+2f93576f-443a-455b-96ce-0d9afa740bd6,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+70b8dc13-f601-4b7f-969a-9d295416c226,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+c3226016-2b13-44c6-89d3-4571145036dd,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+603fd3d7-92ce-4acf-bb57-57f816278ea1,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+dd8c3bdf-e485-44f0-819f-130c30a3bdb1,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+357dce9b-982c-48d4-8456-a4e3afabb1fd,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+ff6f507a-2a94-420d-8472-3e10bb6f680d,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+82d99a2f-3e3e-4698-bb39-4a8f8f0ea314,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+842ccc96-2bff-4c99-b0f7-200c6040b4ca,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+2011ba0f-3031-4c55-9cbb-ede01485388e,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+a68a6c4a-3ae2-491b-abcf-451b9c90a3d4,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+2f33e1f5-7ab2-435b-8a23-db2f6ca99213,Anomaly,dhcp_off,60,60.3,True,High severity,"unseen_event,unseen_transition",0,0,1,1,0
+11e8dd0e-df7c-44bc-84ef-4604c28081e6,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8a8d0221-6ebd-416e-9d22-f9e6feff1152,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6dda5b7f-0a23-493b-8ad5-8dfad72c851b,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+aa41169b-1d81-4443-b77b-f4a8d7bf9455,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+ee8c69f0-7cbc-4f61-882b-004a539706c7,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e7660d02-3b33-4600-ac97-bd8c82f8ad2f,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b749ff6c-232e-43b5-a0c0-a2072b479aa7,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+cd2302fe-cf5f-41b6-a6fc-bb22bdb4ae73,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+0bdc6f08-787b-4ea1-a838-68c712183db1,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c88346c2-5bd0-492a-b2c2-9ed53c44755d,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6ad8e383-23a5-41e3-ad5f-0a1133eac92b,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d6a6fa8d-3930-47f2-b98e-bc168d69f0a3,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+45b353e1-61a1-4f6e-ab5b-09cc4def076c,Anomaly,undefine_vm_after_create,85,85.9443,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d4a2cbea-5f86-410d-8b13-969b7d6391d4,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+4c05532f-acef-4118-a512-441eac1d81a7,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+277e072e-07e0-4e86-953f-e2ac9095f62e,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+9469e1ad-83a3-4da5-938c-5d3e20242730,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8bbdea68-7f16-43ea-955e-52bc01377717,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e1c109bb-a82a-4d8e-af4c-2e1807bbf491,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+93d7b1e2-4dcb-49b3-afd8-d4597750c8a9,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+f6b2df47-f7e3-4e70-9d01-3af1ed043531,Anomaly,undefine_vm_after_create,85,85.8768,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6faa20a2-8c7b-4eea-9137-85147676efd8,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+75cd876b-5ce1-4ea5-9437-9129e7c39428,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+4d8cb3d3-25e9-4175-b970-def59fcad814,Anomaly,undefine_vm_after_create,100,102.4905,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+8947b841-1c9f-4ec6-819d-e701e7d4da48,Anomaly,undefine_vm_after_create,40,40.6,True,Warning,"rolling_mad,unseen_transition",0,1,0,1,0
+e2a1a54b-58b4-4301-a3f0-e6ccab886469,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d5db4e7f-5d79-41a5-b299-3c152a2323f0,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+1fd9e5e7-c2ec-48dd-a16c-58f0cac74eff,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+70894edb-cf49-44c7-a1d3-ed86072909e3,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+3bca3a1d-f183-4617-be0e-f0fdaa7c4985,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+64562681-391c-4083-af9b-d9084067d937,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+27fea4a1-bc9e-421c-aaeb-123a0c4ba60a,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+5f56fd96-7d95-47c8-9085-453437492781,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+aa2d5ff7-a1c8-404a-83eb-bffd959d4111,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e6451996-f6a9-4d7e-983e-dc8d44411ae7,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b0fa10c0-5442-42a0-b621-8a246542ebe5,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+700b8014-fbb8-4c68-aa74-aed295fb4e59,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e87b4524-ea27-487b-944b-fe21cfcd9a51,Anomaly,undefine_vm_after_create,40,40.5,True,Warning,"rolling_mad,unseen_transition",0,1,0,1,0
+9a5e360a-bb08-4d09-8930-fdf0db49de7d,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+46ca2cc9-27d1-4e7f-b2a9-ff939768df1b,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2984c715-9553-4976-9b6e-c616cbaf2805,Anomaly,undefine_vm_after_create,85,85.9443,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+80cd044d-b8f2-4dab-b6b3-1e95b6e1355d,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b9b551e3-6cb2-4e75-8e7c-133d3d2c4032,Anomaly,undefine_vm_after_create,40,40.6,True,Warning,"rolling_mad,unseen_transition",0,1,0,1,0
+2a0bd1eb-31ef-4574-b3ac-b72512b57ccd,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d93efcf5-9a95-4eea-998b-92fa055d6ccc,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+a6a36b4d-a0da-40bd-a3d8-28ad6c00af81,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+df6d68ee-95f3-4785-ac5a-7594dc71662c,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+0d1f75c1-54e9-4a80-a8ea-0cbec738faa5,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+00b040f5-522b-4a84-82cc-b471e088276e,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+903a597f-f4cc-459f-a888-fa904721ebe8,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d70ab276-4fd2-4272-8a42-e642434b1274,Anomaly,undefine_vm_after_create,40,40.6,True,Warning,"rolling_mad,unseen_transition",0,1,0,1,0
+a971b955-1293-41d6-a81c-fecd152d6b03,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+706fc040-046d-4f79-bbb8-c034d3b6be39,Anomaly,undefine_vm_after_create,85,85.8768,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+489e5be5-9765-4c14-b243-bfabeaefba4d,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+1d197d48-dbe7-4788-9546-65a1c42f3558,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+5f9016e1-ef92-4bce-ab34-a08fbba52a17,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+90326c61-1596-4c2a-9eac-e2627c4d7c88,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+de4f0f1b-7bfa-4b31-98ba-3d0b86bf8559,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c86751cf-093b-4635-a1d3-02e15d7ea229,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+ead4985a-7fd0-404e-a52e-6bd0b22464ff,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+62661420-87ea-4de1-87e9-4d670299def1,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+bdb0f105-ba0b-4ae5-b590-ac1d265e7b34,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+0e6330b1-241e-47de-8ca8-9d9101e8c5be,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+1c643ce9-0965-4baf-9a21-7ff824cde38c,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+535ec0e0-170f-45e6-b079-1e9424c6a9d1,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+7cf46fa0-fa3d-474a-9699-941003839928,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+f37c3277-da45-4292-ad75-2eedab069464,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8c40c46a-3e3b-4dc9-8cd3-2b50c5b120c0,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+fbdb4927-0e9b-456b-b04f-15678ee19f33,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+61f65c24-137a-480c-95c5-91edf1b423e4,Anomaly,undefine_vm_after_create,85,85.9443,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+21451b30-e16a-4214-b306-3fffeba82b3b,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+bab2861b-fbdd-4059-ac41-95140d75a27e,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+a5e3600c-428b-40ed-bfc0-6d9858868107,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+5b555847-29f4-4365-9bff-d271dffa875c,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d3215abb-ec80-4d71-888d-79c90090828c,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+f41265c7-0cc0-4212-8ab4-89626d362895,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+51c57b7b-8ec4-41d9-abfa-b0752cbb0af1,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+f14b4ff7-ec1f-48a8-ae31-9d75dcb3febe,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+75179696-1466-40df-bdb7-4a21b0692583,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e7bc018e-6139-4d44-ace1-861e6ab7e1ce,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+dca63d5f-a2ab-4bb0-843f-28eede0cf55b,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+3bd33396-7011-4c52-9ff6-a7e252abd4b7,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e340f09d-f802-4373-aa14-9317dca08229,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+73da9961-3e9b-4e1c-baad-ae79517a05cc,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e6b3f860-2694-4bec-b143-bb4d47ee7418,Anomaly,undefine_vm_after_create,40,40.6,True,Warning,"rolling_mad,unseen_transition",0,1,0,1,0
+21f88572-0316-4e8f-95ee-1368dafce6ed,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+3bdcd505-0434-442c-8deb-c0b76db9d891,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+7c09b3dd-28d6-4f3d-8a99-f1e70efea38a,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+9029fadc-3eaf-4e8d-90af-0f610ad3f381,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+0f4b16b1-ce0a-42a6-b380-3b3dd824d966,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+fec54480-774c-4c49-be89-5e6d7e1375e6,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+dee17d2c-26f7-4ac7-b014-fc610a12735a,Anomaly,undefine_vm_after_create,85,85.6745,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+157cf13b-0bcf-45d0-a060-d2dace595ab7,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+3ce8b340-32d5-4aee-b9b1-95aabfb00969,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+387fcdf0-0736-4311-bf35-a74199959c1d,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c372e12a-a494-413a-83fe-d0f973b78dff,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2aff986e-0b94-427c-96f1-2021832f4e14,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+100a8357-3a70-4296-a48b-09ed293c7555,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+0671af16-8fc5-458b-99d0-594bb027fde5,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+4407b008-5920-4905-a69a-e4fd11268f07,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6548a126-2821-445b-b505-a1b716a6a804,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b2bd6a15-684a-4b53-bcf3-b3dabbc7c240,Anomaly,undefine_vm_after_create,100,101.1216,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+bdf282b8-beaa-4164-b66e-119adf366ac6,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+873c5a7a-989c-4c5f-bb15-75d122deefd7,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b63f5f1a-771a-47c8-8e9e-f8cbb128061a,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2f08ac76-c5e9-4e58-b850-59943ee31dca,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e53c0fae-509a-487f-b045-206ac4a7deed,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+fe6b2911-50b9-44b1-a456-b010757e59e8,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+da1b5c9b-d42f-4b80-826e-3a434b02b178,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+92c99947-576d-46e6-8aff-08eed5939961,Anomaly,undefine_vm_after_create,100,102.3805,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+70c4f58f-815b-475b-b314-e90a962d4330,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+0e887e78-edff-44b3-951f-5a1450f72a99,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+ae512fa5-708e-4bae-a1ae-a266b4649d28,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+ffe220a5-5d5c-499d-b485-354f0d4bd85f,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+ad0500b4-ee51-4cdd-b011-dd2b13bced5c,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+22160587-a22f-426e-bd85-90f5f2ce7120,Anomaly,undefine_vm_after_create,40,40.6,True,Warning,"rolling_mad,unseen_transition",0,1,0,1,0
+5e0adae4-28ba-4491-85dc-bc117f01f67d,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+983cfc34-2046-40d2-a8fc-26adabdba35d,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6d1ab807-a8a2-4f64-989f-f7b1ac7408c8,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+38d0931d-e99c-4474-aa32-d3cb36d58907,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+fcca2313-ef33-4575-867b-8ed2296bd0a3,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+43ed573c-5493-4a46-be92-9540819e89eb,Anomaly,undefine_vm_after_create,85,85.7,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+dc3e60df-1c5c-4d44-89fe-ddca1043a8e9,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+1314be09-2b83-4641-ba64-62a023989933,Anomaly,undefine_vm_after_create,85,85.7,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+68976fda-156d-4d43-bc82-d3866ef4ed44,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+941254ec-0a4f-475c-939d-1e8876db96f7,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+4b7bff63-0f8f-4cd9-9f5e-ed671847f65d,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e6d0a2ef-29f2-4b5f-982f-431a5f1bb0f3,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+ce91e697-f42b-48af-8f6b-a3ab411a25ad,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b474d699-c1cd-417c-b3da-96d6d10ad3ee,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+88e25ada-7b3f-4878-b530-e60a18f2fd5f,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e55a3ecf-780f-4c33-a2e7-b23fd157ea76,Anomaly,undefine_vm_after_create,85,85.8768,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c18bd965-e706-4c85-a6cf-32e9e4708cc4,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+959ded4c-72fa-4a31-8581-68cb514fc9c0,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c745ac1a-41a8-4604-a9bf-559e3128aef7,Anomaly,undefine_vm_after_create,85,85.9443,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2ab088f5-4fae-4378-833f-30bbe060ee35,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e0625047-104f-498c-855a-4a5ed9ab83f8,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+672cd1d5-ff65-481e-9f89-720684248a4e,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+9538384b-fd7e-4f87-af8d-00edc7b5b0aa,Anomaly,undefine_vm_after_create,40,40.5,True,Warning,"rolling_mad,unseen_transition",0,1,0,1,0
+097f9202-fd06-4fc3-b115-c76ce029cf1e,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+0792bf7c-04e0-49d3-a35e-cef36969a23a,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d1e45d14-2ec8-45c7-b791-26607910dcda,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+1b139826-b6c2-4799-882b-dc13af179f42,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+bffc580c-e11a-48bc-a7bb-65095dbae683,Anomaly,undefine_vm_after_create,100,102.0162,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+08bbac6a-3a0d-4be0-a922-c8335454f8da,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+018e8a8b-8025-46dc-b378-624a1f55b477,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+462d67ed-da89-4b04-9595-a93cedad9c52,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c817cb12-9bc4-4b16-ae8b-f1c10369ba4e,Anomaly,undefine_vm_after_create,100,101.1216,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+46a67170-0e29-467a-b6df-74ce4f25a6a0,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+70d53bf6-b5ad-4eaf-b030-c2c376f9ac30,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c062b101-4506-4e52-a26f-09c0b905c330,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+09c62b9f-3555-4cda-830f-1d2c33f301a2,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+649a1e05-2678-4c5c-9003-d1dcfb87f798,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+50ca36f4-1388-43f7-ae6d-fde47e220813,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+34602fe0-6a55-4a26-94e7-387b1adb33af,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+30f2534c-4a53-4390-bfcf-6884408c6691,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c8a6fe38-3e07-40cf-9060-e5b91ba20476,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+dbcaa928-1b5e-4b0c-925d-6f3d871f4633,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+9400e519-9e1f-474c-a822-6e5c261846a5,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+617d2217-07cf-496a-9339-97873fb3b88b,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+55d77f88-0740-4d38-aa69-88b4b5d66687,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d561f446-51de-4713-9c68-c895666a946e,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+3180d7b2-4900-4bb4-8d74-90b265cf180f,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+65578188-d4a1-498d-8f3b-51e60f25c58b,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2104996a-d526-40eb-8e30-11bb20d85f93,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e18ae0ca-9b60-42e1-a665-da8dffd8a40f,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c350414d-fb9d-4851-ae7b-82a6bc3a2569,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+7cb7865e-b93b-421a-8874-22b9afce5ee7,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+208f43c4-95f6-4636-af05-6825a3d03977,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+485de850-1e3f-49b0-a011-0e4b6ec39fa5,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+15ac10f7-2556-4535-8da3-822c9f6f1880,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+83b8f262-28e1-43af-a64d-62cd41451096,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+53c710b9-7327-4251-a905-d510f58d6c63,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+781e5812-396c-45c1-b894-5f0e008f6952,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+ef5fad15-3690-4b4c-a539-92352488b2fe,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+fc5b0f61-8790-4ea3-a82b-11031eb05a44,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+fef57c84-b8da-4e2e-a947-b8c40abcc0b5,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+a18b7972-362b-4834-ae94-95c607e5c4b0,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+190944a2-8ebe-4883-8052-adfef352a568,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+5113da95-0e67-4069-8ab0-b61ab55f160a,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+dc8915d4-1a21-4f00-b1c3-8f11a052b7f6,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+204168a7-6e15-458e-9515-0f5e42817b2d,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+aad4868a-6659-4589-89d4-dd78ecd03d5f,Anomaly,undefine_vm_after_create,100,101.027,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+0a5cd62b-9900-4459-be48-9de32e5b51fe,Anomaly,undefine_vm_after_create,100,102.2611,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+3335d520-f1d1-4015-a3f8-19ae000cc9bd,Anomaly,undefine_vm_after_create,85,85.8768,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+15b23a5f-56a6-4c97-b9f8-41d969a54316,Anomaly,undefine_vm_after_create,85,85.8768,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8de2a39d-58c9-4a4c-a825-dc9682900435,Anomaly,undefine_vm_after_create,85,85.9443,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c1bd179d-412c-4676-92da-8d5776b15806,Anomaly,undefine_vm_after_create,100,100.9596,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+ddc85d77-856c-46dc-bc53-632821b0d57b,Anomaly,undefine_vm_after_create,85,85.8768,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6a0c3b68-67c8-4090-b865-7505482e8a77,Anomaly,undefine_vm_after_create,85,86.0792,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6e8f0992-cf75-4fc5-bc90-174eb0435cdb,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+efc3376b-7e5f-4dc3-b4ae-fef27cdb5d0b,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8b2da132-740c-49cc-9599-2a629a791a17,Anomaly,undefine_vm_after_create,85,85.7419,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+680b0768-4f64-49d7-818c-eeb38854870c,Anomaly,undefine_vm_after_create,85,85.8768,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+1762e43e-3956-4329-9272-df194761ef25,Anomaly,undefine_vm_after_create,85,85.8094,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c513d470-28ec-4746-b1d7-a2da93f87823,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+a4b29a0c-24ff-403a-bf6d-41ff23c9bb3a,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+dd9b124c-0084-44e0-bb9c-813cf29985cf,Anomaly,undefine_vm_after_create,100,100.8875,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+88fb3d1e-e18a-44f0-9b61-fe9ca7ff27e6,Anomaly,undefine_vm_after_create,85,85.9443,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e1af8fcd-d415-4ad2-baf3-e17253fbb46f,Anomaly,undefine_vm_after_create,100,101.1488,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+229c5317-21ac-4176-9613-2223dc1054e3,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b5def67f-d5ab-4460-9d67-8abe634477c8,Anomaly,undefine_vm_after_create,85,85.6745,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+ae0e7e9b-36fd-4b28-9f46-fed85d62cb87,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+a7e7e79c-ac76-446e-bfbf-b9ea9d11fea0,Anomaly,undefine_vm_after_create,100,100.6779,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+1d9b5e47-bbfa-4ed1-9438-59835e1a9b8a,Anomaly,undefine_vm_after_create,85,85.9443,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e94623d1-0895-4553-a612-982f30353869,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8fec9798-3e8f-4bb6-b9ab-352585a0b1ed,Anomaly,undefine_vm_after_create,85,85.8094,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+5c8e1f51-e29c-458b-9cff-46f9645ef5b1,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+488c470f-d952-4656-843b-068b3f4f496c,Anomaly,undefine_vm_after_create,100,101.027,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+0fd9ac08-3ee0-49c2-b9ed-c8bb414609a2,Anomaly,undefine_vm_after_create,85,85.9443,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+28e7d08d-4c42-4e0f-a468-7f46daa71345,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6dfd7677-44fc-4473-8e3b-c80c9afedb95,Anomaly,undefine_vm_after_create,100,101.027,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+a856eb11-8bec-4869-b174-f6e74b844e9a,Anomaly,undefine_vm_after_create,85,85.7419,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+76b6ba6b-4f81-4e0e-9fb1-aacd2177dc49,Anomaly,undefine_vm_after_create,100,102.2611,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+c3b78fed-2e2c-42c7-b429-c55ea21f322a,Anomaly,undefine_vm_after_create,85,85.8768,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+77690b6d-69ec-4a56-9c6a-7512c956398c,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c561810e-112b-4ea1-a55c-351dd8ccfb80,Anomaly,undefine_vm_after_create,85,85.9443,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+561d1352-0590-4256-878a-94003168a909,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+0a09fcb5-40a7-4cc4-9ce1-8a0161a0b4e1,Anomaly,undefine_vm_after_create,85,86.0792,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+1df66098-0fee-46ff-a3c1-ac2ed81256b4,Anomaly,undefine_vm_after_create,85,85.9443,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c993b60d-9b82-4f18-aaa0-571f15107b82,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c17ff880-fa0f-42f8-90a1-05de735cd206,Anomaly,undefine_vm_after_create,100,101.027,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+86f166cf-dea6-428c-85fa-3280f8789617,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b7f4662d-a06e-4ec9-985e-266238dae4a8,Anomaly,undefine_vm_after_create,85,85.8768,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6bb04045-b350-4abf-9b04-4171888eb078,Anomaly,undefine_vm_after_create,100,101.027,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+30218eb8-c915-4dcb-902a-76fe8f9a7230,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+3bc0bf03-c2a3-4f3f-bf55-64cc6eb0ad0a,Anomaly,undefine_vm_after_create,85,86.0117,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e602946b-9870-47a9-b2a3-c3bae154acc1,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+4be311d8-ccde-479c-b900-8172bf44cf10,Anomaly,undefine_vm_after_create,85,86.0117,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+4deb302c-1ffb-4bd4-b740-5f5b689979aa,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+26727c01-281d-48ec-859c-4cd9b6937fe3,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+f726d7a3-4f02-47f9-a50d-d803a3906e63,Anomaly,undefine_vm_after_create,85,86.0792,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2fd8cb4f-88c3-4013-a07d-10fb4d8e21e3,Anomaly,undefine_vm_after_create,85,85.8768,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d31922dd-5d92-4728-a20e-ef2e1d65ff0f,Anomaly,undefine_vm_after_create,85,86.0792,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+5adc16c8-b9fa-41c7-a40a-3ed8523a22d7,Anomaly,undefine_vm_after_create,85,85.9443,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+98ae3b6b-bff0-453a-bba3-9bfeec7d10e6,Anomaly,undefine_vm_after_create,85,85.9443,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+fdc81977-32a5-44b8-9c20-7122701ecfae,Anomaly,undefine_vm_after_create,85,86.0117,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+072af69b-21c9-49fa-85cc-3797a43793b3,Anomaly,undefine_vm_after_create,85,85.7419,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+f4c1cb09-38f2-4590-b8c4-a037e5e6025e,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+babbaf33-5ece-4f88-83d6-4791a870b858,Anomaly,undefine_vm_after_create,85,85.8094,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+a5cc8780-11e4-4127-9eec-4f942fbb9bb5,Anomaly,undefine_vm_after_create,85,86.0792,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+1357726e-d500-4575-9b76-b3d4378da1f0,Anomaly,undefine_vm_after_create,85,85.8768,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+38ae1395-7e46-4c74-bae4-05fd5c2a153c,Anomaly,undefine_vm_after_create,85,85.8094,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+012c02c5-c6b4-4010-9005-6a319a316588,Anomaly,undefine_vm_after_create,100,101.26,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+6085b6d1-e5d9-4539-9e52-175602e6f5ab,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e6ab69a5-366d-4a9b-9772-68fe7ef08ce3,Anomaly,undefine_vm_after_create,100,100.8247,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+e0b93e19-7ff0-499b-9cf9-c7e5362ce82c,Anomaly,undefine_vm_after_create,100,100.6852,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+761c71cd-384c-4c89-a192-e57c31ed7f2c,Anomaly,undefine_vm_after_create,85,85.7419,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6c5576c9-70b9-4afb-92bd-0f5430cb1b80,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+ab86689e-9a46-448f-9246-505c7fa8f1da,Anomaly,undefine_vm_after_create,85,85.8,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2e849759-2549-4ec0-9e9a-43216c4f8cb7,Anomaly,undefine_vm_after_create,85,85.8768,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+932b6ba0-b2b4-4d0c-a1ee-722f38feee79,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8095b1b6-72ff-4748-8b6f-2afa62520458,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c265f382-e5d8-44fb-98c8-84abd4592037,Anomaly,undefine_vm_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6d501a94-4e16-4f2c-9142-22de195dc908,Anomaly,undefine_vm_after_create,40,40.9,True,Warning,"rolling_mad,unseen_transition",0,1,0,1,0
+afcf8235-2a42-4a95-8f6c-ee9c70d41f09,Anomaly,destroy_vm_immediately_after_create,85,85.7,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+f9e1e6e6-aec6-40de-bc1f-3dc4c3853a24,Anomaly,destroy_vm_immediately_after_create,85,85.5396,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e40df018-70ba-41b9-8b49-af06d53811cb,Anomaly,destroy_vm_immediately_after_create,100,101.4607,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+d7be2cb6-b250-4e30-809a-d723055e4d53,Anomaly,destroy_vm_immediately_after_create,100,101.0653,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+c40ebc56-de3d-419f-91d8-c441e0efb4e7,Anomaly,destroy_vm_immediately_after_create,85,86.2141,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+4a868bfc-321c-482b-a386-13a13364203b,Anomaly,destroy_vm_immediately_after_create,100,101.4607,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+fb20bef8-97d0-41e0-bc7d-680ab0148b8a,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+7a90239e-d927-4fe1-95b2-dd90946353dd,Anomaly,destroy_vm_immediately_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8268a1bf-381f-4654-ad9a-63688c557aab,Anomaly,destroy_vm_immediately_after_create,85,86.349,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d9d03c61-bda3-4720-9859-fb2f809bacb5,Anomaly,destroy_vm_immediately_after_create,100,101.9713,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+c007a331-2496-4ca6-85d4-5bb4660232b3,Anomaly,destroy_vm_immediately_after_create,85,86.6188,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+f3012caa-3a45-472d-b345-6fba8a15ade5,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+83279940-1412-4782-9dd2-7c7a7d50d1f4,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d81a9056-14b7-48a9-a295-38019b2b08b6,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+91530882-fea9-4305-a6a3-7340d5a6ea74,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+fdd4e86d-4c63-489e-bcb9-a1f4897e8ab7,Anomaly,destroy_vm_immediately_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d2271048-0c13-4b67-962f-cf6cc1e2308a,Anomaly,destroy_vm_immediately_after_create,75,75.8,True,High severity,"rolling_mad,unseen_event,unseen_transition",0,1,1,1,0
+8192614e-4a86-47cc-ae07-2e06dcd54908,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e7b8e318-a404-4bb9-aefe-f26cd24ef70a,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+3d2467f1-e17c-4d23-ac5b-a397ff9a3419,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+34140113-b6c8-441c-8c7b-5cbf0634e638,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+5fe9d37c-f2ef-4f55-999e-005dfa58c237,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+74859261-9632-4fa1-9a66-e8ce5ec1844e,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d7782eaa-7416-403e-9fa2-7aa468de631f,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+9b6c14b5-b755-4745-821d-6a7e6f23a898,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+7ee0fbd9-a4aa-4020-a3f4-23400f6c17a0,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+f7e7a908-bbf0-43e6-8b61-b0a153e99255,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6035b50b-6175-4049-85e9-f8aec8a8c001,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+3fd500b2-69e4-46d9-8cb4-31f8f0a80c74,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+d0079bf9-4396-41ea-b731-c0130d351261,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8a595ad4-9c4e-422d-95d2-42a767dc5726,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+3cee6493-cd66-4707-b939-b235204af2d8,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+29af65eb-5e38-4158-9a81-8174e8220384,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+21f623ad-17ae-4cd4-af1a-c08f802ae521,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+196994d6-2f90-4bae-b04e-2f7b787d1bee,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+cbb87365-05de-4dbe-ab1a-93f82c14afaa,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+f4309eb0-8aff-4cb0-a350-91009c141c86,Anomaly,destroy_vm_immediately_after_create,85,86.6188,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d630f645-5aca-4a1b-ad75-cb4027636bd4,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+5c7d0904-40e7-4602-aa15-013020622d47,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+25072a2f-ab60-4da8-b36f-0db7f7685de3,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c30654d3-f364-4d70-96bb-83d9000ed045,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2f72aca3-f803-43d0-bd91-39183e3a46e2,Anomaly,destroy_vm_immediately_after_create,100,101.944,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+0cef08a0-3238-40e0-9792-f9e1291b6fc2,Anomaly,destroy_vm_immediately_after_create,100,101.9215,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+c1098793-1c80-4ab7-906b-fcfcd20ab0b3,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+df7da0d4-b94f-4466-8c74-f959d9f371ef,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8bd0bf8f-4d92-47cb-b984-57ec1dd1b08d,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+bf719c4b-9b54-4d88-9a9a-0013bdf7351e,Anomaly,destroy_vm_immediately_after_create,100,102.0789,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+5897334a-6797-4ccf-b299-cbbcbe6bfb14,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+54d1f0e8-d732-4580-8476-a517f920f906,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+a2f5480d-2d8a-4d2c-9356-b0ed4779c6b4,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b18ae2bc-b32c-4696-8970-1016c77aa93a,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+aab8ecb4-e5c0-4bef-87d9-d32660bc01f1,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+33d1d98d-6bd6-483f-95fa-a62365788b3b,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+dbf2aa44-00a2-4013-a0dd-4e774881c0d5,Anomaly,destroy_vm_immediately_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+118a80fb-9b4c-45ed-a395-b05093e41481,Anomaly,destroy_vm_immediately_after_create,85,86.6862,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+285db649-e0a5-4600-8c9f-7db9a7a43440,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+e4c3e087-ee75-40a3-afcb-d63f62733ae6,Anomaly,destroy_vm_immediately_after_create,85,86.8211,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+82a86d7a-af10-48b5-9993-6c3821b04c16,Anomaly,destroy_vm_immediately_after_create,85,86.956,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+26fa461c-54bc-4aaf-a0c1-9dcdbc13d7a9,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+54997050-ee83-4f9d-b34e-3b0c0b1ec93c,Anomaly,destroy_vm_immediately_after_create,85,87.0,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d2f90b9c-8f95-41da-ab8b-57a3d0222883,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+08bcceac-edf5-45c6-84b7-2d8522629054,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2c1b303c-7793-4504-90cb-bc393869fed9,Anomaly,destroy_vm_immediately_after_create,85,86.956,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+95883e27-b0f0-41ec-8240-39a6d44581c7,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+89d08a6d-28cf-49c4-a165-881d87a22a2f,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+c3c09e41-7d3b-4d1b-9594-28ca5565241c,Anomaly,destroy_vm_immediately_after_create,85,86.956,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+22a343e7-535d-4601-8d2b-b9478d10f851,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+582cb55f-d90c-4bc2-a7c0-47a301dcf12b,Anomaly,destroy_vm_immediately_after_create,100,101.769,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+fb6b88a9-09a2-4ad4-a329-9247fad36eaf,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+c93e0364-b3b9-400d-a28b-4eac6830855d,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+b7a06eef-5f9b-4b21-a710-8b704a7387eb,Anomaly,destroy_vm_immediately_after_create,85,86.6188,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+88e23ffe-5f19-4f54-abd7-1e2ebcadce8d,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+c8e185a6-bb7e-43db-8af3-f45e4a01890a,Anomaly,destroy_vm_immediately_after_create,85,86.6862,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b9ed9af7-b344-4a75-822f-7abbe34d241b,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+eda67da0-8e8a-480f-b0a9-076eaea375c7,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b614aa35-e237-4626-b782-cb7cfaad119d,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+dc811c82-65ca-4503-bb41-d984cf91957c,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+01f951f6-8d00-4f46-b907-e9b418045ae1,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+68a904f6-ec07-4f63-be36-0ad661b53823,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+0e189d57-104d-41b6-bcf0-e78a5160c981,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+90269f7e-e777-45d6-b900-05c196ef84a3,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b3fda26b-970a-4914-b138-39261e4ae427,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+98359659-6791-4be6-8e22-6f582bdaaf38,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2d39ff47-c3c5-4a96-8d0c-d043089abd5d,Anomaly,destroy_vm_immediately_after_create,85,86.6862,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+a25573b9-eb46-4621-9d9d-ab5c8cd0171a,Anomaly,destroy_vm_immediately_after_create,85,86.6188,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+205051b4-4d77-4304-be6f-8611007f1e27,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c86b6c29-d546-4e81-8658-bb2c0c32db83,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+117fa3bd-13f7-41a4-b5e2-395a2c83ba74,Anomaly,destroy_vm_immediately_after_create,100,101.944,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+7996673a-2b11-4300-a4f0-9f18b281b9db,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8e4d93f8-31c6-44b9-8e5b-a1913b5780e4,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+53709f5a-97d8-4683-8375-4380ebfb70f3,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+7dd96aed-ca33-4ce4-a55f-732246b36e3e,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+ec57088d-45e1-4458-b543-af20cd9aaa83,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+df3874e1-ea3c-4592-8c13-42ba5099fb81,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+ad8fabe1-c7d8-46cc-9e5d-c0acaabe4205,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+ddebdd01-9449-40e4-adf0-93776fc3444e,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+22455cef-7c1b-4f1c-8380-c59087fbd125,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+bf536429-0853-4879-94c2-3c4724902f93,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+49875602-307e-4482-b3b0-a65f30052cb4,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+ab8e6f0e-d8e9-4bf1-aa11-04ea0959b494,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+ab3e1831-5054-4c66-a942-877c541ae172,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2c64b583-c024-41dd-a927-30ee344abc4a,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+e2c3ea7e-d3ca-4795-a6c5-712e60753a6d,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2c8c38d3-5c57-4fb5-96dc-1da934a62272,Anomaly,destroy_vm_immediately_after_create,100,102.0789,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+a81a4075-82bc-462c-b4d2-71e13b9aa379,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+9890f969-9287-4608-841e-910565ff45fe,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+4f3217d6-ce59-4e76-9b7a-dffb011d6f81,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+29ae1a85-fb8b-4cea-a5b2-27c78b392951,Anomaly,destroy_vm_immediately_after_create,100,102.0789,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+53f8f70d-0be5-48e7-8c49-cd95b065db1f,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d493036b-7e10-461b-ae23-4f2ae664305a,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+43a08b6f-ec69-4fce-90a7-f60dee956dc2,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+5044508b-5fae-4a53-a6c7-65f8d1d0a6c8,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+92f5297c-a549-43a6-bdbc-aba5f910b271,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c7950da7-c4a3-439d-b7a9-ce692deea136,Anomaly,destroy_vm_immediately_after_create,100,101.944,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+0ba1fec8-b437-4c1d-bb5e-1668e8ff09bc,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+7e6e79cd-bc50-4304-a03e-b49f304d52e4,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+aaa1cc90-643e-4fc9-b244-6269fc0f8b9e,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+7424cae1-43c4-4a5d-9c0f-d2a72f14e7d1,Anomaly,destroy_vm_immediately_after_create,100,102.0789,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+72b35a84-af8b-48b2-ae6c-aa6ed77eaa3a,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+dc0408cd-29d3-4eb8-8f4c-c1c7b02d2015,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+b87e88d6-30ee-4758-bc1a-b8afbc8d2c2b,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2e4f830e-77a9-4b6b-9009-77f01f66f8da,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+c03ad6ad-99ea-49ed-9065-b0465ad7fca7,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+5105a351-ccff-44f0-a034-b5dbe8b7459c,Anomaly,destroy_vm_immediately_after_create,100,101.9147,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+6189e1aa-10e5-483e-af8b-bbdf75ae9fe3,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+056fd5f0-0e83-4c69-a19c-6d1dce8ad7f7,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+0eb68a09-0986-495e-b216-b4880172c64e,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+161e624a-9db3-4b1e-a3b2-7fe2c05163fb,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+e6bfce68-3b69-4343-bbe4-fade24c7bf98,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+932dc824-4891-4f3f-a170-c20cd815afd7,Anomaly,destroy_vm_immediately_after_create,100,102.0789,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+38c19daf-086c-47c4-baa4-d904352b0978,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8ccff899-a581-4263-9b52-d77ae5725cf8,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+ce2991a4-97a7-4388-9ea2-44c8496923e7,Anomaly,destroy_vm_immediately_after_create,85,86.6188,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+cf674f68-93de-4e0f-ad28-0737ea5eb8ec,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+4bd7f783-bb36-483f-8e8b-0528d0cdfede,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+26ad604d-ee6b-4fc2-8e22-b8ad4d405500,Anomaly,destroy_vm_immediately_after_create,85,86.6188,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+0da03ecd-698c-4a20-8fae-4ec848ab9521,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+cb08a0d6-7a72-49a6-9895-86f541f89b79,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+7b61ba1b-9854-466d-abcf-90cc1e73b792,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+0edc9019-b695-4197-894b-e3060dafcb4b,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+cfb3ad15-0280-40ac-80b7-b0c5b3b6dff0,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2b4dcc51-23ab-433b-b1a9-0ceffac3318c,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+f11902f2-0c5e-4730-b930-dbfd840110d1,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6bbf082b-1319-47e5-8877-9edd9228c217,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+694c99fc-4b91-416e-8e14-7a467caf4165,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d8d18364-e062-4845-8586-d568ee3232a1,Anomaly,destroy_vm_immediately_after_create,100,102.0789,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+e623a063-8af1-4db4-b1a4-ba762f9da376,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+09502c36-0d31-4f4d-bcb1-7a016e16442f,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+d61a3e88-365c-41bf-afe3-4844e38d20ec,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+088331b6-a82b-40fc-9318-941ce7cc0cca,Anomaly,destroy_vm_immediately_after_create,85,86.6188,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+7c8d708f-16d4-46ac-91b1-86819a4f47b7,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+7f07c27b-1cf6-44eb-81c9-842138a07ec9,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+3144c250-7d31-42dc-912d-9328223b886d,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+152e8066-6c40-466b-8ce4-453ccce3fa45,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+6409febe-e10b-42a4-bb95-93e0b40e92fd,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+cc70108d-7264-4cc6-a458-b60071651a76,Anomaly,destroy_vm_immediately_after_create,100,102.0789,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+c7fc9b69-234e-43ab-872b-9038541d5b68,Anomaly,destroy_vm_immediately_after_create,100,101.6154,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+10bce6b6-0299-4261-ac8e-8a6453a44480,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+37bfbf32-5746-402a-a79f-e2ad23b24806,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+15ad36bb-879c-4cae-b927-6f930d440eef,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+dbfec43e-a486-41a6-b12b-1a4b8c21aa77,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+256d8881-79b0-4337-84b9-7b06b050bded,Anomaly,destroy_vm_immediately_after_create,85,86.6188,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b13fcdd5-d12b-4b41-9336-7e868e19897a,Anomaly,destroy_vm_immediately_after_create,100,102.0778,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+645a94cc-94ab-4500-b2c4-071b612d43c3,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+64d27ed0-f694-4865-9a25-7c5f5f7f40f3,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+8b9d607c-3a54-4e13-ba01-f515f0bc8b42,Anomaly,destroy_vm_immediately_after_create,100,101.944,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+4d316e59-3af0-4d93-8c66-4c9bf986add2,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c96fa7bb-2edf-47ad-add2-c469a4d127da,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+d7a7ebdc-9e7f-45f9-b3be-0720bba4d712,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+1d18eb72-933a-43d4-9088-ddfd5930439e,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+14ffdade-4b1f-4110-b73b-d79f582718f0,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+173f58d7-6df7-4bef-8480-a3c51730a3c8,Anomaly,destroy_vm_immediately_after_create,100,102.0789,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+760d7d77-6249-4514-954e-76e32418245e,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+d826a544-a3e4-41a9-9434-c726021b25b0,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+b4b64d7b-476e-45ab-b9d3-df383c548ebe,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2b4eaa98-70ae-4916-aa4b-ced790f5ddec,Anomaly,destroy_vm_immediately_after_create,85,86.6188,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+80aaf9dc-3157-45af-8157-50719b810081,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c97e2d51-402d-4457-a326-ce16bcd12da9,Anomaly,destroy_vm_immediately_after_create,100,101.8473,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+a1453afa-efef-45f4-9b4f-778ed645dc5a,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+1527794c-3416-4fb0-9933-140a54364c19,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+f3942802-9043-403e-b547-47ea21a21da4,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+c6fbac66-3cdf-48a6-9037-00efaddf1380,Anomaly,destroy_vm_immediately_after_create,100,102.304,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+92687c46-9001-4810-ab12-c932ae668efc,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+6633b029-068d-4f0b-ba0c-e8a8119a7d56,Anomaly,destroy_vm_immediately_after_create,100,102.1464,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+e31f6b6f-c142-42f8-afb9-973398888b64,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+73894b21-2df9-466b-896b-55449573e60a,Anomaly,destroy_vm_immediately_after_create,100,102.0115,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+92de537e-8f8c-4474-a38d-ee4b4111eeba,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+73ab2119-3b77-4aed-8906-4bf32717e319,Anomaly,destroy_vm_immediately_after_create,85,86.6188,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+20d8c7c2-9401-42b4-83ff-530d173eb503,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+065d7740-26da-4ee1-b35b-53d9b5348a63,Anomaly,destroy_vm_immediately_after_create,85,86.5513,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+73ee7886-9feb-4ffd-b46a-67e2733a8097,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+135b4c61-ade3-416a-8ee7-7e3ac9f38a2a,Anomaly,destroy_vm_immediately_after_create,100,101.944,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+b58468ce-f5da-4da0-a7a5-1f27c7822613,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b497d9ae-8aa3-47f5-8a74-15bc01fde5ce,Anomaly,destroy_vm_immediately_after_create,100,102.0789,True,High severity,"isolation_forest,rolling_mad,unseen_event,unseen_transition,freq_length",1,1,1,1,1
+242f20e9-605d-45b8-8d38-dc1a7903f4e9,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+b65c74a0-88c1-429f-9e04-471220cc48e6,Anomaly,destroy_vm_immediately_after_create,85,86.4164,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1
+2e489c64-2595-4748-a712-123c255498d4,Anomaly,destroy_vm_immediately_after_create,85,86.4839,True,High severity,"rolling_mad,unseen_event,unseen_transition,freq_length",0,1,1,1,1

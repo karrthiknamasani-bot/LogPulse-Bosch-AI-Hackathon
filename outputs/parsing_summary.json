@@ -1,0 +1,115 @@
+{
+  "files": [
+    {
+      "file": "openstack-nova-normal-vm-create.log",
+      "lines": 101093,
+      "blank": 1,
+      "malformed": 0,
+      "continuation": 0,
+      "parsed": 101092,
+      "template_matched": 90903,
+      "dataset": "kalaki"
+    },
+    {
+      "file": "openstack-nova-dhcpoff.log",
+      "lines": 4195,
+      "blank": 0,
+      "malformed": 0,
+      "continuation": 0,
+      "parsed": 4195,
+      "template_matched": 3387,
+      "dataset": "kalaki"
+    },
+    {
+      "file": "openstack-nova-undefine-vm-after-create.log",
+      "lines": 45655,
+      "blank": 848,
+      "malformed": 2100,
+      "continuation": 26678,
+      "parsed": 16029,
+      "template_matched": 12575,
+      "dataset": "kalaki"
+    },
+    {
+      "file": "openstack-vm-destroy-immediately-after-create.log",
+      "lines": 13922,
+      "blank": 566,
+      "malformed": 22,
+      "continuation": 4182,
+      "parsed": 9152,
+      "template_matched": 8125,
+      "dataset": "kalaki"
+    },
+    {
+      "file": "openstack_normal1.log",
+      "lines": 52312,
+      "blank": 0,
+      "malformed": 1,
+      "continuation": 0,
+      "parsed": 52311,
+      "template_matched": 52289,
+      "dataset": "loghub"
+    },
+    {
+      "file": "openstack_normal2.log",
+      "lines": 137074,
+      "blank": 0,
+      "malformed": 7,
+      "continuation": 0,
+      "parsed": 137067,
+      "template_matched": 136913,
+      "dataset": "loghub"
+    },
+    {
+      "file": "openstack_abnormal.log",
+      "lines": 18434,
+      "blank": 0,
+      "malformed": 0,
+      "continuation": 0,
+      "parsed": 18434,
+      "template_matched": 18434,
+      "dataset": "loghub"
+    }
+  ],
+  "totals": {
+    "lines": 372685,
+    "blank": 1415,
+    "malformed": 2130,
+    "continuation": 30860,
+    "parsed": 338280,
+    "template_matched": 322626
+  },
+  "template_match_rate": 0.9537,
+  "unmatched_examples": [
+    "Successfully plugged vif VIFOpenVSwitch(active=False,address=fa:16:3e:10:98:92,bridge_name='br-int',has_traffic_filtering=True,id=a4350e52-0fe5-489a-ae3a-48cbf8",
+    "Successfully plugged vif VIFOpenVSwitch(active=False,address=fa:16:3e:74:37:17,bridge_name='br-int',has_traffic_filtering=True,id=710bc746-c6d0-4832-9b24-62e585",
+    "Successfully plugged vif VIFOpenVSwitch(active=False,address=fa:16:3e:a6:e3:ab,bridge_name='br-int',has_traffic_filtering=True,id=9b90faf5-829d-4b2b-910d-cfb9bd",
+    "Successfully plugged vif VIFOpenVSwitch(active=False,address=fa:16:3e:f2:a4:a2,bridge_name='br-int',has_traffic_filtering=True,id=5efc3981-f1b4-4dba-bdd4-9c32da",
+    "Successfully plugged vif VIFOpenVSwitch(active=False,address=fa:16:3e:9c:c9:9a,bridge_name='br-int',has_traffic_filtering=True,id=5e0e7676-43c0-4709-b10e-eaacb4",
+    "Successfully plugged vif VIFOpenVSwitch(active=False,address=fa:16:3e:e4:58:a5,bridge_name='br-int',has_traffic_filtering=True,id=dab529ab-cc09-4225-a59d-33075a",
+    "Successfully plugged vif VIFOpenVSwitch(active=False,address=fa:16:3e:e7:99:95,bridge_name='br-int',has_traffic_filtering=True,id=b9aafda3-b1c7-45bc-9461-92afcd",
+    "Successfully unplugged vif VIFOpenVSwitch(active=True,address=fa:16:3e:10:98:92,bridge_name='br-int',has_traffic_filtering=True,id=a4350e52-0fe5-489a-ae3a-48cbf"
+  ],
+  "records_with_instance_id": 172413,
+  "field_documentation": {
+    "dataset": "kalaki or loghub - which OpenStack version the line came from",
+    "line_no": "line number inside its source file (1-based)",
+    "source_file": "original file name",
+    "file_label": "Normal / Anomaly from the source file (ground truth; used ONLY for evaluation)",
+    "scenario": "failure scenario of the source file (ground truth; evaluation only)",
+    "timestamp": "date + time from the line (LogHub only; empty for Kalaki - not available in the data)",
+    "pid": "process id (LogHub only)",
+    "service": "OpenStack service from the log file name, e.g. nova-api (LogHub only)",
+    "level": "log level: INFO / WARNING / ERROR ...",
+    "component": "Python logger / component, e.g. nova.compute.manager",
+    "request_id": "OpenStack request id req-... if present",
+    "instance_id": "VM instance UUID found in the line (used to group lines into sequences)",
+    "event_id": "AIT template id (1..92); 0 = no template matched",
+    "event_template": "template text with <*> for variable parts",
+    "params": "variable values extracted from the template, joined with ' | '",
+    "api_method / api_status / api_latency_s": "HTTP method, status code and response time from nova-api lines",
+    "build_seconds / spawn_seconds / ...": "durations reported by nova itself in 'Took X seconds to ...' lines",
+    "content": "original message text (preserved unchanged)"
+  },
+  "note": "continuation = multi-line tracebacks / XML dumps that belong to the previous record; malformed = other lines without level + component. Both are counted and skipped."
+}

@@ -1,0 +1,221 @@
+{
+  "hyperparameters": {
+    "isolation_forest": {
+      "n_estimators": 200,
+      "random_state": 42,
+      "if_quantile": 0.01,
+      "if_threshold_kalaki": -0.17435
+    },
+    "mad_z": 4.0,
+    "len_z": 3.5,
+    "freq_z": 4.0,
+    "weights": {
+      "unseen_event": 35,
+      "unseen_transition": 25,
+      "rolling_mad": 15,
+      "freq_length": 10,
+      "isolation_forest": 15
+    },
+    "ensemble_rule": "unseen_event OR unseen_transition OR (>=2 of isolation_forest, rolling_mad, freq_length)"
+  },
+  "kalaki_vm_sequences": {
+    "test_windows": 1640,
+    "test_normal": 989,
+    "test_anomaly": 651,
+    "feature_extraction_ms": 6628.5,
+    "inference_latency_total_ms": 13665.47,
+    "inference_latency_per_window_ms": 8.3326,
+    "hybrid": {
+      "precision": 0.9909,
+      "recall": 1.0,
+      "f1": 0.9954,
+      "accuracy": 0.9963,
+      "false_positive_rate": 0.0061,
+      "confusion_matrix": {
+        "tp": 651,
+        "fp": 6,
+        "fn": 0,
+        "tn": 983
+      },
+      "pr_auc": 1.0,
+      "inference_latency_ms": 13665.47
+    },
+    "per_detector": {
+      "isolation_forest": {
+        "precision": 0.8925,
+        "recall": 0.1275,
+        "f1": 0.2231,
+        "accuracy": 0.6476,
+        "false_positive_rate": 0.0101,
+        "confusion_matrix": {
+          "tp": 83,
+          "fp": 10,
+          "fn": 568,
+          "tn": 979
+        },
+        "pr_auc": 0.8898,
+        "inference_latency_ms": 6678.09
+      },
+      "rolling_mad": {
+        "precision": 0.9891,
+        "recall": 0.6943,
+        "f1": 0.8159,
+        "accuracy": 0.8756,
+        "false_positive_rate": 0.0051,
+        "confusion_matrix": {
+          "tp": 452,
+          "fp": 5,
+          "fn": 199,
+          "tn": 984
+        },
+        "pr_auc": 0.9862,
+        "inference_latency_ms": 6628.88
+      },
+      "unseen_event": {
+        "precision": 0.9984,
+        "recall": 0.9877,
+        "f1": 0.9931,
+        "accuracy": 0.9945,
+        "false_positive_rate": 0.001,
+        "confusion_matrix": {
+          "tp": 643,
+          "fp": 1,
+          "fn": 8,
+          "tn": 988
+        },
+        "pr_auc": 0.9918,
+        "inference_latency_ms": 6628.77
+      },
+      "unseen_transition": {
+        "precision": 0.9909,
+        "recall": 1.0,
+        "f1": 0.9954,
+        "accuracy": 0.9963,
+        "false_positive_rate": 0.0061,
+        "confusion_matrix": {
+          "tp": 651,
+          "fp": 6,
+          "fn": 0,
+          "tn": 983
+        },
+        "pr_auc": 0.9998,
+        "inference_latency_ms": 6628.72
+      },
+      "freq_length": {
+        "precision": 0.9977,
+        "recall": 0.6805,
+        "f1": 0.8091,
+        "accuracy": 0.8726,
+        "false_positive_rate": 0.001,
+        "confusion_matrix": {
+          "tp": 443,
+          "fp": 1,
+          "fn": 208,
+          "tn": 988
+        },
+        "pr_auc": 0.9634,
+        "inference_latency_ms": 6628.83
+      }
+    }
+  },
+  "loghub_5min_windows": {
+    "test_windows": 96,
+    "test_normal": 67,
+    "test_anomaly": 29,
+    "feature_extraction_ms": 605.57,
+    "inference_latency_total_ms": 975.63,
+    "inference_latency_per_window_ms": 10.1628,
+    "hybrid": {
+      "precision": 0.0946,
+      "recall": 0.2414,
+      "f1": 0.1359,
+      "accuracy": 0.0729,
+      "false_positive_rate": 1.0,
+      "confusion_matrix": {
+        "tp": 7,
+        "fp": 67,
+        "fn": 22,
+        "tn": 0
+      },
+      "pr_auc": 0.1769,
+      "inference_latency_ms": 975.63
+    },
+    "per_detector": {
+      "isolation_forest": {
+        "precision": 0.029,
+        "recall": 0.069,
+        "f1": 0.0408,
+        "accuracy": 0.0208,
+        "false_positive_rate": 1.0,
+        "confusion_matrix": {
+          "tp": 2,
+          "fp": 67,
+          "fn": 27,
+          "tn": 0
+        },
+        "pr_auc": 0.1769,
+        "inference_latency_ms": 620.05
+      },
+      "rolling_mad": {
+        "precision": 0.029,
+        "recall": 0.069,
+        "f1": 0.0408,
+        "accuracy": 0.0208,
+        "false_positive_rate": 1.0,
+        "confusion_matrix": {
+          "tp": 2,
+          "fp": 67,
+          "fn": 27,
+          "tn": 0
+        },
+        "pr_auc": 0.2151,
+        "inference_latency_ms": 605.61
+      },
+      "unseen_event": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.6979,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 29,
+          "tn": 67
+        },
+        "pr_auc": 0.3021,
+        "inference_latency_ms": 605.6
+      },
+      "unseen_transition": {
+        "precision": 0.1176,
+        "recall": 0.2069,
+        "f1": 0.15,
+        "accuracy": 0.2917,
+        "false_positive_rate": 0.6716,
+        "confusion_matrix": {
+          "tp": 6,
+          "fp": 45,
+          "fn": 23,
+          "tn": 22
+        },
+        "pr_auc": 0.2614,
+        "inference_latency_ms": 605.6
+      },
+      "freq_length": {
+        "precision": 0.029,
+        "recall": 0.069,
+        "f1": 0.0408,
+        "accuracy": 0.0208,
+        "false_positive_rate": 1.0,
+        "confusion_matrix": {
+          "tp": 2,
+          "fp": 67,
+          "fn": 27,
+          "tn": 0
+        },
+        "pr_auc": 0.2168,
+        "inference_latency_ms": 605.62
+      }
+    }
+  }
+}

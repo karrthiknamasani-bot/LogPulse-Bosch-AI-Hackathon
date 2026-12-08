@@ -1,0 +1,18 @@
+{
+  "mode": "Historical Log Replay (Offline OpenStack Telemetry \u2014 Not a Live Production Connection)",
+  "dataset": "kalaki",
+  "scenario": "dhcp_off",
+  "records_processed": 4195,
+  "total_records": 4195,
+  "progress_pct": 100.0,
+  "alerts_emitted": 229,
+  "alerts_dedup_suppressed": 28,
+  "severity_counts": {
+    "High severity": 225,
+    "Warning": 4
+  },
+  "category_counts": {
+    "Unseen Error / Event Template": 209,
+    "Unexpected Lifecycle Transition": 20
+  }
+}

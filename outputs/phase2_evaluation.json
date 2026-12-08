@@ -1,0 +1,325 @@
+{
+  "score_semantics": "Anomaly deviation score (0-100) relative to normal baseline; NOT a failure probability.",
+  "selected_practical_model": {
+    "evaluation": "kalaki_vm_sequences",
+    "detector": "hybrid",
+    "f1": 0.9954,
+    "precision": 0.9909,
+    "recall": 1.0,
+    "pr_auc": 1.0,
+    "false_positive_rate": 0.0061,
+    "rationale": "Selected based on actual held-out Kalaki F1, recall, and FPR; LogHub is evaluated separately and suffers from 195/198 identical abnormal sequences."
+  },
+  "evaluations": {
+    "kalaki_vm_sequences": {
+      "train_normal": 2967,
+      "val_normal": 989,
+      "val_fpr": 0.0061,
+      "test_windows": 1640,
+      "test_normal": 989,
+      "test_anomaly": 651,
+      "feature_extraction_ms": 6513.84,
+      "inference_latency_total_ms": 13098.34,
+      "inference_latency_per_window_ms": 7.9868,
+      "hybrid": {
+        "precision": 0.9909,
+        "recall": 1.0,
+        "f1": 0.9954,
+        "accuracy": 0.9963,
+        "false_positive_rate": 0.0061,
+        "confusion_matrix": {
+          "tp": 651,
+          "fp": 6,
+          "fn": 0,
+          "tn": 983
+        },
+        "pr_auc": 1.0,
+        "inference_latency_ms": 13098.34
+      },
+      "per_detector": {
+        "isolation_forest": {
+          "precision": 0.8925,
+          "recall": 0.1275,
+          "f1": 0.2231,
+          "accuracy": 0.6476,
+          "false_positive_rate": 0.0101,
+          "confusion_matrix": {
+            "tp": 83,
+            "fp": 10,
+            "fn": 568,
+            "tn": 979
+          },
+          "pr_auc": 0.8898,
+          "inference_latency_ms": 6548.14
+        },
+        "rolling_mad": {
+          "precision": 0.9891,
+          "recall": 0.6943,
+          "f1": 0.8159,
+          "accuracy": 0.8756,
+          "false_positive_rate": 0.0051,
+          "confusion_matrix": {
+            "tp": 452,
+            "fp": 5,
+            "fn": 199,
+            "tn": 984
+          },
+          "pr_auc": 0.9862,
+          "inference_latency_ms": 6514.2
+        },
+        "unseen_event": {
+          "precision": 0.9984,
+          "recall": 0.9877,
+          "f1": 0.9931,
+          "accuracy": 0.9945,
+          "false_positive_rate": 0.001,
+          "confusion_matrix": {
+            "tp": 643,
+            "fp": 1,
+            "fn": 8,
+            "tn": 988
+          },
+          "pr_auc": 0.9918,
+          "inference_latency_ms": 6514.26
+        },
+        "unseen_transition": {
+          "precision": 0.9909,
+          "recall": 1.0,
+          "f1": 0.9954,
+          "accuracy": 0.9963,
+          "false_positive_rate": 0.0061,
+          "confusion_matrix": {
+            "tp": 651,
+            "fp": 6,
+            "fn": 0,
+            "tn": 983
+          },
+          "pr_auc": 0.9998,
+          "inference_latency_ms": 6514.26
+        },
+        "freq_length": {
+          "precision": 0.9977,
+          "recall": 0.6805,
+          "f1": 0.8091,
+          "accuracy": 0.8726,
+          "false_positive_rate": 0.001,
+          "confusion_matrix": {
+            "tp": 443,
+            "fp": 1,
+            "fn": 208,
+            "tn": 988
+          },
+          "pr_auc": 0.9634,
+          "inference_latency_ms": 6514.27
+        }
+      }
+    },
+    "loghub_5min_windows": {
+      "train_normal": 196,
+      "val_normal": 65,
+      "val_fpr": 0.3385,
+      "test_windows": 96,
+      "test_normal": 67,
+      "test_anomaly": 29,
+      "feature_extraction_ms": 612.36,
+      "inference_latency_total_ms": 1050.41,
+      "inference_latency_per_window_ms": 10.9418,
+      "hybrid": {
+        "precision": 0.0946,
+        "recall": 0.2414,
+        "f1": 0.1359,
+        "accuracy": 0.0729,
+        "false_positive_rate": 1.0,
+        "confusion_matrix": {
+          "tp": 7,
+          "fp": 67,
+          "fn": 22,
+          "tn": 0
+        },
+        "pr_auc": 0.1769,
+        "inference_latency_ms": 1050.41
+      },
+      "per_detector": {
+        "isolation_forest": {
+          "precision": 0.029,
+          "recall": 0.069,
+          "f1": 0.0408,
+          "accuracy": 0.0208,
+          "false_positive_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 2,
+            "fp": 67,
+            "fn": 27,
+            "tn": 0
+          },
+          "pr_auc": 0.1769,
+          "inference_latency_ms": 625.56
+        },
+        "rolling_mad": {
+          "precision": 0.029,
+          "recall": 0.069,
+          "f1": 0.0408,
+          "accuracy": 0.0208,
+          "false_positive_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 2,
+            "fp": 67,
+            "fn": 27,
+            "tn": 0
+          },
+          "pr_auc": 0.2151,
+          "inference_latency_ms": 612.42
+        },
+        "unseen_event": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.6979,
+          "false_positive_rate": 0.0,
+          "confusion_matrix": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 29,
+            "tn": 67
+          },
+          "pr_auc": 0.3021,
+          "inference_latency_ms": 612.39
+        },
+        "unseen_transition": {
+          "precision": 0.1176,
+          "recall": 0.2069,
+          "f1": 0.15,
+          "accuracy": 0.2917,
+          "false_positive_rate": 0.6716,
+          "confusion_matrix": {
+            "tp": 6,
+            "fp": 45,
+            "fn": 23,
+            "tn": 22
+          },
+          "pr_auc": 0.2614,
+          "inference_latency_ms": 612.38
+        },
+        "freq_length": {
+          "precision": 0.029,
+          "recall": 0.069,
+          "f1": 0.0408,
+          "accuracy": 0.0208,
+          "false_positive_rate": 1.0,
+          "confusion_matrix": {
+            "tp": 2,
+            "fp": 67,
+            "fn": 27,
+            "tn": 0
+          },
+          "pr_auc": 0.2168,
+          "inference_latency_ms": 612.42
+        }
+      }
+    },
+    "loghub_vm_sequences": {
+      "train_normal": 1122,
+      "val_normal": 374,
+      "val_fpr": 0.0134,
+      "test_windows": 573,
+      "test_normal": 375,
+      "test_anomaly": 198,
+      "feature_extraction_ms": 3523.64,
+      "inference_latency_total_ms": 5844.77,
+      "inference_latency_per_window_ms": 10.2003,
+      "hybrid": {
+        "precision": 0.5,
+        "recall": 0.0152,
+        "f1": 0.0294,
+        "accuracy": 0.6545,
+        "false_positive_rate": 0.008,
+        "confusion_matrix": {
+          "tp": 3,
+          "fp": 3,
+          "fn": 195,
+          "tn": 372
+        },
+        "pr_auc": 0.3374,
+        "inference_latency_ms": 5844.77
+      },
+      "per_detector": {
+        "isolation_forest": {
+          "precision": 0.6667,
+          "recall": 0.0101,
+          "f1": 0.0199,
+          "accuracy": 0.6562,
+          "false_positive_rate": 0.0027,
+          "confusion_matrix": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 196,
+            "tn": 374
+          },
+          "pr_auc": 0.3708,
+          "inference_latency_ms": 3543.28
+        },
+        "rolling_mad": {
+          "precision": 0.2239,
+          "recall": 0.0758,
+          "f1": 0.1132,
+          "accuracy": 0.5899,
+          "false_positive_rate": 0.1387,
+          "confusion_matrix": {
+            "tp": 15,
+            "fp": 52,
+            "fn": 183,
+            "tn": 323
+          },
+          "pr_auc": 0.3388,
+          "inference_latency_ms": 3523.73
+        },
+        "unseen_event": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.6527,
+          "false_positive_rate": 0.0027,
+          "confusion_matrix": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 198,
+            "tn": 374
+          },
+          "pr_auc": 0.3455,
+          "inference_latency_ms": 3523.73
+        },
+        "unseen_transition": {
+          "precision": 0.5,
+          "recall": 0.0101,
+          "f1": 0.0198,
+          "accuracy": 0.6545,
+          "false_positive_rate": 0.0053,
+          "confusion_matrix": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 196,
+            "tn": 373
+          },
+          "pr_auc": 0.3471,
+          "inference_latency_ms": 3523.71
+        },
+        "freq_length": {
+          "precision": 0.5,
+          "recall": 0.0152,
+          "f1": 0.0294,
+          "accuracy": 0.6545,
+          "false_positive_rate": 0.008,
+          "confusion_matrix": {
+            "tp": 3,
+            "fp": 3,
+            "fn": 195,
+            "tn": 372
+          },
+          "pr_auc": 0.3742,
+          "inference_latency_ms": 3523.74
+        }
+      }
+    }
+  },
+  "runtime_seconds": 125.51
+}

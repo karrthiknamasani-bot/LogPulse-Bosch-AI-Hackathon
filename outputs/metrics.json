@@ -1,0 +1,600 @@
+{
+  "datasets": {
+    "kalaki": {
+      "total_records": 130468,
+      "level_distribution": {
+        "INFO": 116947,
+        "ERROR": 11519,
+        "WARNING": 2002
+      },
+      "records_by_label": {
+        "Normal": 101092,
+        "Anomaly": 29376
+      },
+      "records_by_scenario": {
+        "normal_vm_create": 101092,
+        "undefine_vm_after_create": 16029,
+        "destroy_vm_immediately_after_create": 9152,
+        "dhcp_off": 4195
+      },
+      "distinct_event_types": 60,
+      "top10_events": [
+        {
+          "event_id": 0,
+          "event_template": "(no AIT template matched)",
+          "count": 15478
+        },
+        {
+          "event_id": 7,
+          "event_template": "[instance: <*>] During sync_power_state the instance has a pending task (spawning). Skip.",
+          "count": 9673
+        },
+        {
+          "event_id": 5,
+          "event_template": "[instance: <*>] Deletion of <*> complete",
+          "count": 6333
+        },
+        {
+          "event_id": 20,
+          "event_template": "[instance: <*>] VM Paused (Lifecycle Event)",
+          "count": 6081
+        },
+        {
+          "event_id": 22,
+          "event_template": "[instance: <*>] VM Started (Lifecycle Event)",
+          "count": 6081
+        },
+        {
+          "event_id": 23,
+          "event_template": "[instance: <*>] VM Stopped (Lifecycle Event)",
+          "count": 6072
+        },
+        {
+          "event_id": 8,
+          "event_template": "[instance: <*>] Instance destroyed successfully.",
+          "count": 5879
+        },
+        {
+          "event_id": 13,
+          "event_template": "[instance: <*>] Took <*>.<*> seconds to deallocate network for instance.",
+          "count": 5773
+        },
+        {
+          "event_id": 11,
+          "event_template": "[instance: <*>] Terminating instance",
+          "count": 5771
+        },
+        {
+          "event_id": 14,
+          "event_template": "[instance: <*>] Took <*>.<*> seconds to destroy the instance on the hypervisor.",
+          "count": 5771
+        }
+      ],
+      "rare_event_types": [
+        {
+          "event_id": 60,
+          "event_template": "During sync_power_state the instance has a pending task (block_device_mapping). Skip.",
+          "count": 5
+        },
+        {
+          "event_id": 68,
+          "event_template": "oslo_db.sqlalchemy.update_match.NoRowsMatched: Zero rows matched for <*> attempts",
+          "count": 5
+        },
+        {
+          "event_id": 61,
+          "event_template": "During sync_power_state the instance has a pending task (powering-off). Skip.",
+          "count": 3
+        },
+        {
+          "event_id": 78,
+          "event_template": "Ignoring supplied device name: <*>. Libvirt can't honour user-supplied dev names",
+          "count": 2
+        },
+        {
+          "event_id": 83,
+          "event_template": "Booting with volume-backed-image <*> at <*>",
+          "count": 2
+        },
+        {
+          "event_id": 84,
+          "event_template": "Build of instance <*> aborted: Volume <*> did not finish being created even after we waited <*> seconds or <*> attempts. And its status is error.: <*>",
+          "count": 2
+        },
+        {
+          "event_id": 85,
+          "event_template": "Instance failed block device setup: nova.exception.VolumeNotCreated: Volume <*> did not finish being created even after we waited <*> seconds or <*> attempts. And its status is error.",
+          "count": 2
+        },
+        {
+          "event_id": 63,
+          "event_template": "During the sync_power process the instance has moved from host <*> to host <*>",
+          "count": 1
+        },
+        {
+          "event_id": 64,
+          "event_template": "Instance is paused unexpectedly. Ignore.",
+          "count": 1
+        },
+        {
+          "event_id": 79,
+          "event_template": "Instance failed to spawn: nova.exception.FlavorDiskSmallerThanImage: Flavor's disk is too small for requested image. Flavor disk is <*> bytes, image is <*> bytes.",
+          "count": 1
+        },
+        {
+          "event_id": 80,
+          "event_template": "Build of instance <*> aborted: Flavor's disk is too small for requested image. Flavor disk is <*> bytes, image is <*> bytes.<*>",
+          "count": 1
+        },
+        {
+          "event_id": 81,
+          "event_template": "Get console output",
+          "count": 1
+        },
+        {
+          "event_id": 86,
+          "event_template": "error during stop() in sync_power_state.: nova.exception.InstanceInvalidState: Instance <*> in task_state powering-off. Cannot stop while the instance is in this state.",
+          "count": 1
+        },
+        {
+          "event_id": 89,
+          "event_template": "<*> nova.exception.InstanceNotFound: Instance <*> could not be found.",
+          "count": 1
+        }
+      ],
+      "event_types_only_in_abnormal": [
+        {
+          "event_id": 56,
+          "event_template": "[instance: <*>]   File<*>",
+          "count_anomaly": 3649
+        },
+        {
+          "event_id": 57,
+          "event_template": "[instance: <*>]     <*>",
+          "count_anomaly": 3649
+        },
+        {
+          "event_id": 67,
+          "event_template": "<*> nova.exception.VirtualInterfaceCreateException: Virtual Interface creation failed<*>",
+          "count_anomaly": 582
+        },
+        {
+          "event_id": 74,
+          "event_template": "qemu-system-x86_64: terminating on signal <*> from pid <*> (/usr/sbin/libvirtd)",
+          "count_anomaly": 543
+        },
+        {
+          "event_id": 70,
+          "event_template": "Received unexpected event <*> for instance with vm_state <*> and task_state <*>.",
+          "count_anomaly": 450
+        },
+        {
+          "event_id": 66,
+          "event_template": "Build of instance <*> aborted: Failed to allocate the network(s), not rescheduling.: nova.exception.BuildAbortException: Build of instance <*> aborted: Failed to allocate the network(s), not rescheduling.",
+          "count_anomaly": 289
+        },
+        {
+          "event_id": 55,
+          "event_template": "[instance: <*>] Traceback<*>",
+          "count_anomaly": 239
+        },
+        {
+          "event_id": 71,
+          "event_template": "eventlet.timeout.Timeout: <*> seconds",
+          "count_anomaly": 204
+        },
+        {
+          "event_id": 69,
+          "event_template": "Instance shutdown by itself. Calling the stop API. <*>",
+          "count_anomaly": 144
+        },
+        {
+          "event_id": 72,
+          "event_template": "Instance is already powered off in the hypervisor when stop is called.",
+          "count_anomaly": 108
+        },
+        {
+          "event_id": 76,
+          "event_template": "libvirt.libvirtError: internal error: process exited while connecting to monitor",
+          "count_anomaly": 85
+        },
+        {
+          "event_id": 42,
+          "event_template": "Unknown base file: <*>",
+          "count_anomaly": 40
+        },
+        {
+          "event_id": 77,
+          "event_template": "libvirt.libvirtError: Requested operation is not valid: domain is not running",
+          "count_anomaly": 40
+        },
+        {
+          "event_id": 36,
+          "event_template": "Removable base files: <*>",
+          "count_anomaly": 39
+        },
+        {
+          "event_id": 73,
+          "event_template": "<*> Conflict updating instance <*>. Expected: <*>",
+          "count_anomaly": 36
+        },
+        {
+          "event_id": 62,
+          "event_template": "During handling of the above exception, another exception occurred:",
+          "count_anomaly": 17
+        },
+        {
+          "event_id": 68,
+          "event_template": "oslo_db.sqlalchemy.update_match.NoRowsMatched: Zero rows matched for <*> attempts",
+          "count_anomaly": 5
+        },
+        {
+          "event_id": 61,
+          "event_template": "During sync_power_state the instance has a pending task (powering-off). Skip.",
+          "count_anomaly": 3
+        },
+        {
+          "event_id": 78,
+          "event_template": "Ignoring supplied device name: <*>. Libvirt can't honour user-supplied dev names",
+          "count_anomaly": 2
+        },
+        {
+          "event_id": 83,
+          "event_template": "Booting with volume-backed-image <*> at <*>",
+          "count_anomaly": 2
+        },
+        {
+          "event_id": 84,
+          "event_template": "Build of instance <*> aborted: Volume <*> did not finish being created even after we waited <*> seconds or <*> attempts. And its status is error.: <*>",
+          "count_anomaly": 2
+        },
+        {
+          "event_id": 85,
+          "event_template": "Instance failed block device setup: nova.exception.VolumeNotCreated: Volume <*> did not finish being created even after we waited <*> seconds or <*> attempts. And its status is error.",
+          "count_anomaly": 2
+        },
+        {
+          "event_id": 63,
+          "event_template": "During the sync_power process the instance has moved from host <*> to host <*>",
+          "count_anomaly": 1
+        },
+        {
+          "event_id": 79,
+          "event_template": "Instance failed to spawn: nova.exception.FlavorDiskSmallerThanImage: Flavor's disk is too small for requested image. Flavor disk is <*> bytes, image is <*> bytes.",
+          "count_anomaly": 1
+        },
+        {
+          "event_id": 80,
+          "event_template": "Build of instance <*> aborted: Flavor's disk is too small for requested image. Flavor disk is <*> bytes, image is <*> bytes.<*>",
+          "count_anomaly": 1
+        },
+        {
+          "event_id": 81,
+          "event_template": "Get console output",
+          "count_anomaly": 1
+        },
+        {
+          "event_id": 86,
+          "event_template": "error during stop() in sync_power_state.: nova.exception.InstanceInvalidState: Instance <*> in task_state powering-off. Cannot stop while the instance is in this state.",
+          "count_anomaly": 1
+        },
+        {
+          "event_id": 89,
+          "event_template": "<*> nova.exception.InstanceNotFound: Instance <*> could not be found.",
+          "count_anomaly": 1
+        }
+      ],
+      "errors_per_1000_records_by_label": {
+        "Anomaly": 381.23,
+        "Normal": 3.17
+      },
+      "warnings_per_1000_records_by_label": {
+        "Anomaly": 53.44,
+        "Normal": 4.27
+      },
+      "errors_per_1000_records_by_scenario": {
+        "destroy_vm_immediately_after_create": 43.27,
+        "dhcp_off": 142.31,
+        "normal_vm_create": 3.17,
+        "undefine_vm_after_create": 636.72
+      },
+      "top_error_messages": {
+        "[instance: <*>]   File<*>": 3649,
+        "[instance: <*>]     <*>": 3649,
+        "(no AIT template matched)": 2150,
+        "<*> nova.exception.VirtualInterfaceCreateException: Virtual Interface creation failed<*>": 582,
+        "qemu-system-x86_64: terminating on signal <*> from pid <*> (/usr/sbin/libvirtd)": 543,
+        "Build of instance <*> aborted: Failed to allocate the network(s), not rescheduling.: nova.exception.BuildAbortException: Build of instance <*> aborted: Failed to allocate the network(s), not rescheduling.": 289,
+        "[instance: <*>] Traceback<*>": 239,
+        " <<*>>": 112
+      },
+      "spawn_seconds": {
+        "Anomaly": {
+          "count": 65.0,
+          "mean": 10.07,
+          "50%": 8.58,
+          "max": 120.45
+        },
+        "Normal": {
+          "count": 4944.0,
+          "mean": 43.64,
+          "50%": 38.89,
+          "max": 121.41
+        }
+      },
+      "build_seconds": {
+        "Anomaly": {
+          "count": 65.0,
+          "mean": 11.38,
+          "50%": 9.9,
+          "max": 121.21
+        },
+        "Normal": {
+          "count": 4944.0,
+          "mean": 50.35,
+          "50%": 44.97,
+          "max": 138.28
+        }
+      },
+      "time_range": "not available (this OpenStack version has no timestamps)"
+    },
+    "loghub": {
+      "total_records": 207812,
+      "level_distribution": {
+        "INFO": 204506,
+        "WARNING": 3118,
+        "ERROR": 186,
+        "CRITICAL": 2
+      },
+      "records_by_label": {
+        "Normal": 189378,
+        "Anomaly": 18434
+      },
+      "records_by_scenario": {
+        "normal": 189378,
+        "injected_failure": 18434
+      },
+      "distinct_event_types": 51,
+      "top10_events": [
+        {
+          "event_id": 25,
+          "event_template": "<*> \"GET <*>\" status: <*> len: <*> time: <*>.<*>",
+          "count": 90475
+        },
+        {
+          "event_id": 34,
+          "event_template": "image <*> at (<*>): checking",
+          "count": 12043
+        },
+        {
+          "event_id": 35,
+          "event_template": "image <*> at (<*>): in use: on this node <*> local, <*> on other nodes sharing this instance storage",
+          "count": 12043
+        },
+        {
+          "event_id": 27,
+          "event_template": "Active base files: <*>",
+          "count": 12035
+        },
+        {
+          "event_id": 26,
+          "event_template": "<*> \"POST <*>\" status: <*> len: <*> time: <*>.<*>",
+          "count": 6194
+        },
+        {
+          "event_id": 21,
+          "event_template": "[instance: <*>] VM Resumed (Lifecycle Event)",
+          "count": 4132
+        },
+        {
+          "event_id": 7,
+          "event_template": "[instance: <*>] During sync_power_state the instance has a pending task (spawning). Skip.",
+          "count": 4049
+        },
+        {
+          "event_id": 36,
+          "event_template": "Removable base files: <*>",
+          "count": 3059
+        },
+        {
+          "event_id": 42,
+          "event_template": "Unknown base file: <*>",
+          "count": 3059
+        },
+        {
+          "event_id": 23,
+          "event_template": "[instance: <*>] VM Stopped (Lifecycle Event)",
+          "count": 2067
+        }
+      ],
+      "rare_event_types": [
+        {
+          "event_id": 45,
+          "event_template": "[instance: <*>] During sync_power_state the instance has a pending task (deleting). Skip.",
+          "count": 3
+        },
+        {
+          "event_id": 49,
+          "event_template": "Bad response code while validating token: <*>",
+          "count": 2
+        },
+        {
+          "event_id": 50,
+          "event_template": "Identity response: <*>",
+          "count": 2
+        },
+        {
+          "event_id": 51,
+          "event_template": "Unable to validate token: Failed to fetch token data from identity server",
+          "count": 2
+        },
+        {
+          "event_id": 47,
+          "event_template": "[instance: <*>] During sync_power_state the instance has a pending task (networking). Skip.",
+          "count": 1
+        }
+      ],
+      "event_types_only_in_abnormal": [],
+      "errors_per_1000_records_by_label": {
+        "Anomaly": 0.0,
+        "Normal": 0.99
+      },
+      "warnings_per_1000_records_by_label": {
+        "Anomaly": 14.92,
+        "Normal": 15.01
+      },
+      "errors_per_1000_records_by_scenario": {
+        "injected_failure": 0.0,
+        "normal": 0.99
+      },
+      "top_error_messages": {
+        "(no AIT template matched)": 176,
+        "Error during <*>": 8,
+        "Bad response code while validating token: <*>": 2,
+        "Unable to validate token: Failed to fetch token data from identity server": 2
+      },
+      "api": {
+        "requests": 98733,
+        "latency_s_median": 0.2596,
+        "latency_s_p95": 0.3818,
+        "latency_s_max": 4.1645,
+        "status_codes": {
+          "200": 90633,
+          "404": 3969,
+          "202": 2065,
+          "204": 2064,
+          "503": 2
+        }
+      },
+      "spawn_seconds": {
+        "Anomaly": {
+          "count": 197.0,
+          "mean": 20.21,
+          "50%": 19.79,
+          "max": 50.72
+        },
+        "Normal": {
+          "count": 1869.0,
+          "mean": 19.79,
+          "50%": 19.74,
+          "max": 22.56
+        }
+      },
+      "build_seconds": {
+        "Anomaly": {
+          "count": 197.0,
+          "mean": 21.02,
+          "50%": 20.62,
+          "max": 51.59
+        },
+        "Normal": {
+          "count": 1869.0,
+          "mean": 20.59,
+          "50%": 20.54,
+          "max": 23.34
+        }
+      },
+      "time_range": [
+        "2017-05-14 19:39:01.445000",
+        "2017-05-17 12:02:35.320000"
+      ],
+      "records_per_minute_mean": 117.28
+    }
+  },
+  "sequences": {
+    "kalaki": {
+      "sequences": 5596,
+      "by_label": {
+        "Normal": 4945,
+        "Anomaly": 651
+      },
+      "by_scenario": {
+        "normal_vm_create": 4945,
+        "undefine_vm_after_create": 255,
+        "dhcp_off": 199,
+        "destroy_vm_immediately_after_create": 197
+      },
+      "length_by_label": {
+        "Anomaly": {
+          "mean": 37.0,
+          "min": 7.0,
+          "50%": 32.0,
+          "max": 116.0
+        },
+        "Normal": {
+          "mean": 18.3,
+          "min": 2.0,
+          "50%": 18.0,
+          "max": 22.0
+        }
+      },
+      "separability": {
+        "abnormal_sequences": 651,
+        "identical_to_a_normal_sequence": 0,
+        "share_identical": 0.0,
+        "max_possible_recall_for_sequence_methods": 1.0
+      }
+    },
+    "loghub": {
+      "sequences": 2069,
+      "by_label": {
+        "Normal": 1871,
+        "Anomaly": 198
+      },
+      "by_scenario": {
+        "normal": 1871,
+        "injected_failure": 198
+      },
+      "length_by_label": {
+        "Anomaly": {
+          "mean": 27.7,
+          "min": 1.0,
+          "50%": 28.0,
+          "max": 29.0
+        },
+        "Normal": {
+          "mean": 27.9,
+          "min": 1.0,
+          "50%": 28.0,
+          "max": 31.0
+        }
+      },
+      "separability": {
+        "abnormal_sequences": 198,
+        "identical_to_a_normal_sequence": 195,
+        "share_identical": 0.9848,
+        "max_possible_recall_for_sequence_methods": 0.0152
+      }
+    }
+  },
+  "ait_validation": {
+    "kalaki": {
+      "ait_normal_sequences": 4945,
+      "ait_abnormal_sequences": 651,
+      "ait_separability": {
+        "abnormal_sequences": 651,
+        "identical_to_a_normal_sequence": 0,
+        "share_identical": 0.0,
+        "max_possible_recall_for_sequence_methods": 1.0
+      },
+      "our_sequences_by_label": {
+        "Normal": 4945,
+        "Anomaly": 651
+      }
+    },
+    "loghub": {
+      "ait_normal_sequences": 1871,
+      "ait_abnormal_sequences": 198,
+      "ait_separability": {
+        "abnormal_sequences": 198,
+        "identical_to_a_normal_sequence": 195,
+        "share_identical": 0.9848,
+        "max_possible_recall_for_sequence_methods": 0.0152
+      },
+      "our_sequences_by_label": {
+        "Normal": 1871,
+        "Anomaly": 198
+      }
+    }
+  }
+}

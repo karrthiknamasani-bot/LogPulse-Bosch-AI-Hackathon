@@ -1,0 +1,41 @@
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Large raw & processed datasets
+data/raw/
+data/processed/
+
+# Large generated outputs & binaries (reproducible via pipeline)
+outputs/*.csv
+outputs/*.parquet
+outputs/models/
+colab_outputs/
+*.zip
+*.tar.gz
+
+# Temporary, browser & IDE files
+.playwright-mcp/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+app_milestone1_backup.py
+audit/app_pre_audit_backup.py

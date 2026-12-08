@@ -1,0 +1,218 @@
+[
+  {
+    "name": "log_volume",
+    "category": "Frequency",
+    "unit": "records",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Total structured log records observed in the window/sequence."
+  },
+  {
+    "name": "unique_event_count",
+    "category": "Frequency",
+    "unit": "templates",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Distinct AIT event template IDs observed in the window."
+  },
+  {
+    "name": "template_match_rate",
+    "category": "Frequency",
+    "unit": "ratio",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Share of records in the window matching one of the 92 AIT templates."
+  },
+  {
+    "name": "max_template_freq",
+    "category": "Frequency",
+    "unit": "count",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Highest occurrence count of any single event template in the window."
+  },
+  {
+    "name": "error_count",
+    "category": "Severity",
+    "unit": "records",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Count of ERROR and CRITICAL records."
+  },
+  {
+    "name": "warning_count",
+    "category": "Severity",
+    "unit": "records",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Count of WARNING records."
+  },
+  {
+    "name": "critical_count",
+    "category": "Severity",
+    "unit": "records",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Count of CRITICAL records."
+  },
+  {
+    "name": "error_rate",
+    "category": "Severity",
+    "unit": "ratio",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Fraction of window records with ERROR or CRITICAL severity."
+  },
+  {
+    "name": "warning_rate",
+    "category": "Severity",
+    "unit": "ratio",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Fraction of window records with WARNING severity."
+  },
+  {
+    "name": "component_error_count",
+    "category": "Component",
+    "unit": "records",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Total ERROR/CRITICAL records emitted across components."
+  },
+  {
+    "name": "distinct_components",
+    "category": "Component",
+    "unit": "components",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Number of distinct OpenStack Python logger components active."
+  },
+  {
+    "name": "distinct_error_components",
+    "category": "Component",
+    "unit": "components",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Number of distinct components emitting ERROR/CRITICAL logs."
+  },
+  {
+    "name": "compute_error_count",
+    "category": "Component",
+    "unit": "records",
+    "kalaki": true,
+    "loghub": true,
+    "description": "ERROR/CRITICAL records from nova.compute or nova.virt components."
+  },
+  {
+    "name": "api_latency_median_ms",
+    "category": "Performance",
+    "unit": "ms",
+    "kalaki": false,
+    "loghub": true,
+    "description": "Median nova-api HTTP response time in milliseconds (LogHub only)."
+  },
+  {
+    "name": "api_latency_p95_ms",
+    "category": "Performance",
+    "unit": "ms",
+    "kalaki": false,
+    "loghub": true,
+    "description": "95th percentile nova-api response time in milliseconds (LogHub only)."
+  },
+  {
+    "name": "api_error_status_count",
+    "category": "Performance",
+    "unit": "requests",
+    "kalaki": false,
+    "loghub": true,
+    "description": "Count of nova-api HTTP 4xx/5xx responses (LogHub only)."
+  },
+  {
+    "name": "spawn_seconds_mean",
+    "category": "Performance",
+    "unit": "seconds",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Mean hypervisor VM spawn duration reported by Nova."
+  },
+  {
+    "name": "build_seconds_mean",
+    "category": "Performance",
+    "unit": "seconds",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Mean VM build duration reported by Nova."
+  },
+  {
+    "name": "window_duration_s",
+    "category": "Temporal",
+    "unit": "seconds",
+    "kalaki": false,
+    "loghub": true,
+    "description": "Elapsed seconds between first and last timestamped record (LogHub only)."
+  },
+  {
+    "name": "records_per_second",
+    "category": "Temporal",
+    "unit": "rec/s",
+    "kalaki": false,
+    "loghub": true,
+    "description": "Log throughput within the window (LogHub only)."
+  },
+  {
+    "name": "unique_transition_count",
+    "category": "Sequential",
+    "unit": "bigrams",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Distinct consecutive event transitions (E_a -> E_b) in the window."
+  },
+  {
+    "name": "repeat_transition_ratio",
+    "category": "Sequential",
+    "unit": "ratio",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Share of transitions that repeat an already-seen step in the window."
+  },
+  {
+    "name": "vm_event_span",
+    "category": "VM Lifecycle",
+    "unit": "instances",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Distinct VM instance UUIDs observed in the window."
+  },
+  {
+    "name": "has_network_event",
+    "category": "VM Lifecycle",
+    "unit": "binary",
+    "kalaki": true,
+    "loghub": true,
+    "description": "1 if network/VIF allocation or deallocation templates appear, else 0."
+  },
+  {
+    "name": "has_destroy_event",
+    "category": "VM Lifecycle",
+    "unit": "binary",
+    "kalaki": true,
+    "loghub": true,
+    "description": "1 if VM destroy/delete/terminate messages appear, else 0."
+  },
+  {
+    "name": "unseen_event_count",
+    "category": "Sequential",
+    "unit": "events",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Count of events whose template ID was never seen in normal training."
+  },
+  {
+    "name": "unseen_transition_count",
+    "category": "Sequential",
+    "unit": "transitions",
+    "kalaki": true,
+    "loghub": true,
+    "description": "Count of consecutive transitions never seen in normal training."
+  }
+]
